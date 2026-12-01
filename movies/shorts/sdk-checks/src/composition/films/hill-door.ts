@@ -137,6 +137,7 @@ export const hillDoor: IAutoMovieRenderFilm<AutoMovieMotionHumanVerdicts.ISource
                   {
                     name: piece.node,
                     model,
+                    ...(piece.scale === undefined ? {} : { scale: piece.scale }),
                     transform: {
                       position: piece.position,
                       rotation:

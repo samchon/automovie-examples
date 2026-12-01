@@ -3,6 +3,7 @@ import { AutoMovieEngineQuaternion } from "@automovie/engine";
 import type {
   IAutoMovieAffordance,
   IAutoMovieComposition,
+  IAutoMovieModel,
   IAutoMovieMotionHumanAquatic,
   IAutoMovieRigidTransform,
   IAutoMovieVector3,
@@ -93,13 +94,25 @@ export const sculling: IAutoMovieRenderFilm<AutoMovieMotionHumanVerdicts.ISource
           { performer: rowers[0]!, color: 0x1f4fa8 },
           { performer: rowers[1]!, color: 0xb03a2e },
         ],
-        props: [{ subject: "scull", model: scull }],
+        props: [
+          {
+            subject: "scull",
+            model: scull,
+            // The oars sweep and the seats slide by the travels the rowers
+            // give them.
+            articulate: (
+              state: Readonly<Record<string, number>>,
+            ): IAutoMovieModel =>
+              scull.articulate(state as Parameters<typeof scull.articulate>[0]),
+          },
+        ],
         ground: { kind: "water", y: 0 },
-        // Abeam on the starboard side, riding with the shell.
+        // Abeam and above on one side, riding with the shell, far enough to
+        // keep both oars' blades in frame.
         camera: {
-          position: { x: -4.5, y: 1.6, z: 0 },
-          target: { x: 0, y: 0.6, z: 0 },
-          fov: 35,
+          position: { x: -7, y: 2.6, z: 0 },
+          target: { x: 0, y: 0.5, z: 0 },
+          fov: 45,
           follow: "scull",
         },
         focus: ["bow", "stroke", "scull"],

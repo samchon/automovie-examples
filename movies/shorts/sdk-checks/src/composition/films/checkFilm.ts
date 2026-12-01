@@ -70,6 +70,10 @@ export function checkFilm(
           AutoMovieRenderSceneLayout.buildModel(piece.model);
         built.object.name = piece.name;
         place(built.object, piece.transform);
+        if (piece.scale !== undefined)
+          if (typeof piece.scale === "number")
+            built.object.scale.setScalar(piece.scale);
+          else built.object.scale.set(piece.scale.x, piece.scale.y, piece.scale.z);
         scene.add(built.object);
       }
       if (stage.ground !== undefined) {
@@ -288,6 +292,9 @@ export namespace checkFilm {
 
     /** Where it stands, world metres. */
     transform: IAutoMovieRigidTransform;
+
+    /** Its scale, uniform or per axis; 1 when absent. */
+    scale?: number | IAutoMovieVector3;
   }
 
   /** A check's own drawing, moved by the film second. */
