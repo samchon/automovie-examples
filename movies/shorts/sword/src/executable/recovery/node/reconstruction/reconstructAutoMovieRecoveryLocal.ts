@@ -314,8 +314,8 @@ export function reconstructAutoMovieRecoveryLocal(
       );
     let iterator:
       | Generator<
-          IAutoMovieLocalHermiteStream64.Chunk,
-          IAutoMovieLocalHermiteStream64.Summary,
+          IAutoMovieLocalHermiteStream64.IChunk,
+          IAutoMovieLocalHermiteStream64.ISummary,
           void
         >
       | undefined;
@@ -342,11 +342,11 @@ export function reconstructAutoMovieRecoveryLocal(
         vertexOffset: spool.counts.vertices,
       });
       let result: IteratorResult<
-        IAutoMovieLocalHermiteStream64.Chunk,
-        IAutoMovieLocalHermiteStream64.Summary
+        IAutoMovieLocalHermiteStream64.IChunk,
+        IAutoMovieLocalHermiteStream64.ISummary
       > = iterator.next();
       while (!result.done) {
-        const chunk: IAutoMovieLocalHermiteStream64.Chunk = result.value;
+        const chunk: IAutoMovieLocalHermiteStream64.IChunk = result.value;
         outputOperation = true;
         spool.append(chunk, {
           run: id,

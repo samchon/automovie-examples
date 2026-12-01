@@ -22,14 +22,18 @@ Write speech and voice descriptions as audio prompts, or clone a reference voice
 
 Make a preview, generated as above, only when the user wants to hear voices before video generation, with effects only when requested too.
 
-Ask the user to play it alongside the motion hint and listen. A preview is never delivered or required, and the [video prompt](../video/diffusion/prompts.md#sound) still carries the film's sound.
+Ask the user to play it alongside the motion hint and listen. A preview is never delivered or required, and the video prompt still carries the film's sound.
 
 ## Takes
 
 ### Take adoption
 
-Keep accepted bytes and their record under [media records](../production/media-records.md#records); a regeneration is a new take until the user has heard it. Convert the take to a format the installed packages admit, at the sample rate the output requires, keeping the original.
+Keep accepted bytes and their record under [media records](../production/media-records.md#records); a regeneration is a new take until the user has heard it.
+
+Store each generated line in a direct 3D film's sound list as a mono 32-bit float WAVE file at the model's own rate, with a version 7 `IAutoMovieProductionTtsReceipt` beside it, whose JSDoc defines its fields. Generate the file once and keep the bytes, because the receipt pins its samples and the render resamples the line itself. Record a line again rather than editing its file or receipt.
+
+Convert a take for any other output to a format the installed packages admit, at the sample rate that output requires, keeping the original.
 
 Measure durations and trims from the accepted bytes, and place dialogue, captions, cuts and cues against them. When a line does not fit, edit the take, script or shot deliberately and have the user listen to the result.
 
-Keep each accepted music take's tempo map with it for screenplay events and scene timing. Make the cue sheet from the locked cut under [assembly](../production/assembly.md#repair-and-delivery).
+Keep each accepted music take's tempo map with it for screenplay events and scene timing. Make the cue sheet from the locked cut under assembly.

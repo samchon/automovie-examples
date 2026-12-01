@@ -1,0 +1,58 @@
+{
+  "name": "slam-dunk-10s",
+  "private": true,
+  "type": "module",
+  "version": "0.4.3",
+  "license": "MIT",
+  "description": "An AutoMovie coding-agent production repository.",
+  "engines": {
+    "node": ">=22.23.2"
+  },
+  "scripts": {
+    "lint": "ttsc --cache-dir node_modules/.cache/ttsc --noEmit -p tsconfig.json",
+    "format": "ttsc format --cache-dir node_modules/.cache/ttsc -p tsconfig.json",
+    "evidence": "evidence",
+    "test": "ttsx --no-plugins --cache-dir node_modules/.cache/ttsc -P test/tsconfig.json test/index.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "render": "automovie render --module src/subjects.ts",
+    "capture": "automovie capture --module src/subjects.ts",
+    "check": "automovie check",
+    "review": "automovie review",
+    "review:setup": "playwright-core install ffmpeg chromium-headless-shell",
+    "physics": "automovie physics",
+    "motion:take": "automovie motion-take",
+    "candidate": "automovie candidate"
+  },
+  "dependencies": {
+    "@automovie/archetypes": "catalog:automovie",
+    "@automovie/engine": "catalog:automovie",
+    "@automovie/human": "catalog:automovie",
+    "@automovie/ingest": "catalog:automovie",
+    "@automovie/interface": "catalog:automovie",
+    "@automovie/motions": "catalog:automovie",
+    "@automovie/recovery": "catalog:automovie",
+    "@automovie/render": "catalog:automovie",
+    "@automovie/viewer": "catalog:automovie",
+    "three": "catalog:three",
+    "react": "catalog:react",
+    "react-dom": "catalog:react",
+    "playwright-core": "catalog:media"
+  },
+  "devDependencies": {
+    "automovie": "catalog:automovie",
+    "playwright": "catalog:media",
+    "@nestia/e2e": "catalog:samchon",
+    "@automovie/evidence": "catalog:automovie",
+    "@ttsc/lint": "catalog:samchon",
+    "@types/node": "catalog:utils",
+    "ttsc": "catalog:samchon",
+    "typescript": "catalog:typescript",
+    "@wrtnlabs/evidence": "catalog:samchon",
+    "@types/three": "catalog:three",
+    "@types/react": "catalog:react",
+    "esbuild": "catalog:vite",
+    "vite": "catalog:vite",
+    "ffmpeg-static": "catalog:media"
+  }
+}

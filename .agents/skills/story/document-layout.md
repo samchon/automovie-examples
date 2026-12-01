@@ -2,30 +2,35 @@
 
 ## Documents
 
-Create a listed location only when used. The installed evidence package defines supported selectors and layouts. See [configuration](../evidence/configuration.md) for selection.
+Create only locations the production uses. Select from layouts the installed Evidence package supports.
 
-Commit instructions, bodies and Evidence answers. Keep review records local. Identify each current record by its actual inputs. Keep logs, classifications, performance plans and working comparisons in ignored `.cache/` and copy material conclusions into the current record.
+Commit instructions, bodies and Evidence answers. Keep review records local. Identify each current record by its inputs and record material conclusions there.
 
 | Location, when used | Owns |
 | --- | --- |
-| `docs/instructions/*.md` | Creative requirements, source boundaries and identified delegated writing choices |
-| `docs/body/settings/<domain>/<subject>.md` | One subject's facts, one file per subject |
-| `docs/body/settings/outline/index.md` | Domain and file navigation without duplicating facts |
-| `docs/body/brief/<domain>/<subject>.md` | A short's brief, one subject per file in a settings domain |
-| `docs/body/treatments/NNN-event.md` | Flat ordered events, causes, consequences, and information release |
-| `docs/body/scripts/NNN-part/NNN-episode.md` | Executable scenes and release partition, with part indexes |
-| `docs/body/screenplay/<film>/NNN-<scene>.md` | Complete final audiovisual text, one file per scene |
+| `docs/instructions/*.md` | Requirements, source limits and delegated choices |
+| `docs/body/settings/<domain>/<subject>.md` | One subject's facts per file |
+| `docs/body/settings/outline/index.md` | Domain and file links, no facts |
+| `docs/body/brief/<domain>/<subject>.md` | Short brief, one subject per file |
+| `docs/body/treatments/NNN-event.md` | Events, causes, effects and reveals |
+| `docs/body/scripts/NNN-part/NNN-episode.md` | Draft scenes and dialogue |
+| `docs/body/screenplay/<film>/NNN-<scene>.md` | Final audiovisual scene text |
 | `docs/research/index.md` | The source index |
-| `docs/research/<discipline>/<topic>.md` | The studies of each practice and style |
+| `docs/research/<discipline>/<topic>.md` | Studies of practices and styles |
 | `references/` | Retained research originals that are permitted copies |
-| Ignored `references/private/` | Retained research originals whose rights are unconfirmed |
-| `docs/contracts/work/...`, `docs/contracts/language/...` | This production's own story contracts |
-| `docs/contracts/statements/...` | This production's own contract statements, which no evidence stage selects |
+| Ignored `references/private/` | Retained originals with unconfirmed rights |
+| `docs/contracts/work/...`, `docs/contracts/language/...` | Story contracts |
 | `docs/acceptance/<film>.md` | The film's tracked acceptance record |
 | `docs/acceptance/catalog.md` | The catalog's accepted cases |
-| `docs/evidence/construction/{units,files}/<layer>/...` | Separate construction answers for units and whole files |
-| Ignored `docs/review/draft/<layer>/<relative-file>.md` | Current independent unit reviews mirroring the actual body |
-| Ignored `docs/review/draft/<layer>/verdict/index.md` | Current complete-population verdict |
+| `docs/evidence/construction/{units,files}/<layer>/...` | Evidence answers |
+| Ignored `docs/review/draft/<layer>/<relative-file>.md` | Unit reviews |
+| Ignored `docs/review/draft/<layer>/verdict/index.md` | Full verdict |
+
+Number treatments by event order and keep the event files flat. Keep first-draft scripts with their release partitions and part indexes.
+
+Keep separate construction answers for units and whole files.
+
+Unit review files mirror the manuscript, and the current verdict covers the full population.
 
 The verdict file also holds the findings and the author's decisions on them.
 
@@ -35,16 +40,22 @@ The research studies hold laws, limits and measurable targets. Their constructio
 
 The production's own story contracts supplement the shared ones and are cited as `work/...` and `language/...`. Discovery writes `work/discovery/results.md` among them.
 
-The film's record follows [delivery review](../review/delivery-review.md#acceptance-record) and the catalog's follows [catalog review](../motion/catalog-cases.md#record). See [project context](../production/project-context.md) for `PROJECT.md` and [media records](../production/media-records.md) for generation requests.
+Use the film acceptance record and catalog review for their respective verdicts. Project context owns `PROJECT.md`, and [media records](../production/media-records.md) own generation requests.
 
 A part can be an act, a release block or another division suited to the format, and an episode can hold a sequence of a continuous film without forcing an episodic release. Narrative partition and [source organization](../development/source-layout.md) are separate choices.
 
 ## Canon records
 
-Give each settings or brief subject one file in its domain. Use H1 for the subject, H2 for facets and anchored H3s for facts and decisions. Cite the fact's path and preserve its [anchor](layers/notation.md#identities).
+Give each settings or brief subject one file in its domain. Its production-relative path identifies the subject across scenes and films. Use H1 for the subject, H2 for facets and anchored H3s for facts and decisions. Cite the fact by path and [anchor](layers/notation.md#identities).
 
-For commissioned appearances on a route with no settings or brief, use `docs/instructions/appearance-<subject>.md` as the subject record. Preserve user-fixed interpretations. Embed commissioned [canon references](../image/canon-references.md) from `media/diffusion/images/<domain>/`. Report conflicting sources or instructions and resolve inconsistencies at their owner.
+Without settings or a brief, use `docs/instructions/appearance-<subject>.md` for commissioned appearances. Preserve user-fixed interpretations. Embed commissioned canon references from `media/diffusion/images/<domain>/`. Report conflicts and resolve them at their owner.
+
+### Scene elements
+
+Identify places, people, props and groups in the scene's [standing state](layers/notation.md#records). Link each subject that has a record. Give a scene-local instance a stable name only when the action tracks it. A house key and a spare key may share a design but change hands separately. Describe other dressing and crowds collectively.
+
+Keep identity through changes of holder, appearance or camera. Link new subjects to their brief or settings records when applicable. Instructions own shared subjects on routes without canon layers.
 
 ## Intake of existing work
 
-Identify supplied work by revision or retained reference. Record requirements, fixed quotations and reinterpretation limits in [instructions](planning/requirements.md#requirements). Apply the chosen route to any work adapted from it. Store a fixed screenplay verbatim in its designated location.
+Identify supplied work by revision or retained reference. Record requirements, fixed quotations and reinterpretation limits in instructions. Apply the chosen route to any work adapted from it. Store a fixed screenplay verbatim in its designated location.

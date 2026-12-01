@@ -1,39 +1,15 @@
-# Time, transitions and layers
+# Transitions and layers
 
-## Pose by time
+## Declared cuts
 
-Prepare the path, events, active constraints and required physical response once. Carry resolved entry state through cuts and layers. Sample poses as `f(plan, t)` in any order using time curves, carrier-relative transforms and any direct fit needed at that instant. Share the evaluated pose across consumers.
+Declare each cut's target action, legal window, target entry and transition kind. A plan with an undeclared cut is refused when it is built.
 
-Use closed-form paths and fits where they satisfy the constraints. Limit coupled search to the interval and degrees of freedom that need it and resolve it during preparation. Retain event states, curves or solver trajectories that preserve the checked result between events.
+Use inertialization for a change of action, redirection for a new target in the same family and phase alignment for a cyclic join. Preserve the gait phase in force at the boundary, including flight where admitted.
 
-## Transitions
-
-### Declared cuts
-
-Declare each cut's target action, legal window, target entry and transition kind. Reject undeclared cuts when building the plan.
-
-Inertialize action changes. Redirect target changes within a movement family. Join cyclic movements at the matching foot event.
-
-Declare the state each cut preserves. Plan the target action from that entry state.
-
-If the vocabulary runs transitions, the law declares its cuts and delegates blending.
-
-### Changing action
-
-At a cut into a different action, inertialize: carry the difference in pose and velocity at the cut and let it decay (Bollo 2018, "Inertialization: High-Performance Animation Transitions in Gears of War").
-
-Derive each channel's pose offset x0 and velocity offset v0 at the cut. Decay both with Bollo's quintic. If their signs differ, limit the decay time to t1 ≤ −5·x0/v0.
-
-Prepare the transition so planted feet and gripping hands retain their goals and only the free joints retain the decay. Use the displayed state on each side of the cut for verification.
-
-Blend unwrapped angles on the shortest arc ((b − a + 180) mod 360 − 180), or use quaternions.
-
-### Changing target within an action
-
-When a reach target changes, one studied model adds a minimum-jerk submovement from the old target to the new target (Flash and Hogan 1985; Flash and Henis 1991). Keep the ongoing path and the correction on the same clock, then fit the summed goal within the action's reach and contact rules.
+Keep active supports in their owners' frames across the cut until their actual release. Held objects stay held under [held objects](contacts.md#held-objects). Check corresponding channels and contacts in the displayed state on both sides of the cut.
 
 ## Layers
 
-Add gaze, breathing and expression as pose layers. Preserve the action's timing, transitions and contact goals. Use free joints or small trunk offsets that [contact fits](authoring.md#fit-order) absorb.
+Add gaze, breathing and expression as pose layers. A layer preserves the action's timing, transitions and contact goals, and moves only free joints or trunk offsets the contact fits can absorb.
 
-Blend from the layer's current state when it starts, ends or changes target. Take timing and amplitude from its study and vary them by [skill and seed](variation.md).
+A layer starts, ends and changes target from its current state, without a jump. Take its timing and amplitude from the study, and vary them by skill and seed within those bounds.

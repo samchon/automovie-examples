@@ -5,15 +5,15 @@ description: Extends the motion vocabulary with a registered row or law.
 
 # Motion laws
 
-A law deterministically plans an action from a body and inputs. Check [extension](extension.md) first. For new laws, start with [effector goals](authoring.md).
+A law deterministically plans an action from a body and inputs. Declare a new law over the installed authoring owners, and design it from [law design](law-design.md) and [effector goals](effector-goals.md).
 
 | Read | To |
 | --- | --- |
-| [Vocabulary extension](extension.md) | Find the cheapest route for an action or body the vocabulary lacks |
-| [Effector goals](authoring.md) | State movement as goals on targets, never as tuned joint angles |
-| [Law design](declaration.md) | Design a law's plan, entry state, events, outcome and time scale |
-| [Variation](variation.md) | Vary a law by parameters, skill or seed |
-| [Transitions and layers](transitions.md) | Cut a law, change its target mid-motion, or write or run a layer over it |
+| [Declaring a law](declaring.md) | Find owners in their JSDoc and write the law |
+| [Law design](law-design.md) | Hold only data, key by time, enter, time events and outcome |
+| [Effector goals](effector-goals.md) | State motion as target goals, without tuned joint angles |
+| [Transitions and layers](transitions.md) | Declare cuts and layers |
 | [Contacts](contacts.md) | Plant, grip, carry or touch |
+| [Variation](variation.md) | Vary a law by parameters, skill or seed |
 | [Verification](verification.md) | Write a law's bounded checks and review its frames |
-| [Method references](method-references.md) | Choose a law's algorithm from primary sources |
+| [Method references](method-references.md) | Find the studies and sources behind a law's choices |

@@ -1,15 +1,19 @@
 # Source review
 
-Identify the requested judgment, scope, current inputs and recipient. Use a separate review context. Label any self-review and report an unavailable review or output as unperformed. Repeat source review until its scope closes.
+Review the current inputs in a [separate context](../story/workflow/routes.md#separate-contexts). Label self-review and unperformed checks.
 
-Read the whole requested change with its callers, inputs, consumers, error paths and tests, then check it against the [development contracts](../contracts/development/SKILL.md) its declarations answer.
+Read the whole change with its callers, inputs, consumers, error paths and tests. Check it against the [development contracts](../contracts/development/SKILL.md) its declarations answer.
 
 ## Truth of answers
 
-Each answer states what the code does and claims no behavior, measurement or limit the code lacks. It cites what its [entities](../contracts/development/entities.md), [behaviors](../contracts/development/behaviors.md) or [composition](../contracts/development/composition.md) contract names for its respondent.
-
-Verify each answer against the [item's criteria](../contracts/items.md#items-and-statements), including any linked statements.
+Verify each answer against its [contract item](../contracts/items.md#item-structure), the implementation and the sources it cites. Report any behavior, measurement or limit it claims without support.
 
 ## The actual consumer
 
-Verify affected and preserved behavior through the consumer. Judge visual and motion changes on stills at the [capture times](../visual-debugging/capture.md#times). Attribute playback and [listening observations](../audio/listening.md#user-listening) to the user. Report unavailable hosts or platforms. Route repairs to development.
+Test changed and preserved behavior in the actual consumer. Trace displayed poses and joins to their supplying actions and overriding layers. Inspect the relevant surfaces in [diagnostic stills](../visual-debugging/capture.md#times). Use [video review](delivery-review.md#video) for media approval.
+
+Read each beat and study. Require a commented value for every beat element. Check comments against the beat and study, values against comments, and the exchange at intended speed against the values.
+
+Send omissions, bad comments and incorrect values to the film author, misperformed values to the action owner and writing defects through [film repairs](delivery-review.md#repairs).
+
+Attribute playback and [listening observations](../audio/listening.md#user-listening) to the person who watched or listened. Report unavailable hosts or platforms.

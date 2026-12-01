@@ -1,8 +1,8 @@
 # Method references
 
-Check installed APIs before adopting an algorithm for [a law](extension.md), retargeting or conditioning.
+The installed commands implement IK, key curves and retiming. These sources inform a law's choices and checks, and the retargeting and conditioning methods a production adopts through installed APIs.
 
-Use these sources for implementation and failure checks. Derive movement targets from the [performance study](../../story/planning/research.md#performance-study). Verify the adopted method in the intended host and output.
+Derive movement targets from the [performance study](../../story/planning/research.md#performance-study). Verify an adopted method in the intended host and output.
 
 ## Reuse and transitions
 
@@ -12,15 +12,9 @@ Use these sources for implementation and failure checks. Derive movement targets
 
 [Animation sync markers](https://dev.epicgames.com/documentation/unreal-engine/animation-sync-groups-in-unreal-engine?application_version=5.8) and [target warping windows](https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-warping-in-unreal-engine) inform how to align meaningful phases and limit target adaptation to the relevant interval. Synchronization and target fitting do not establish collision response or balance.
 
-## Effector goals
+## Timing
 
-[Full Body IK](https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-full-body-ik-in-unreal-engine) and [Two Bone IK](https://docs.unity3d.com/Packages/com.unity.animation.rigging@1.3/manual/constraints/TwoBoneIKConstraint.html) inform how to pose a body from effector goals with per-goal strength, a bend hint and per-joint limits, keeping the input pose where no goal pulls.
-
-[Flash and Hogan](https://pubmed.ncbi.nlm.nih.gov/4020415/) studied unconstrained horizontal reaches. Use its minimum-jerk model with compatible endpoint conditions. [Putnam](https://pubmed.ncbi.nlm.nih.gov/8505347/) describes the sequencing and interaction of segments in fast actions. Use measurements of the depicted action for timing and contact speed.
-
-## Prepared motion
-
-[OpenUSD splines](https://openusd.org/dev/tut_xforms.html) illustrate time curves that represent changing speed without many linear samples. [Houdini constraints](https://www.sidefx.com/docs/houdini/character/kinefx/animatestateconstraints.html) illustrate linking controls for a defined range. These workflows support the [preparation and sampling design](transitions.md#pose-by-time). Verify the implementation's contact error, solver scope and cost on its own cases.
+[Flash and Hogan](https://pubmed.ncbi.nlm.nih.gov/4020415/) studied unconstrained horizontal reaches; `AutoMovieMotionHumanPhases` applies its minimum-jerk model to progress between instants. Where the depicted endpoint conditions differ, time the phases from measurements instead. [Putnam](https://pubmed.ncbi.nlm.nih.gov/8505347/) describes the sequencing and interaction of segments in fast actions. Use measurements of the depicted action for timing and contact speed.
 
 ## Foot plants and ground
 
@@ -48,4 +42,4 @@ Use these sources for implementation and failure checks. Derive movement targets
 
 ## Procedure owners
 
-[Retargeting](../retargeting.md), [physical feedback](../physical-feedback.md) and [frame evaluation](../frame-evaluation.md) own the production procedure, [control channels](../control-channels.md) the hint's channels, and [video generation](../../video/generation.md) service integration and take adoption.
+[Retargeting](../retargeting.md), [physical feedback](../physical-feedback.md) and [frame evaluation](../frame-evaluation.md) own the production procedure, [control channels](../control-channels.md) the hint's channels, and video generation service integration and take adoption.

@@ -4,35 +4,29 @@ Assemble the delivered video to the scope in [project context](project-context.m
 
 ## Film assembly
 
-Build one film per screenplay film folder. Before rendering, check that compositions cite and realize each required scene, section and beat once.
+Build one film per screenplay folder. Check [scene realization](../contracts/development/composition.md#screenplay-realization) and [order](../contracts/development/films.md#scene-order) for missing or unintended repeated beats. Preserve scene order, cuts, pauses, transitions, titles and [control channels](../motion/control-channels.md). Schedule cuts with [frame evaluation](../motion/frame-evaluation.md).
 
-A motion hint or direct 3D film assembles its programmed scenes. A generated film assembles its finished takes.
-
-Keep each channel's meaning as the motion skill's control channels define it, and schedule frames and check both sides of every cut under [frame evaluation](../motion/frame-evaluation.md).
-
-Realize the screenplay's scene order, cuts, transitions, pauses and titles under the [composition contract](../contracts/development/composition.md#screenplay-realization). If an assembled decision fails, [repair the screenplay](../story/correction/repair.md) and rebuild the affected output.
+The render, capture and inspector use the film's `playback` transitions. `crossDissolve` mixes overlapping shots. `fade` dips through black. Both require [`seekShot`](../development/modules.md#shots-and-films).
 
 ## Render
 
-Before scaling a new host, run one small path through capture or take ingestion, a join and the encoded file, and inspect stills extracted from that file.
+For a new host or changed export, decode a shot through a join before scaling. Compare matched frames with the delivery renderer or graded take and on both sides of any conversion or lossy intermediate. Verify darks, highlights and colors under the declared color range.
 
-Iterate on stills under [segment review](../motion/segment-review.md). For a motion hint or direct 3D film, use the README command for one whole-film picture render per delivery after all review segments pass. For a generated film, assemble the accepted finished takes as the picture.
+After [segment review](../motion/segment-review.md), render the whole hint or direct 3D film with the render command. For generated film, assemble accepted finished takes. [Composite](../video/finishing.md#compositing) clean renders.
 
-Keep only the commissioned [sound](../audio/film-sound.md) and [caption tracks](captions.md). To add those streams, use a documented assembly command that supports them or an approved production tool. The scaffold's render command produces picture only. [Measure](../review/delivery-review.md#measurement-and-comparison) the assembled file against the [profile](project-context.md#the-delivery-profile).
+For a render you may need to resume, pass `--checkpoint-dir` with `--checkpoint-identity`, the SHA-256 of a manifest of the exact source, dependencies, props, assets and browser installation. Keep that manifest with the render report. Use a new folder after changing an input or render host.
+
+Include only commissioned [sound](../audio/film-sound.md) and [captions](captions.md). The render command encodes picture and the film's soundtrack. Use a supporting documented assembly command or approved tool for additional streams. [Measure](../review/delivery-review.md#measurement-and-comparison) the assembled file against the [profile](project-context.md#the-delivery-profile).
 
 ## Repair and delivery
 
-Fix defects at their owners. Use [entity work](../development/entities.md) for form, motion for performance and timing, [audio](../audio/SKILL.md) for sound, generation for takes, [development](../development/SKILL.md) for code and [repair](../story/correction/repair.md) for narrative. Rebuild and inspect affected outputs.
+Follow [delivery repairs](../review/delivery-review.md#repairs) for a failed cut. Hand off the candidate with:
 
-Hand off the following, without secrets, for [delivery review](../review/delivery-review.md) to accept:
+- revision, media IDs, fixed inputs, source, dependencies and rerun commands
+- checks, observers and outstanding limits;
+- for a hint, shot names, frame ranges, cameras and lenses;
+- rights, attribution, generation requests and the derivatives they produced;
+- takes with content credentials and the locked cut's required disclosures
+  - Include a cue sheet if required.
 
-- the accepted output revision and its media identities;
-- the fixed inputs, source entry and dependencies;
-- for a whole motion hint, a shot list of each shot's name, frame range, resolved camera and decided lens;
-- the commands that reproduce it;
-- the checks observed, by whom, and what only the user watched or heard;
-- rights and attribution, with each generation request traceable to the derivatives the film uses;
-- a music cue sheet from the locked cut, where the release asks for one;
-- the takes that carry content credentials;
-- the disclosure the release owes;
-- the remaining limits.
+Take frame ranges from `cut` in the [verified render report](media-records.md#render-reports). Keep secrets out of the handoff.

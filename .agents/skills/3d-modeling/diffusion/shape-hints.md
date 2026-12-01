@@ -5,7 +5,7 @@ Start with the existing geometry. Choose a technique by what must hold. See [3D 
 | Technique | What must hold |
 | --- | --- |
 | Geometry condition | The layout and proportions, while detail is added |
-| Texture on the given mesh | The geometry exactly, while only appearance is added |
+| Texture on the given mesh | Exact geometry while adding appearance |
 | Refinement of the given mesh | The silhouette, while surface detail is added |
 | Views rendered from the shape | The layout, when no model takes a shape |
 | Pose condition and rigging onto the given skeleton | A body's skeleton |
@@ -18,11 +18,11 @@ Geometry conditioning guides a new mesh's layout and proportions. Supply appeara
 
 ### Texture on the given mesh
 
-A texturing model paints the given mesh from a prompt or a reference image and keeps its geometry exactly, so use it once the shape is final; on a coarse form it only paints the primitives.
+A texturing model paints the given mesh from a prompt or a reference image and keeps its geometry exactly. Use it once the shape is final: on a coarse form it only paints the primitives.
 
 ### Refinement of the given mesh
 
-A refiner adds geometric detail to a mesh from a reference image, anchored to its voxels, and expects a mesh already near the final shape, far finer than a few primitives.
+A refiner adds geometric detail to a mesh from a reference image, anchored to its voxels. It expects a mesh already near the final shape, far finer than a few primitives.
 
 ### Views rendered from the shape
 

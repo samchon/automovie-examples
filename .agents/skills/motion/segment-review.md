@@ -1,17 +1,19 @@
 # Segment review
 
-Review each finished short segment with its adopted scene, view and clock before extending it, so defects do not spread through unreviewed motion. The visual debugging skill owns repeatable observation conditions and cost.
+As film author, inspect each segment as soon as it plays. Clear its windows before widening and watch the assembled draft continuously at 1× before handoff.
+
+## Review windows
+
+Inspect the exact cut in order under the [capture timing rules](../visual-debugging/capture.md#times). Check both sides of each join.
+
+Keep the render and captures. Record the revision, hash, scene, frame range, actor and prop entry and exit states, findings and decisions in the [acceptance record](../review/delivery-review.md#acceptance-record).
+
+Resume from the saved render or the same registered subject. Use `pnpm run motion:take save` and `open` to recover a supported take's entry recipe and bindings.
 
 ## What to look at
 
-Capture and read each full review segment at the [specified times](../visual-debugging/capture.md#times). Use the README's exact frame or time options for consecutive frames at exchanges, contacts, cuts and joins.
-
-Open the full-size stills as [stills and sheets](../visual-debugging/capture.md#stills-and-sheets) sets, add a second named view as [views](../visual-debugging/capture.md#views) sets, and use `joint` marks where the capture offers them.
-
-Judge the segment's staging, camera and timing and how its accepted cases join, under [motion judgment](judgment.md). A case that no longer convinces as the depicted practice returns to its [catalog case](catalog-cases.md).
+Check every actor in the [delivery camera](staging.md#the-view) against the beat and its study. At joins, check support, direction, speed and possession.
 
 ## Review rounds
 
-Review segments in film order. Inspect all stills, fix findings at their owners and recapture the affected interval and its seam to the next segment. Close the segment before proceeding.
-
-Accepted segments do not establish the whole film; [video review](../review/delivery-review.md#video) reviews the assembled one.
+Recheck repaired windows and adjacent joins. Isolate module defects in a catalog case. Finish with [whole-cut review](../review/delivery-review.md#video).

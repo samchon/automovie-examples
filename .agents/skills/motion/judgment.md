@@ -1,37 +1,39 @@
 # Motion judgment
 
-How an author or a reviewer decides whether a performed action works, in a catalog case, a segment or the assembled film.
-
-Answer from the pictures. A passing check, a count of captured sheets, a hash or a clean report shows that something ran, never how it looks.
+Judge the performed action in its catalog case, scene or finished film.
 
 ## Questions
 
-Judge the complete performed action on stills captured under the [capture plan](../visual-debugging/capture.md#plan), at the [times](../visual-debugging/capture.md#times) it sets, opening full-size stills as [stills and sheets](../visual-debugging/capture.md#stills-and-sheets) sets.
+Use [diagnostic stills](../visual-debugging/capture.md#times) for spatial questions.
 
 ### Form
 
-Are the complete forms correctly proportioned, oriented and attached beside the bodies and objects they meet, at the camera's use scale?
+At the film camera's scale, do the proportions, orientation and attachments hold alongside the bodies and objects they meet?
 
 ### Action
 
-Do preparation, support, body movement, contact and recovery connect into the intended action, including the counterpart's response? Deliberate stillness remains valid.
+Do posture, preparation, support and recovery read as this person's behavior and practiced style? For a reaction to contact, locate the surface meeting at or before its onset. Check clearance and plants or grasps relative to their moving support. If perspective hides the contact, use another view or measure the posed surfaces under [frame evaluation](frame-evaluation.md).
 
-At an interruption or exchange, inspect load transfer, the displayed contact surfaces and what each person carries into the next action. Check selected frames around the resolved event as well as its exact time through [frame evaluation](frame-evaluation.md).
+### Pace
+
+Do each participant's speed, effort, spacing and timing perform what the beat shows? For skilled practice, do the cues, spacing, simultaneous responses and elapsed times match the study? Measure intervals and spacing at times sampled under [frame evaluation](frame-evaluation.md).
 
 ### Staging
 
-Do blocking and camera preserve the required geography, participants, contacts and reactions through the action and its joins? [The view](staging.md#the-view) lists what each shot must show.
+Can the viewer follow the required geography, action and response through the cut? Check the [intended view](staging.md#the-view), including what it deliberately withholds.
 
 ### Outcome
 
-Does the picture show the screenplay's outcome, rather than only an event named for it?
+What in the picture delivers the intended outcome?
 
 ## Findings
 
-Record each finding with the cells that show it, the requirement it fails and its repair owner. Trace the cause through authored input, composition, package output and drawing under [correction rounds](../visual-debugging/correction-rounds.md#causes).
+Record the time or frames, the failed requirement and the repair owner. Trace the cause under [correction rounds](../visual-debugging/correction-rounds.md#causes).
 
 ## Before widening
 
-Accept one representative exchange on full-size stills before composing the rest of the film.
+Stage the decisive passage and its lead-in and consequence with coarse cast, props, obstacles and timing cues. Watch it at 1× in the intended view and clear segment review before widening.
 
-Measure that exchange's evaluation and capture cost. Plan the whole film under [stage caches](../production/stage-caches.md).
+Use the registered film's source, camera and participant identities. Mount the passage's participants, props and entry state before preparing unrelated performances. Preserve the realized support, direction, speed and custody at each join. Recheck a new participant or prop when it can change the event or hide it.
+
+If the preview drops frames, use a timed export. Keep the pace judgment open until someone watches the passage at speed. Measure evaluation and capture cost before planning the whole-film render. Check new conditions as they enter the film.

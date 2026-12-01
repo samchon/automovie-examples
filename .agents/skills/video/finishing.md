@@ -1,6 +1,6 @@
 # Finishing
 
-Before [assembly](../production/assembly.md), repair, upscale, conform and match each accepted take in order. Keep derivatives beside the original under [media records](../production/media-records.md#records). Follow [film sound](../audio/film-sound.md) for sound.
+Before assembly, repair, upscale, conform and match each accepted take in order. Composite clean renders as compositing sets. Keep derivatives beside the original under [media records](../production/media-records.md#records). Follow [film sound](../audio/film-sound.md) for sound.
 
 ## Finishing steps
 
@@ -17,8 +17,6 @@ A dubbing model regenerates the head and body around the mouth, follows the take
 
 Compare untouched frames at matched times and step through the repair boundaries. Re-encoding can affect both.
 
-Composite legible text, signs and logos in post from their own clean render, because models garble lettering.
-
 ### Upscaling
 
 Upscale only the selected, repaired take. Verify identity on stills after generative upscaling and check the [delivery profile](../production/project-context.md#the-delivery-profile).
@@ -29,7 +27,7 @@ Generate at the model's frame rate, and conform each take to the delivery profil
 
 | Method | Cost |
 | --- | --- |
-| Interpolation | It invents the frames at a contact, so check consecutive frames there |
+| Interpolation | Invents contact frames. Check consecutive frames there |
 | Speed change | It changes the running time and the pitch of generated sound |
 | Duplicated or dropped frames | Motion judders |
 
@@ -39,8 +37,18 @@ Read take color tags. Record one working color space in project context and assi
 
 Match neighboring takes in color and exposure by grading, never by regenerating. A shared grain or texture over the film hides their differing sharpness.
 
+## Compositing
+
+Composite a clean render's graphics over the assembled film. Composite whole 3D subjects over their take, before assembly.
+
+Composite legible text, signs, screens and logos in post from their own clean render, because models garble lettering. For surface graphics, flat lettering included, that render is the `graphics` guide pass of the render command's `--passes` option. Composite it by the alpha convention its `record.json` names. Raised lettering is ordinary geometry and stays out of that pass, so lift it from the beauty pass through its node's mask region.
+
+The `graphics` pass goes through a transition as the picture does, so composite it frame for frame, without cutting it at the transition.
+
+To composite whole 3D subjects over a generated take, render the film with the render command's `--background transparent` option. Use either render only under the [render report check](../production/media-records.md#render-reports) of its folder.
+
 ## Provenance and disclosure
 
-Record credentials and watermarks under [media records](../production/media-records.md#records). Preserve signed originals and required markers. Pass them to [assembly](../production/assembly.md#repair-and-delivery).
+Record credentials and watermarks under [media records](../production/media-records.md#records). Preserve signed originals and required markers. Include them at handoff.
 
 A film made with generated video may owe a disclosure where it is released, such as under [Article 50 of the EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50) or a video platform's rules. Ask the user which one the release owes, and record it in the [delivery profile](../production/project-context.md#the-delivery-profile).

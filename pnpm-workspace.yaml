@@ -16,8 +16,8 @@ catalogs:
     "@automovie/viewer": link:../packages/viewer
     automovie: link:./tools
   three:
-    three: ^0.186.0
-    "@types/three": ^0.186.0
+    three: ^0.187.0
+    "@types/three": ^0.187.0
   react:
     react: ^19.2.0
     react-dom: ^19.2.0
@@ -31,15 +31,16 @@ catalogs:
     pngjs: ^7.0.0
     "@types/pngjs": ^6.0.5
   samchon:
-    "@nestia/e2e": ^12.1.0
-    "@ttsc/lint": ^0.37.0
-    ttsc: ^0.37.0
-    "@wrtnlabs/evidence": ^0.8.2
+    "@nestia/e2e": ^14.3.1
+    "@ttsc/lint": ^0.39.0
+    ttsc: ^0.39.0
+    "@wrtnlabs/evidence": ^0.11.1
   utils:
     "@types/node": ^22.19.17
   typescript:
     typescript: ^7.0.2
   vite:
+    esbuild: ^0.21.5
     vite: ^5.4.10
   gltf:
     "@gltf-transform/core": ^4.5.0
@@ -50,3 +51,13 @@ allowBuilds:
   onnxruntime-node: false
   protobufjs: false
   sharp: false
+minimumReleaseAgeExclude:
+  - "@ttsc/darwin-arm64@0.39.0"
+  - "@ttsc/darwin-x64@0.39.0"
+  - "@ttsc/lint@0.39.0"
+  - "@ttsc/linux-arm64@0.39.0"
+  - "@ttsc/linux-arm@0.39.0"
+  - "@ttsc/linux-x64@0.39.0"
+  - "@ttsc/win32-arm64@0.39.0"
+  - "@ttsc/win32-x64@0.39.0"
+  - ttsc@0.39.0

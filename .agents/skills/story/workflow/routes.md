@@ -6,7 +6,7 @@
 
 Use the long route for causes, setups and payoffs that span many scenes or releases. Use the short route for films of a few minutes whose events fit in one screenplay, including shorts that share a world.
 
-Record the choice in [project context](../../production/project-context.md). In an AutoMovie workspace the production's folder fixes it: `movies/shorts/<name>` runs the short route and `movies/series/<name>` the long route.
+Record the route in `PROJECT.md`. In a workspace, `movies/shorts/<name>` takes the short route and `movies/series/<name>` the long route.
 
 Asset-only work has no narrative: choose its form and scale through [direction](../planning/direction.md), and make the complete work unless the user authorizes a slice.
 
@@ -16,7 +16,7 @@ At intake, use the user's explicit choice or ask which approach they want. Recor
 
 | Choice | Narrative passes | Screenplay |
 | --- | --- | --- |
-| This workflow, recommended | The route's | The writer develops the screenplay through them |
+| This workflow, recommended | The route's | Develop through those layers |
 | Without this workflow | None | The writer [writes it directly](#direct-writing) |
 | The user's, refined | The route's | Material, through [intake](../document-layout.md#intake-of-existing-work) |
 | The user's, fixed | None | [Used exactly as given](#fixed-screenplay) |
@@ -31,7 +31,7 @@ Settle [undelegated creative choices](../planning/requirements.md#asking-the-use
 
 ## One chain
 
-Trace commissioned video from settings or brief through screenplay, entities, needed motion laws, tests, accepted [catalog cases](../../motion/catalog-cases.md), scene compositions and film. With no narrative pass, use instructions in place of settings or brief.
+Trace commissioned video from settings or brief through screenplay, entities, needed motion laws, verified capabilities, scene compositions and film. With no narrative pass, use instructions in place of settings or brief.
 
 Cite the preceding decisions each stage realizes.
 
@@ -43,4 +43,4 @@ Start an authorized fresh context with the author's model. Pass the job and inpu
 
 ## Completion
 
-For a route with narrative passes, finish the required layer reviews and repairs. Verify parent coverage and read the unfiltered Evidence report while the required stages are active. Follow [closed passes](../correction/repair.md#closed-passes) for completed layers. Keep the manuscript revision and any open diagnostics with the handoff.
+For each narrative pass, read the unfiltered Evidence report while its required stages are active. Check parent coverage and the reviewer's unit records and verdict against the manuscript revision. Finish the route's repairs and hand off the revision reviewed, subsequent changes and any open diagnostics under [closed passes](../correction/repair.md#closed-passes).

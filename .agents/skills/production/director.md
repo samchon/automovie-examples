@@ -1,17 +1,33 @@
 # Production director
 
-The main agent directs every commission, including a single image, motion or sound. Make [creative decisions](../story/planning/direction.md) within the user's delegation. Decide whether each handoff serves the commission.
+Direct the commission within the user's [delegated choices](../story/planning/direction.md).
 
 ## Assignments
 
-After [intake](project-context.md#intake), give new narrative and revisions to a writer subagent, including [direct writing](../story/workflow/routes.md#direct-writing). Supply the instructions, source material and expected deliverable.
+Confirm [scope and authority](project-context.md#intake). [Register required production checks](checks.md) before drafting. Give the writer the instructions, inputs and deliverable. Follow the user's authority over roles and worker count. Assign [separate contexts](../story/workflow/routes.md#separate-contexts) to the writer and, when required, the Evidence answerer and independent reviewer. The independent reviewer owns the verdict. [Resume interrupted workers](../multi-agent/SKILL.md#continuing) when needed.
 
-At a narrative pass's Evidence step, start a separate [Evidence answerer](../story/answers.md) subagent. Return manuscript gaps to the writer. At review, start an [independent reviewer](../review/independent-reading.md) subagent with the annotation-free manuscript. The reviewer owns the verdict. The writer accepts or declines findings under [findings and decisions](../review/narrative-rounds.md#findings-and-decisions).
+### First programming assignment
+
+At the start of commissioned performance, choose the smallest passage of the registered film that lets you judge the decisive screen relationship. Give the film author its lead-in, consequence and delivery view. Name the people and props that can change contact, placement or visibility. Mark layout-only participants separately. Keep the screenplay, the commissioned running time and every required role.
+
+Have the author stage the passage under [passage judgment](../motion/judgment.md#before-widening). Ask for the [first scoped check](checks.md#first-witness) when its witness exists. Record what played, what remained unavailable and the next decision under [passage observations](../review/delivery-review.md#passage-observations).
+
+Route each finding by its cause. Send an offscreen action to staging or camera, a refused law to its package owner and missing story intent to the author. Send a check that cannot bind its source or inputs to its author. Send a dropped or truncated delivery frame to [assembly](assembly.md#render). Accept a deliberate hold when its lead-in and consequence make it readable at speed. Keep independent playable work moving when another role or package is unavailable. Keep a dependent event pending when its missing role can change the action or view.
 
 ## Judgment and revision
 
-Inspect the submitted work against the commission and the current stage's skill. Read a screenplay as the film it would make. Check what the viewer would see or hear and whether it achieves the intended effect. Test an asset in its [commissioned use](../review/delivery-review.md#assets).
+At each handoff:
 
-Return work that falls short, even after passing validation or independent review. Show the responsible worker the passage or artifact, the loss it causes and what the revision must preserve. Send findings together and inspect the repair before advancing. Accept a deliberate choice that achieves the intended effect.
+- Inspect the artifact, subject records and cited studies.
+  - Inspect the [commissioned references](../review/delivery-review.md#assets).
+- Read the screenplay in viewing order.
+  - Follow people and props. Check timing, space and intended effect.
+- Test any standalone asset in its commissioned use. Record your judgment.
+- Locate issues with reports.
+  - Verify independent verdicts and active Evidence at the inspected revision.
+- Leave unobserved work pending.
+  - Only active Evidence checks the current respondent.
 
-Respect [closed passes](../story/correction/repair.md#closed-passes). Revisiting a settled finding requires new evidence. Refer changes to a [fixed screenplay](../story/workflow/routes.md#fixed-screenplay) or another user-reserved choice to the user.
+Batch findings. Give each repair owner the location, observed loss and what to preserve. Inspect the revision and any retake joins. Honor [closed passes](../story/correction/repair.md#closed-passes) and refer changes to [fixed text](../story/workflow/routes.md#fixed-screenplay) or reserved decisions to the user.
+
+For a programmed film, inspect the [registered cases](../motion/catalog-cases.md#record) and require [source review](../review/source-review.md#the-actual-consumer). Watch the exact cut at 1× and inspect decisive frames yourself. Give the independent viewer the complete candidate. Approve only after independent viewing and verified repairs. [Record your decision](../review/delivery-review.md#acceptance-record) on that cut.

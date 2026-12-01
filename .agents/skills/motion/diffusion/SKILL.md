@@ -12,9 +12,9 @@ Use a model the user chooses only for movement the installed vocabulary lacks.
 | Read | To |
 | --- | --- |
 | [Motion models](models.md) | Choose a generator or a pose estimator |
-| [Hints](hints.md) | Bring the composed performance to a model, and check that the result keeps it |
+| [Hints](hints.md) | Supply the composed performance and check the model preserves it |
 | [Clips](clips.md) | Check a generated or captured clip and its licenses |
-| [Tracing](tracing.md) | Trace a performer in footage into a clip, keys or a study's measurements |
+| [Tracing](tracing.md) | Extract a clip, keys or study measurements from footage |
 
 Generate a stretch the user chose in these steps:
 
@@ -23,6 +23,6 @@ Generate a stretch the user chose in these steps:
 3. Hint it from the composed performance.
 4. Freeze the result and check it as a clip.
 5. [Retarget](../retargeting.md) it onto the cast member's polygon man, then run the [hint checks](hints.md#checks).
-6. Accept it in the catalog as a [retargeted clip](../catalog-cases.md#what-each-case-owes).
+6. Review the [retargeted clip](../catalog-cases.md#what-each-case-owes) in its commissioned use or a separate case.
 
-The checks of steps 4 and 5 are that catalog case's tests.
+Use the clip and retargeting checks as the evidence for step 6.

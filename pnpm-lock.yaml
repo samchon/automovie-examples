@@ -219,24 +219,24 @@ catalogs:
       version: 19.3.1
   samchon:
     '@nestia/e2e':
-      specifier: ^12.1.0
-      version: 12.1.0
+      specifier: ^14.3.1
+      version: 14.4.0
     '@ttsc/lint':
-      specifier: ^0.37.0
-      version: 0.37.1
+      specifier: ^0.39.0
+      version: 0.39.0
     '@wrtnlabs/evidence':
-      specifier: ^0.8.2
-      version: 0.8.2
+      specifier: ^0.11.1
+      version: 0.11.1
     ttsc:
-      specifier: ^0.37.0
-      version: 0.37.1
+      specifier: ^0.39.0
+      version: 0.39.0
   three:
     '@types/three':
-      specifier: ^0.186.0
-      version: 0.186.0
+      specifier: ^0.187.0
+      version: 0.187.0
     three:
-      specifier: ^0.186.0
-      version: 0.186.1
+      specifier: ^0.187.0
+      version: 0.187.0
   typescript:
     typescript:
       specifier: ^7.0.2
@@ -246,6 +246,9 @@ catalogs:
       specifier: ^22.19.17
       version: 22.20.5
   vite:
+    esbuild:
+      specifier: ^0.21.5
+      version: 0.21.5
     vite:
       specifier: ^5.4.10
       version: 5.4.21
@@ -301,17 +304,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       three:
         specifier: catalog:three
-        version: 0.186.1
+        version: 0.187.0
     devDependencies:
       '@automovie/evidence':
         specifier: catalog:automovie
         version: link:../../../../packages/evidence
       '@nestia/e2e':
         specifier: catalog:samchon
-        version: 12.1.0
+        version: 14.4.0
       '@ttsc/lint':
         specifier: catalog:samchon
-        version: 0.37.1(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
       '@types/node':
         specifier: catalog:utils
         version: 22.20.5
@@ -320,10 +323,10 @@ importers:
         version: 19.3.0
       '@types/three':
         specifier: catalog:three
-        version: 0.186.0
+        version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: catalog:samchon
-        version: 0.8.2(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -335,7 +338,7 @@ importers:
         version: 1.65.0
       ttsc:
         specifier: catalog:samchon
-        version: 0.37.1(typescript@7.0.2)
+        version: 0.39.0(typescript@7.0.2)
       typescript:
         specifier: catalog:typescript
         version: 7.0.2
@@ -383,17 +386,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       three:
         specifier: catalog:three
-        version: 0.186.1
+        version: 0.187.0
     devDependencies:
       '@automovie/evidence':
         specifier: catalog:automovie
         version: link:../../../../packages/evidence
       '@nestia/e2e':
         specifier: catalog:samchon
-        version: 12.1.0
+        version: 14.4.0
       '@ttsc/lint':
         specifier: catalog:samchon
-        version: 0.37.1(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
       '@types/node':
         specifier: catalog:utils
         version: 22.20.5
@@ -402,10 +405,10 @@ importers:
         version: 19.3.0
       '@types/three':
         specifier: catalog:three
-        version: 0.186.0
+        version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: catalog:samchon
-        version: 0.8.2(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -417,7 +420,74 @@ importers:
         version: 1.65.0
       ttsc:
         specifier: catalog:samchon
-        version: 0.37.1(typescript@7.0.2)
+        version: 0.39.0(typescript@7.0.2)
+      typescript:
+        specifier: catalog:typescript
+        version: 7.0.2
+      vite:
+        specifier: catalog:vite
+        version: 5.4.21(@types/node@22.20.5)
+
+  movies/shorts/sdk-checks:
+    dependencies:
+      '@automovie/archetypes':
+        specifier: catalog:automovie
+        version: link:../../../../packages/archetypes
+      '@automovie/engine':
+        specifier: catalog:automovie
+        version: link:../../../../packages/engine
+      '@automovie/human':
+        specifier: catalog:automovie
+        version: link:../../../../packages/human
+      '@automovie/interface':
+        specifier: catalog:automovie
+        version: link:../../../../packages/interface
+      '@automovie/motions':
+        specifier: catalog:automovie
+        version: link:../../../../packages/motions
+      '@automovie/render':
+        specifier: catalog:automovie
+        version: link:../../../../packages/render
+      '@automovie/viewer':
+        specifier: catalog:automovie
+        version: link:../../../../packages/viewer
+      playwright-core:
+        specifier: catalog:media
+        version: 1.65.0
+      react:
+        specifier: catalog:react
+        version: 19.3.1
+      react-dom:
+        specifier: catalog:react
+        version: 19.3.1(react@19.3.1)
+      three:
+        specifier: catalog:three
+        version: 0.187.0
+    devDependencies:
+      '@ttsc/lint':
+        specifier: catalog:samchon
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
+      '@types/node':
+        specifier: catalog:utils
+        version: 22.20.5
+      '@types/react':
+        specifier: catalog:react
+        version: 19.3.0
+      '@types/three':
+        specifier: catalog:three
+        version: 0.187.0
+      automovie:
+        specifier: catalog:automovie
+        version: link:../../../tools
+      esbuild:
+        specifier: catalog:vite
+        version: 0.21.5
+      ffmpeg-static:
+        specifier: catalog:media
+        version: 5.3.0
+      ttsc:
+        specifier: catalog:samchon
+        version: 0.39.0(typescript@7.0.2)
       typescript:
         specifier: catalog:typescript
         version: 7.0.2
@@ -465,17 +535,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       three:
         specifier: catalog:three
-        version: 0.186.1
+        version: 0.187.0
     devDependencies:
       '@automovie/evidence':
         specifier: catalog:automovie
         version: link:../../../../packages/evidence
       '@nestia/e2e':
         specifier: catalog:samchon
-        version: 12.1.0
+        version: 14.4.0
       '@ttsc/lint':
         specifier: catalog:samchon
-        version: 0.37.1(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
       '@types/node':
         specifier: catalog:utils
         version: 22.20.5
@@ -484,10 +554,10 @@ importers:
         version: 19.3.0
       '@types/three':
         specifier: catalog:three
-        version: 0.186.0
+        version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: catalog:samchon
-        version: 0.8.2(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -499,7 +569,92 @@ importers:
         version: 1.65.0
       ttsc:
         specifier: catalog:samchon
-        version: 0.37.1(typescript@7.0.2)
+        version: 0.39.0(typescript@7.0.2)
+      typescript:
+        specifier: catalog:typescript
+        version: 7.0.2
+      vite:
+        specifier: catalog:vite
+        version: 5.4.21(@types/node@22.20.5)
+
+  movies/shorts/slam-dunk-10s:
+    dependencies:
+      '@automovie/archetypes':
+        specifier: catalog:automovie
+        version: link:../../../../packages/archetypes
+      '@automovie/engine':
+        specifier: catalog:automovie
+        version: link:../../../../packages/engine
+      '@automovie/human':
+        specifier: catalog:automovie
+        version: link:../../../../packages/human
+      '@automovie/ingest':
+        specifier: catalog:automovie
+        version: link:../../../../packages/ingest
+      '@automovie/interface':
+        specifier: catalog:automovie
+        version: link:../../../../packages/interface
+      '@automovie/motions':
+        specifier: catalog:automovie
+        version: link:../../../../packages/motions
+      '@automovie/recovery':
+        specifier: catalog:automovie
+        version: link:../../../../packages/recovery
+      '@automovie/render':
+        specifier: catalog:automovie
+        version: link:../../../../packages/render
+      '@automovie/viewer':
+        specifier: catalog:automovie
+        version: link:../../../../packages/viewer
+      playwright-core:
+        specifier: catalog:media
+        version: 1.65.0
+      react:
+        specifier: catalog:react
+        version: 19.3.1
+      react-dom:
+        specifier: catalog:react
+        version: 19.3.1(react@19.3.1)
+      three:
+        specifier: catalog:three
+        version: 0.187.0
+    devDependencies:
+      '@automovie/evidence':
+        specifier: catalog:automovie
+        version: link:../../../../packages/evidence
+      '@nestia/e2e':
+        specifier: catalog:samchon
+        version: 14.4.0
+      '@ttsc/lint':
+        specifier: catalog:samchon
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
+      '@types/node':
+        specifier: catalog:utils
+        version: 22.20.5
+      '@types/react':
+        specifier: catalog:react
+        version: 19.3.0
+      '@types/three':
+        specifier: catalog:three
+        version: 0.187.0
+      '@wrtnlabs/evidence':
+        specifier: catalog:samchon
+        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
+      automovie:
+        specifier: catalog:automovie
+        version: link:../../../tools
+      esbuild:
+        specifier: catalog:vite
+        version: 0.21.5
+      ffmpeg-static:
+        specifier: catalog:media
+        version: 5.3.0
+      playwright:
+        specifier: catalog:media
+        version: 1.65.0
+      ttsc:
+        specifier: catalog:samchon
+        version: 0.39.0(typescript@7.0.2)
       typescript:
         specifier: catalog:typescript
         version: 7.0.2
@@ -547,17 +702,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       three:
         specifier: catalog:three
-        version: 0.186.1
+        version: 0.187.0
     devDependencies:
       '@automovie/evidence':
         specifier: catalog:automovie
         version: link:../../../../packages/evidence
       '@nestia/e2e':
         specifier: catalog:samchon
-        version: 12.1.0
+        version: 14.4.0
       '@ttsc/lint':
         specifier: catalog:samchon
-        version: 0.37.1(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
       '@types/node':
         specifier: catalog:utils
         version: 22.20.5
@@ -566,10 +721,10 @@ importers:
         version: 19.3.0
       '@types/three':
         specifier: catalog:three
-        version: 0.186.0
+        version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: catalog:samchon
-        version: 0.8.2(ttsc@0.37.1(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -581,7 +736,7 @@ importers:
         version: 1.65.0
       ttsc:
         specifier: catalog:samchon
-        version: 0.37.1(typescript@7.0.2)
+        version: 0.39.0(typescript@7.0.2)
       typescript:
         specifier: catalog:typescript
         version: 7.0.2
@@ -736,8 +891,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@nestia/e2e@12.1.0':
-    resolution: {integrity: sha512-WjhNi9YGBDPEq5ik8ApgTPxI6RxezzWdvDiBx7hmqnhEKqzdHxGD5T+aleuNkJdvKYPrSdS0crDynLfe+38fMw==}
+  '@nestia/e2e@14.4.0':
+    resolution: {integrity: sha512-pPmw9+ohr+/GPWpgd+W226Jo9WQ9h+CVySWRslzi3im+jaiEcaQnMLz0398ZlyDhMUWsZbzFCKKZC47iE0XXOw==}
 
   '@prisma/prisma-schema-wasm@7.10.0-2.d0368e25c88e68caa4d283b5f2d88d1b76ed9356':
     resolution: {integrity: sha512-loEbWBr+xUSqtIYaoJCrIuDeVs/fSY29Efshp+3rrTgQtyEqJ2iGuLTt9XnRZYBUE+eWC8ps0nOblyckgBehJQ==}
@@ -885,43 +1040,43 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@ttsc/darwin-arm64@0.37.1':
-    resolution: {integrity: sha512-Stk4DOgnWy1A/DrdXj7qqGBZxLAOfbU0V7iSaHoOi7OY8Q7e/CWOa2qvVxiygxCzfCTE9BlpZnkQpuwYLDmgow==}
+  '@ttsc/darwin-arm64@0.39.0':
+    resolution: {integrity: sha512-x3GiIF/ifFJF2GPoO+jE0dRgjchTsC+EKoovhRxjF8O5z8bZSN6KoZd5c2pV7r/e3/8bWXeGcnB/YNqP/g+SKA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@ttsc/darwin-x64@0.37.1':
-    resolution: {integrity: sha512-8GRnWDx+H0lv2EFMRkyuXc5yexADrE9HcZYdDWUc5PFxAL+uGoFm9EbJCRt3SMmYH+V0/p1J5Kaw6K1JuUhXcQ==}
+  '@ttsc/darwin-x64@0.39.0':
+    resolution: {integrity: sha512-8N7UIFhCINw6SsKGwrFC9Axxhq1kbs2wKE4nPAuoGVrxhKou7xMZOBtcaJ623d407XgeFL4N0Fuz4jN2jTuDQQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@ttsc/lint@0.37.1':
-    resolution: {integrity: sha512-HXi59npKPJhpwSP45o05OVF7fC9wNCfIBgRh19z+rIJTm2es17My4ypL5g3cdJIstNVhEcqdd9KRZIJYOuyZ8Q==}
+  '@ttsc/lint@0.39.0':
+    resolution: {integrity: sha512-UaowMsQD14If20CRcAPNSYwbGrtM6ICUWH/5gqbGSklh26+eY+vpsAPJlB6p6/nIIxRReiZ/a2agAe307CsCSg==}
     peerDependencies:
-      ttsc: ^0.37.1
+      ttsc: ^0.39.0
 
-  '@ttsc/linux-arm64@0.37.1':
-    resolution: {integrity: sha512-yvGJGH+mecVbl4+bJY/Ok67bzgVSLCVnF3flFWvcnsgmDCIG4AXXr/k24LXAXABT+aUNaVw8MxpvFnkvnMPK9Q==}
+  '@ttsc/linux-arm64@0.39.0':
+    resolution: {integrity: sha512-nUfXOF8lszafeumGlQixZc9eTkAal2cIrV2KKdwl+UEGQWpI9wcCgsfffdXYZrFWzc5PtrgpJtHSVb3YGjXdBg==}
     cpu: [arm64]
     os: [linux]
 
-  '@ttsc/linux-arm@0.37.1':
-    resolution: {integrity: sha512-7cMkbWEQZi6uNy73XzYeh6YJCBB4KOhsofT8/mF5CVTdiw+Ogwg+bl6JO2h2yasrzPV3ZzjWLbVunNV0Apx/Dg==}
+  '@ttsc/linux-arm@0.39.0':
+    resolution: {integrity: sha512-vSnIqkSLwMVfwbtrEKqqT1nUFmJPdbyQOGYB6f1voXOB5rDzwFpnC4Nq1DBNxxvfHq2YNOOv8LK9+GvKpAavyQ==}
     cpu: [arm]
     os: [linux]
 
-  '@ttsc/linux-x64@0.37.1':
-    resolution: {integrity: sha512-3h/y6nh1VlaWv09IuXxxq6gfyzUHjkvoci+P20p3qkwlF3MCmHkHxwO6d5iTP70wmjiLbU7IKMrkpxqSMXRH2w==}
+  '@ttsc/linux-x64@0.39.0':
+    resolution: {integrity: sha512-LQPVRzbq2/6YG3j6Ylsn05RGPMs/QzzMpntoJJddTvlnkt2W/TRVjR0tOWI/qlB8z5VjHBo/rKJpxljpap1zlg==}
     cpu: [x64]
     os: [linux]
 
-  '@ttsc/win32-arm64@0.37.1':
-    resolution: {integrity: sha512-Zasl1SVD2duzcRlM3vNwprBjrhNIlJNu0zh/Lef6pLqMM5/x6NJoZYgUOY9FqFHvlZMt1Bf2NgkA9JUdyLihwQ==}
+  '@ttsc/win32-arm64@0.39.0':
+    resolution: {integrity: sha512-eUY8sNC1UY/kioxXvahlOQac8mY4Zpq+56WguplSvp7ICYxhfWDgf0Xt5atuClOf1h3u+9iyCo55zPOeCDVGrw==}
     cpu: [arm64]
     os: [win32]
 
-  '@ttsc/win32-x64@0.37.1':
-    resolution: {integrity: sha512-2v5vyAvbsVFzIktaCeKzOmXpKtpD8Rcwya0OgsB9pZTfdkpbZtCOYFfMRLQhlBGw0AvDlR2DRly6h188uR+F3g==}
+  '@ttsc/win32-x64@0.39.0':
+    resolution: {integrity: sha512-BxebzKYj3Uk1f6k7SvO+GnfCXXi6QuymgbGtb8m7iES8T7kBvLG7ZEPhn4XP/2UZ/7cUQbNA1xkBEetWqiBIMQ==}
     cpu: [x64]
     os: [win32]
 
@@ -943,8 +1098,8 @@ packages:
   '@types/stats.js@0.17.4':
     resolution: {integrity: sha512-jIBvWWShCvlBqBNIZt0KAshWpvSjhkwkEu4ZUcASoAvhmrgAUI2t1dXrjSL4xXVLB4FznPrIsX3nKXFl/Dt4vA==}
 
-  '@types/three@0.186.0':
-    resolution: {integrity: sha512-mxYSBpDC+D0pLfSP6sW4WZTcT+nrtmZcimMqnVmy36Hte3XpeYSrvgg4TRdaM1GemGog1AWzI5qL2VoIfMXbJQ==}
+  '@types/three@0.187.0':
+    resolution: {integrity: sha512-v+vKNarUtk4n2QRZ4+CN5ygMM0ARUjXjIQl0R/unMUfmStFeVqGbgqarbrpoGTXRZoulSH16ePrVJVxPJEbMUA==}
 
   '@types/webxr@0.5.24':
     resolution: {integrity: sha512-h8fgEd/DpoS9CBrjEQXR+dIDraopAEfu4wYVNY2tEPwk60stPWhvZMf4Foo5FakuQ7HFZoa8WceaWFervK2Ovg==}
@@ -1075,8 +1230,8 @@ packages:
   '@typia/utils@15.3.1':
     resolution: {integrity: sha512-yuMKrCsLk+gez5Supj0F/SVJJ5wdsTLOrQsPxx9PTWh1gYzRyFDlVGShJw8nyGckWOls+IROEAkfJWBZzfQcRQ==}
 
-  '@wrtnlabs/evidence@0.8.2':
-    resolution: {integrity: sha512-+bYExAn41uqJaF+rnTX5jN0wdGl6uDQP2E0tSiVTfWcbSGP+5kYnaPrR9LoMu3rXt9sHfwBQDRlBfMhQsa1QYw==}
+  '@wrtnlabs/evidence@0.11.1':
+    resolution: {integrity: sha512-dqJ0PpP2nRjnZLjC1JvJY2x7RowwlP6xkl+TXs7G6yklOpA8886aJLarItxNGTiiD5AnOjHh+ZTFYj5aXyuV7w==}
     hasBin: true
 
   acorn@8.16.0:
@@ -1363,14 +1518,14 @@ packages:
   string_decoder@1.3.0:
     resolution: {integrity: sha512-hkRX8U1WjJFd8LsDJ2yQ/wWWxaopEsABU1XfkM8A+j0+85JAGppt16cr1Whg6KIbb4okU6Mql6BOj+uup/wKeA==}
 
-  three@0.186.1:
-    resolution: {integrity: sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==}
+  three@0.187.0:
+    resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
 
   tstl@3.0.0:
     resolution: {integrity: sha512-pR83y6/tbJx6jeGRqGJXk2t/eCUynaHEE6zsOLB0Zga8ej61LXtPfoeiROdhezpoCT15+1QMbqKB1Um5kasSKg==}
 
-  ttsc@0.37.1:
-    resolution: {integrity: sha512-h4k8EjTVuVeV6xTt9Rfl210/Njf6QcvlOBL0MnhVGj6TquldkGMeq6ogOanIsCUuenBQn39aF1NAZ0ryVV83Rw==}
+  ttsc@0.39.0:
+    resolution: {integrity: sha512-mSF3RiwR+HPCIlOwVHpl3uDBsE2P8awqc/6vMdFzpZVQK6KivztptFGE6shpcdAuCCeTzucUrUYns9MZ6DFv+g==}
     engines: {node: '>=22.15.0'}
     hasBin: true
     peerDependencies:
@@ -1517,7 +1672,7 @@ snapshots:
   '@esbuild/win32-x64@0.21.5':
     optional: true
 
-  '@nestia/e2e@12.1.0': {}
+  '@nestia/e2e@14.4.0': {}
 
   '@prisma/prisma-schema-wasm@7.10.0-2.d0368e25c88e68caa4d283b5f2d88d1b76ed9356': {}
 
@@ -1599,29 +1754,29 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.68.2':
     optional: true
 
-  '@ttsc/darwin-arm64@0.37.1':
+  '@ttsc/darwin-arm64@0.39.0':
     optional: true
 
-  '@ttsc/darwin-x64@0.37.1':
+  '@ttsc/darwin-x64@0.39.0':
     optional: true
 
-  '@ttsc/lint@0.37.1(ttsc@0.37.1(typescript@7.0.2))':
+  '@ttsc/lint@0.39.0(ttsc@0.39.0(typescript@7.0.2))':
     dependencies:
-      ttsc: 0.37.1(typescript@7.0.2)
+      ttsc: 0.39.0(typescript@7.0.2)
 
-  '@ttsc/linux-arm64@0.37.1':
+  '@ttsc/linux-arm64@0.39.0':
     optional: true
 
-  '@ttsc/linux-arm@0.37.1':
+  '@ttsc/linux-arm@0.39.0':
     optional: true
 
-  '@ttsc/linux-x64@0.37.1':
+  '@ttsc/linux-x64@0.39.0':
     optional: true
 
-  '@ttsc/win32-arm64@0.37.1':
+  '@ttsc/win32-arm64@0.39.0':
     optional: true
 
-  '@ttsc/win32-x64@0.37.1':
+  '@ttsc/win32-x64@0.39.0':
     optional: true
 
   '@tweenjs/tween.js@23.1.3': {}
@@ -1640,7 +1795,7 @@ snapshots:
 
   '@types/stats.js@0.17.4': {}
 
-  '@types/three@0.186.0':
+  '@types/three@0.187.0':
     dependencies:
       '@dimforge/rapier3d-compat': 0.12.0
       '@tweenjs/tween.js': 23.1.3
@@ -1717,13 +1872,13 @@ snapshots:
     dependencies:
       '@typia/interface': 15.3.1
 
-  '@wrtnlabs/evidence@0.8.2(ttsc@0.37.1(typescript@7.0.2))':
+  '@wrtnlabs/evidence@0.11.1(ttsc@0.39.0(typescript@7.0.2))':
     dependencies:
       '@prisma/prisma-schema-wasm': 7.10.0-2.d0368e25c88e68caa4d283b5f2d88d1b76ed9356
       '@typia/interface': 15.3.1
       '@typia/utils': 15.3.1
       tstl: 3.0.0
-      typia: 15.3.1(ttsc@0.37.1(typescript@7.0.2))
+      typia: 15.3.1(ttsc@0.39.0(typescript@7.0.2))
       web-tree-sitter: 0.27.0
       yaml: 2.9.1
     transitivePeerDependencies:
@@ -1901,23 +2056,23 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  three@0.186.1: {}
+  three@0.187.0: {}
 
   tstl@3.0.0: {}
 
-  ttsc@0.37.1(typescript@7.0.2):
+  ttsc@0.39.0(typescript@7.0.2):
     dependencies:
       acorn: 8.16.0
       cjs-module-lexer: 2.2.1
       typescript: 7.0.2
     optionalDependencies:
-      '@ttsc/darwin-arm64': 0.37.1
-      '@ttsc/darwin-x64': 0.37.1
-      '@ttsc/linux-arm': 0.37.1
-      '@ttsc/linux-arm64': 0.37.1
-      '@ttsc/linux-x64': 0.37.1
-      '@ttsc/win32-arm64': 0.37.1
-      '@ttsc/win32-x64': 0.37.1
+      '@ttsc/darwin-arm64': 0.39.0
+      '@ttsc/darwin-x64': 0.39.0
+      '@ttsc/linux-arm': 0.39.0
+      '@ttsc/linux-arm64': 0.39.0
+      '@ttsc/linux-x64': 0.39.0
+      '@ttsc/win32-arm64': 0.39.0
+      '@ttsc/win32-x64': 0.39.0
       fsevents: 2.3.3
 
   typedarray@0.0.6: {}
@@ -1945,13 +2100,13 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  typia@15.3.1(ttsc@0.37.1(typescript@7.0.2)):
+  typia@15.3.1(ttsc@0.39.0(typescript@7.0.2)):
     dependencies:
       '@typia/interface': 15.3.1
       '@typia/utils': 15.3.1
       randexp: 0.5.3
     optionalDependencies:
-      ttsc: 0.37.1(typescript@7.0.2)
+      ttsc: 0.39.0(typescript@7.0.2)
 
   undici-types@6.21.0: {}
 

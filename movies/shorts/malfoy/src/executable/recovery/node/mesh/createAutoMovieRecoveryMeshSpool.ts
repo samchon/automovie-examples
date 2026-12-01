@@ -137,7 +137,7 @@ export function createAutoMovieRecoveryMeshSpool(
     ownership,
     counts,
     append: (
-      chunk: IAutoMovieLocalHermiteStream64.Chunk,
+      chunk: IAutoMovieLocalHermiteStream64.IChunk,
       owner: IAutoMovieRecoveryMeshChunkOwner,
     ): void => {
       const count: number = chunk.positions.length / 3;
@@ -184,7 +184,7 @@ export function createAutoMovieRecoveryMeshSpool(
           physicalVertexIds: chunk.physicalVertexIds,
           patches: chunk.faceRanges.map(
             (
-              range: IAutoMovieLocalHermiteStream64.Chunk["faceRanges"][number],
+              range: IAutoMovieLocalHermiteStream64.IChunk["faceRanges"][number],
             ): object => ({
               ...range,
               triangleStart: counts.triangles + range.triangleStart,

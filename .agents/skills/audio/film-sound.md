@@ -6,8 +6,10 @@ Finish generated takes' sound together and verify it with the user. Follow the l
 
 Separate speech from the mix before replacing lines or beds. Change the required stem and remix. Choose a separator by these criteria:
 
-- separates dialogue, music and effects stems, because a voice-only tool discards the bed;
-- is proven on real film mixes rather than synthetic ones, where effects are the hardest stem;
+- separates dialogue, music and effects stems
+  - A voice-only tool discards the bed.
+- proven on real film mixes, where effects are the hardest stem
+  - Synthetic mixes alone are insufficient.
 - returns stems that sum back to the original mix at its level;
 - is licensed for commercial use in its weights, not only its code;
 - supports the film's sample rate and channels.
@@ -20,7 +22,9 @@ Keep per-clip generated audio for close effects. Run one ambience bed across sce
 
 ## Loudness
 
-Record the release's integrated loudness target and tolerance, measurement scope and true-peak limit in the [delivery profile](../production/project-context.md#the-delivery-profile). Ask the user which release specification applies, such as [EBU R128](https://tech.ebu.ch/publications/r128).
+Record the release's integrated loudness target and tolerance, measurement scope and true-peak limit in the [delivery profile](../production/project-context.md#the-delivery-profile). Ask the user which release specification applies, such as [EBU R 128](https://tech.ebu.ch/publications/r128).
+
+A direct 3D film sets these targets in its render loudness record.
 
 Measure on the decoded mix, by [ITU-R BS.1770](https://www.itu.int/rec/R-REC-BS.1770) with dialogue gating where the target asks for it, that loudness and true peak meet the target and that every spoken line rises over the bed.
 

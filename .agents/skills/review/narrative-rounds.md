@@ -1,27 +1,23 @@
 # Narrative rounds
 
-A narrative pass closes through independent review. Its [route](../story/workflow/SKILL.md) sets how many rounds it has and what follows its closure.
+The narrative route sets the rounds and what follows. Independent review closes a pass.
 
 ## Records
 
-Keep current reviews in the review locations of the [document layout](../story/document-layout.md#documents), mirroring every authored file and H2, with one verdict document for whole-pass duties. Raw independent reads and sentence tables stay in ignored `.cache/`.
+Keep current reviews in the review locations of the [document layout](../story/document-layout.md#documents), mirroring every authored file and H2, with one verdict document for whole-pass duties. Keep raw independent reads and sentence tables.
 
-Each unit with no body finding carries its current review, which the installed evidence package binds to the body by a fingerprint of its text.
+When a unit review is carried forward, the installed Evidence package checks its body-text fingerprint. A whole-work review reads every selected body afresh.
 
 ## Reviewers
 
-A fresh reviewer judges the body against the commission, [project context](../production/project-context.md) and parents. Read as the recipient first. Leave the evidence answers to the answerer.
-
-Consult studies only for applicable facts and targets. Lock the initial reading before consulting earlier verdicts for declined findings. Add a reader only for a question beyond the reviewer's competence.
+Lock your [independent reading](independent-reading.md#reading-as-the-recipient). Open the parents and cited studies yourself. Check findings against them and the commission before reading past decisions. Leave Evidence answers with the answerer. Add a reader only for a question beyond the reviewer's competence.
 
 Record the revision, inputs, scope, findings with literal support, causes, protected achievements, author decisions, limits and outcome. Send a recurring uncovered loss to [discovery](../story/planning/discovery.md).
 
-A whole-work review rereads every selected body afresh and carries no unit verdict.
-
 ## Findings and decisions
 
-Apply the [independent-reading statements](../contracts/story/shared/principles/review.md#independent-reading). Raise a wording finding when it violates a contract, parent or requirement, or the user directs it.
+Apply the [independent-reading criteria](../contracts/story/principles/review.md#independent-reading). Raise a wording finding when it violates a contract, parent or requirement, or the user directs it.
 
-The author records acceptance or refusal of each finding, with reasons. The reviewer withdraws or rebuts refusals. The author's decision after rebuttal stands. Reopen only with new body, parent or source evidence.
+The author records each decision and its grounds. The reviewer withdraws or rebuts a disputed finding. The author's final response closes that exchange. Carry unresolved losses into the verdict for the director. Reopen a settled finding only with new body, parent or source evidence.
 
-The author repairs only accepted findings under [cause rounds](../story/correction/repair.md#cause-rounds). Close the round on the repaired result.
+The author repairs accepted findings only, in [cause rounds](../story/correction/repair.md#cause-rounds). Close the round on the repair.

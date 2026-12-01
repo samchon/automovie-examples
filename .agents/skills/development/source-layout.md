@@ -2,20 +2,20 @@
 
 ## Source
 
-Pair each source module with the document it realizes by path. Apply the shared and folder-specific [development contracts](../contracts/development/SKILL.md).
+Pair each source module with the document it realizes by path. Apply the shared and folder-specific development contracts.
 
 | Location | Owns |
 | --- | --- |
 | `src/entities/<kind>/<subject>/` | One subject |
-| `src/composition/scenes/<film>/<scene>/` | One screenplay scene file's composition |
-| `src/composition/scenes/catalog/<module>/` | One module's catalog case |
+| `src/composition/scenes/<film>/<scene>/` | One scene file's composition |
+| `src/composition/scenes/catalog/<module>/` | Module case for review catalog |
 | `src/composition/films/<film>.ts` | One delivered video |
 | `src/composition/films/catalog.ts` | The review catalog, never delivered |
 | `src/laws/<discipline>/` | Registered rows and laws, when a film needs one |
-| `src/interactions/<discipline>/` | A relation several scenes share, when a film has one |
+| `src/interactions/<discipline>/` | A relation shared by several film scenes |
 | `src/consequences/` | Commissioned effects and sound cues |
-| `src/*.ts` | The page entries, `subjects.ts` listing what capture draws, and the film selector |
-| `src/executable/` | The Node commands the README documents |
+| `src/*.ts` | Page entries, capture subject list and film selector |
+| `src/executable/` | The Node commands the production scripts run |
 | `src/integrations/<provider>/` | Code for an adopted provider or local tool |
 | `test/features/<source path>/` | Unit tests of the source at the same path |
 | `public/` | Small fixed browser inputs |
@@ -26,13 +26,13 @@ Entities, scenes and films are every film's base. The laws, interactions and con
 
 `<kind>` is `cast`, `crowds`, `props`, `sets`, `cameras` or `lights`. Keep the public `<Subject>.ts` class and its fragments in the subject's folder.
 
-An entity realizes its settings or brief record's facts and the research its measurements follow, under the [entities contract](../contracts/development/entities.md).
+An entity realizes its settings or brief record's facts and the research its measurements follow, under the entities contract.
 
 ### Scenes and films
 
-A scene realizes its screenplay file, sections and beats. A film owns scene order, transitions, titles, subtitles, grade and control channels. It implements the [delivery profile](../production/project-context.md#the-delivery-profile). Apply the [composition contract](../contracts/development/composition.md) to both and to catalog cases.
+A scene realizes its screenplay file, sections and beats. A film owns scene order, transitions, titles and subtitles. A direct 3D film also owns its camera response, grade included, its sound list and its loudness record. A film's delivered render implements the [delivery profile](../production/project-context.md#the-delivery-profile), and a channel render departs from it. Apply the composition contract to the screenplay's scenes, the films contract to its films, and the catalog contract to the catalog.
 
-A catalog case takes the parameters of the behavior or entity state it exhibits. The catalog film gives the case its interval.
+A catalog case exports a function or public method from its implementation module and takes the parameters of the behavior or entity state it exhibits. The catalog film exports its composition and gives the case its interval.
 
 Every film is registered in `src/composition/films/index.ts`.
 
@@ -42,7 +42,7 @@ Use the same film name in `media/automovie/<film>/`. Keep render output and chan
 
 ### Laws, interactions and consequences
 
-These three folders answer the [behaviors contract](../contracts/development/behaviors.md), and a film adds one only for the need below.
+These three folders answer the behaviors contract, and a film adds one only for the need below.
 
 `src/laws/<discipline>/` holds registered rows and laws, unsupported bodies' laws and practice rules or tables. Follow adopted rules and relevant `docs/research/<discipline>/` studies.
 
@@ -70,7 +70,7 @@ Each settings or brief domain maps onto code:
 | Sound palettes | Each shot's sound description |
 | Weather and atmosphere | A set's state by story day |
 
-For a generated film, carry the sound description into [video requests](../audio/generated-sound.md). For a commissioned separate soundtrack, follow the [soundtrack route](../audio/soundtrack.md). Derive ambience from the set's state where sound is in scope.
+For a generated film, carry the sound description into video requests. For a commissioned separate soundtrack, follow the soundtrack route. Derive ambience from the set's state where sound is in scope.
 
 A generated film carries its look in the video prompts' shared description, a direct 3D film in the materials of the entities' detail options and the film's grade.
 
@@ -82,12 +82,15 @@ A subject never imports another subject and a scene never imports another scene:
 
 What serves every production belongs to the installed packages, never to a production folder.
 
-Each file exports one declaration named as the file and stays under 500 lines; split a larger one into fragments.
+Each source file exports one declaration named as the file. Split a file by responsibility when it holds separable parts, not by line count.
 
-Work starts at the document it realizes: a new subject from its settings or brief record, then its entity folder and tests, and a new scene from its screenplay scene file, then its composition folder and its place in the film.
+Start from the document the code realizes.
 
-A new action starts from the installed motion vocabulary. It starts from its research and a registered row or law only when motion's vocabulary extension finds the vocabulary lacks it.
+- Use the subject's settings or brief to write its entity and tests.
+- Compose a scene from its screenplay file and beats. Place it in the film.
+
+Select installed actions before adding production laws.
 
 ## Execution and runtime setup
 
-Read the source entry, runtime configuration and installed APIs before adopting a host or integration, and record the choice and its authority in [project context](../production/project-context.md); [assembly](../production/assembly.md) verifies export on the assembled film.
+Before adopting a host or integration, read the entry, runtime configuration and installed APIs. Record the choice and its authority in [project context](../production/project-context.md). Verify the export on the assembled film.

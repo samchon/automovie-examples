@@ -8,11 +8,13 @@ Keep output frame, output time, shot-local time and simulation time distinct, an
 
 Schedule participants, camera and sound from the same resolved events. A contact or interruption can fall between output frames. Keep the event's time and sample on either side when verifying the join.
 
+Derive travel time from the performed steps. If an action at the studied pace leaves unaccounted time before a fixed cue, revisit [the beat's timing](../contracts/story/principles/screenplay.md#performance-timing). Preserve authored waits and speed changes.
+
 Verify the first and last frames and both sides of cuts and trims against the plan.
 
 ## Sampling and retained state
 
-Sample the film's resolved schedule at output time under [pose by time](laws/transitions.md#pose-by-time). Share the resolved state and schedule across picture and control channels. Follow [deterministic evaluation](../contracts/development/behaviors.md#deterministic-evaluation) for production behavior.
+Sample the film's resolved schedule at output time under [pose by time](laws/law-design.md#pose-by-time). Share the resolved state and schedule across picture and control channels. Follow [deterministic evaluation](../contracts/development/behaviors.md#deterministic-evaluation) for production behavior.
 
 Before enabling seeks, retries or split renders, identify any state carried between frames. Recreate it from a defined initial state or read the result through supported playback.
 

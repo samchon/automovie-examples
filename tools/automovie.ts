@@ -3,16 +3,15 @@ import { join } from "node:path";
 
 import {
   type AutoMovieCommand,
-  readAutoMovieCommandArguments,
-  run,
+  AutoMovieCliCommand,
 } from "../../packages/cli/src";
 
 /** Run the checkout's CLI and connect each new workspace production to its built SDK types. */
 async function main(): Promise<number> {
-  const result: number = await run(process.argv);
+  const result: number = await AutoMovieCliCommand.run(process.argv);
   if (result !== 0) return result;
 
-  const command: AutoMovieCommand = readAutoMovieCommandArguments(
+  const command: AutoMovieCommand = AutoMovieCliCommand.readArguments(
     process.argv.slice(2),
   );
   if (command.command !== "add") return result;
