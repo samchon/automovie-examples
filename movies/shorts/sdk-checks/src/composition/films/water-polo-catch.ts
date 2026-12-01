@@ -44,9 +44,9 @@ const FACING: number =
  * raised `block` key falls on the ball's arrival, while a keeper treads in
  * goal. The staging is the motions package's own held-pass test
  * (`test_motions_sport_water_polo_pass`, scenario 1), rebuilt from the package
- * entries: the ball starts at the passer's `grip` and the pass aims one radius
- * out along the receiver's `palm`, both read with
- * `AutoMovieMotionHumanHandFrame.at`.
+ * entries: the ball starts seated one radius out along the passer's `palm`
+ * normal and the pass aims one radius out along the receiver's `palm`, both
+ * read with `AutoMovieMotionHumanHandFrame.at`.
  *
  * Inspect: the ball stays in the passer's hand until the release, flies
  * without jumping, meets the receiver's right palm at the catch with no gap
@@ -64,16 +64,23 @@ export const waterPoloCatch: IAutoMovieRenderFilm<AutoMovieMotionHumanVerdicts.I
       const target: IAutoMovieVector3 = reached(shooter.motion);
       const people = { passer, shooter, keeper };
 
-      // The ball starts in the passer's right hand: its grip at 0 s, read on
-      // a take without the ball.
+      // The ball starts seated in the passer's right palm: its centre one
+      // radius out along the palm's normal at 0 s, read on a take without the
+      // ball (the owner's staging; the grip point would bury the fingers in
+      // a ball larger than the grasp's closure).
       const empty: AutoMovieMotionHumanPerformance = stage(people, [], target);
-      const held: IAutoMovieVector3 = AutoMovieMotionHumanHandFrame.at(
+      const palm = AutoMovieMotionHumanHandFrame.at(
         empty,
         "passer",
         "right",
-        "grip",
+        "palm",
         0,
-      ).point;
+      );
+      const held: IAutoMovieVector3 = AutoMovieEngineVector3.addScaled(
+        palm.point,
+        palm.normal,
+        RADIUS,
+      );
       const ball = AutoMovieArchetypeWaterPoloBall.create(
         { circumference: CIRCUMFERENCE, mass: 0.42 },
         3,
