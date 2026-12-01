@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "rewriteRelativeImportExtensions": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "erasableSyntaxOnly": true,
+    "esModuleInterop": true,
+    "newLine": "lf",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "types": ["node", "vite/client"],
+    "rootDir": ".",
+    "noEmitOnError": true,
+    "inlineSourceMap": true,
+    "inlineSources": true,
+    "paths": {
+      "@automovie/*": ["../../../../packages/*/lib/index.d.ts"],
+      "@automovie/archetypes/environments": [
+        "../../../../packages/archetypes/lib/environments/index.d.ts"
+      ]
+    }
+  },
+  "include": ["lint.config.ts", "vite.config.ts", "src"],
+  "extends": "../../../tsconfig.sdk.json"
+}

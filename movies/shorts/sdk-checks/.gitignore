@@ -1,0 +1,8 @@
+node_modules/
+lib/
+dist/
+/media/automovie/
+/media/capture/
+*.log
+.DS_Store
+.cache/
