@@ -44,6 +44,22 @@ catalogs:
     vite: ^5.4.10
   gltf:
     "@gltf-transform/core": ^4.5.0
+  default:
+    three: ^0.187.0
+    react: ^19.2.0
+    react-dom: ^19.2.0
+    playwright-core: ^1.60.0
+    "@nestia/e2e": ^14.3.1
+    "@ttsc/lint": ^0.39.0
+    "@types/node": ^22.19.17
+    ttsc: ^0.39.0
+    typescript: ^7.0.2
+    "@wrtnlabs/evidence": ^0.11.1
+    "@types/three": ^0.187.0
+    "@types/react": ^19.2.0
+    esbuild: ^0.21.5
+    vite: ^5.4.10
+    ffmpeg-static: ^5.2.0
 allowBuilds:
   esbuild: true
   ffmpeg-static: true

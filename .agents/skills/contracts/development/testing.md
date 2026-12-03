@@ -8,7 +8,7 @@ What behavior does the discovered check verify, and what does it need to run?
 
 Use the smallest typed in-memory fixture for a unit test. Test a composition's own decisions with prepared inputs and exercise its parts directly. Identify the discovered entry and who supplies its cases.
 
-For a row or motion law, assert the applicable [motion bounds](../../motion/laws/verification.md) on its displayed result. For a system check, identify the installed package, native build or host boundary it needs to exercise. Review rendered picture and sound in production review.
+For a custom action or row, assert the relevant timing, contacts, limits and outcomes on the played result. Check replay and seeking when they belong to the behavior. For a system check, identify the installed package or host boundary it exercises.
 
 ## Independent expectations
 

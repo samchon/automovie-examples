@@ -4,48 +4,53 @@ Compose the behavior the beat calls for. Use the installed JSDoc to match suppor
 
 ## Choosing movement
 
-Read the performer's intent, skill, circumstances and style in the beat and subject record. Take visible cues, posture, timing, weight transfers and reactions from the [performance study](../../story/planning/research.md#performance-study).
+Read the performer's intent, skill, circumstances and style in the beat and subject record. For action that [needs a study](../../story/planning/research.md#what-needs-a-study), use it for posture, timing, weight transfer and reactions.
 
-Choose the smallest implementation that performs those details.
+### Selecting an implementation
 
-1. Use a shipped action or row when its mechanics and defaults fit the beat.
-2. Set supported parameters or compose actions for expressible changes.
-3. Register a row to reuse a fitted set of parameters with a name.
-4. [Declare a production law](../laws/declaring.md) when installed parts can express the required channels or timing.
+Find candidates in the installed `@automovie/motions` exports. Compare the template's documented entry posture, support, targets, contacts and events with what the beat requires.
+
+| What the beat needs | Where to work |
+| --- | --- |
+| An installed action fits | Play its template with the beat's parameters |
+| The same fitted action recurs | Share its named playing and parameters |
+| Fitted actions need coordination | [Join or overlap them](#combining-actions) |
+| A beat needs a behavior a template leaves open | [Compose commands](../laws/declaring.md) |
+| No public mechanism fits | Follow [refusals](refusals.md#when-no-repair-holds) |
 
 Use [scene recipes](scene-recipes.md) to find staged examples that combine supported roles and actions.
 
-For example, a startled retreat needs the abrupt reactions and steps observed for that person. A kickboxing backstep carries its own stance and rhythm. A wuxia scene's style comes from the studied performance, including how its cast moves before and after contact. Use a shipped action only where its displayed movement fits that style.
+### Combining actions
 
-Keep fitted phases around a custom interval and join at admitted events or cuts. Overlay when the carrier yields the required channels and retains root motion and held contacts.
+Play the fitted approach or follow-through around a custom action. To use only the start of a template, cut it within its admitted window. To enter a template partway through, use an admitted cut into the named event or share. Prepare the next occurrence from the resolved entry.
 
-Create a row with `AutoMovieMotionHumanActionRow.of(name, law, fixed)`. Pass rows in the `laws` input to `AutoMovieMotionHumanPerformance`. Use `AutoMovieMotionHumanChain.extend` for typed calls under their own names.
+Keep the carrier running when the local action uses channels it yields. Check the available channels across the whole overlap. If the detail changes support, travel or a held contact, join a separate action or prepare both parts together.
+
+Inspect the custom interval with its lead-in and follow-through under [segment review](../segment-review.md#review-windows).
 
 ## Actions
 
 ### Action axes
 
-Settle each beat element's axes in order from the beat and study.
+Identify the axes that affect the staged action.
 
 | Axis | Settle |
 | --- | --- |
 | Base | What carries the body |
 | Travel | Whether, where, gait and spacing from partner or target |
-| Action | Vocabulary action and named entry when it has a table |
+| Action | The template and parameters that fit the behavior |
 | Effector | What acts or bears weight, and what each hand already holds |
 | Target | What the action reaches, with the contact site on it |
 | Object | The object involved and how the body relates to it |
 | Partner | The performer's role where several perform one action |
-| Force | External hit, shove, load or slip, and the beat's chosen outcome |
+| Force | External hit, shove, load or slip, within the beat's outcome |
 | Manner | Effort, pace, count and how long it is held |
 | Layer | Ongoing gaze, breath, listening or mood beneath the action |
 | Timing | Relation to other actions, partners, hits, cues, dialogue and beats |
 
-A base can be a floor, seat, wall, bar, water, moving vehicle or mount, or another person. Effectors include hands, fingers and feet.
+Use the installed defaults where they serve the choice. Return missing story choices to [concretization](../../story/correction/repair.md#concretization).
 
-Set each axis through installed operators. Omit a parameter only if its default performs the choice. Leave joint fitting and contact response to the package owners. Return missing story choices to [concretization](../../story/correction/repair.md#concretization).
-
-Use layers for ongoing breathing and listener gaze unless the beat changes them. When one person's move changes another's options, compose the cue and the other person's choice together. Sync reactions to their cause using the law's studied reaction time where available.
+Use layers for ongoing breath or gaze when they affect the delivered performance. When one person's move changes another's options, compose the cue and the other person's choice together. Sync reactions to their cause using the law's studied reaction time where available.
 
 Match travel to the visible steps. Carry speed through an intermediate mark on a continuing run. Give a stop or turn the support and weight transfer it needs.
 
@@ -64,28 +69,26 @@ Use the operator for the relationship the beat shows.
 | `over` | Perform a second action on channels the carrier yields |
 | Performance layer | Add breathing, gaze or another admitted layer |
 | `with` | Play independent chains in parallel |
-| `mutual` | Plan the participants' roles in one interaction |
+| `together` | Start explicit role templates together after their lead-ins |
 | [Affordance](../../development/entities.md#objects) | Act at a named object site |
 | `sync` | Align named action events or cues |
 
-A cut uses an admitted share, event or proximity. Cut or add overlays before syncing. Use the played segment to inspect a cut because the schedule's entry end can retain the action's full duration.
+When an action needs all three operations, cut the carrier with `until`, add `over`, then apply `sync`. Use the played segment to inspect a cut, because the schedule's entry end can retain the action's full duration. Check clearance and balance after `sync`.
 
 ## Continuous joins
 
-Carry the displayed pose, speed, active support and held objects through each join. Bind contact to the material frame that moves it, such as the actual rung or backrest. Keep a grasp until the authored release or transfer. Use the resolved boundary state under [declared cuts](../laws/transitions.md#declared-cuts).
+Check the displayed pose, speed, support and custody on both sides of a join. Measure contact against the surface that moves with it, such as the actual rung or backrest. Keep the grasp until the played release or transfer.
 
-Verify contact onset, bearing, release and ownership at the event and on both sides. Check the supported surface, clearance and any preserved gait phase. Keep intended discontinuities such as impact. Inspect the composed passage at speed in its camera.
+For a handover, verify the contact, release and new holder at the transfer and on both sides. Each role needs a prepared action that declares its part of the transfer. `together` places both starts. Confirm the prepared law itself changes custody.
+
+Check support, clearance and any preserved gait phase. Keep intended discontinuities such as impact.
 
 ## Crowds and variation
 
 ### Groups
 
-Use the vocabulary's group capability. The screenplay gives the group action and the affected count or studied rate. Seed and performer traits vary how and when each member acts under [independent draws](../laws/variation.md#independent-draws).
+Use the installed group capability. Take the group's action and affected count or rate from its beat and study.
 
 ### Seed
 
 Set proficiency and behavior through supported parameters. Use the film seed for bounded variation across takes. Check that different takes preserve the beat's timing constraints, contacts and outcome.
-
-## Handoff
-
-A cast or crowd capability returns the composition.

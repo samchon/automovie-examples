@@ -1,0 +1,13 @@
+# 연구 출처
+
+모든 열람일은 2026년 12월 3일이다. 공개 페이지와 문서는 링크로 보존한다. 재사용 허가 확인이 필요한 원문, 사진과 도해는 제작 폴더에 보관하지 않았다.
+
+| 원출처 | 확인 위치와 사용 | 권리와 보존 |
+| --- | --- | --- |
+| I.T.PLANNING, INC. 및 THE FIRST SLAM DUNK Film Partners, [사쿠라기 하나미치 공식 소개](https://slamdunk-movie.jp/en/about/character/?char=sakuragi), 사이트 표기 © 2022 | 선수 소개의 학년, 포지션, 키, 머리색, 농구 입문 시기와 명단 번호를 브리프의 인물 사실로 취했다. | 저작권 표기 있음. 링크와 사실만 보존. |
+| I.T.PLANNING, INC. 및 THE FIRST SLAM DUNK Film Partners, [미야기 료타 공식 소개](https://slamdunk-movie.jp/en/about/character/?char=miyagi), 사이트 표기 © 2022 | 선수 소개의 학년, 포지션, 키, 빠르기와 명단 번호를 브리프의 인물 사실로 취했다. | 저작권 표기 있음. 링크와 사실만 보존. |
+| FIBA, [Official Basketball Rules 2026 v1.1](https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf), 2026년 4월 23일 승인, 10월 1일 시행 | 제2.5.4조 3점 구역 경계, 제9.7조 종료 신호, 제10.3–10.4조 종료 때 공의 상태, 제16.1–16.2조 득점, 제18조 타임아웃, 제24–26조 드리블·스텝·3초 제한, 제50.2–50.3조 4쿼터 말 경기 시계와 타임아웃 신호. [공격 연구](basketball/last-possession.md#game-clock) 참조. | 공개 원문 링크와 조항 해석 보존. |
+| FIBA와 World Association of Basketball Coaches, *Coaches Manual, Level 1* | [PDF 314쪽](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-level-manuals-level-1-eng.pdf#page=314) 2.1.1 기본 간격과 공간 만들기. [PDF 260–262쪽](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-level-manuals-level-1-eng.pdf#page=260) 1.1.8 도움 수비의 자세와 발. [PDF 321–323쪽](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-level-manuals-level-1-eng.pdf#page=321) 2.1.5 돌파와 공 받을 위치. [PDF 201–202쪽](https://assets.fiba.basketball/image/upload/documents-corporate-wabc-coaching-level-manuals-level-1-eng.pdf#page=201) 2.7.2 레이업 발 순서. [공격 연구](basketball/last-possession.md) 참조. | 공개 원문 링크와 적용 요약 보존. |
+| FIBA Assist Magazine, 2호, 2003년, 여러 코치, [Defensive Drills](https://d3o24yhvamisba.cloudfront.net/FIBA/pdf/a2.pdf#page=14) | 인쇄 14쪽 드릴 1의 도움과 복귀 및 공 없는 선수의 변형 동선. [공격 연구](basketball/last-possession.md#youth-drills) 참조. | 공개 원문 링크와 적용 요약 보존. |
+| FIBA Assist Magazine, 24호, 2007년, 카를로 레칼카티, [Improving the Team by Improving the Player](https://d3o24yhvamisba.cloudfront.net/FIBA/pdf/a24.pdf#page=6) · [24호 6쪽 보조 열람본](https://star.kosarkarski-trenerji.com/ftp/fiba/a24.pdf#page=6) | 인쇄 4쪽 훈련 속도 지침과 6쪽 드릴 10–12의 볼 수비 복귀, 도움 유무와 마무리 선택. [공격 연구](basketball/last-possession.md#youth-drills) 참조. | 공개 원문과 보조 열람 링크, 적용 요약 보존. |
+| FIBA, [2024 U17 월드컵 아르헨티나 대 튀르키예 공식 경기 기록](https://reports.fiba.basketball/reports/2024/FIBA%20U17%20Basketball%20World%20Cup/2024-07-02/C5_ARG_TUR/play-by-play_C5_ARG_TUR_20240702.pdf#page=5), 2024년 7월 2일 경기 | 5쪽 2쿼터 1:46–1:41과 0:47–0:43. 청소년 경기에서 한 번의 공수 전환이나 연속된 골밑 행동이 차지한 경기 시계 간격을 살폈다. [공격 연구](basketball/last-possession.md#u17-timing) 참조. | 공개 원문 링크와 기록에서 계산한 간격 보존. |

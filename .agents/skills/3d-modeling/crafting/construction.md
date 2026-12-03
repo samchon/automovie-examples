@@ -12,7 +12,7 @@ Pick the representation by the form, then optimize the form within it:
 | Implicit surfaces | Blended masses that never deform |
 | Formula fields, such as displacement | Fine detail over any of these |
 
-Use installed operations or an established kernel for Booleans and offsets. Generate vertices and faces from dimensioned formulas, and draw the construction beside the result to trace defects to their inputs.
+Build code CAD from dimensioned primitives with extrusion, revolution, sweeps and Boolean operations. Use installed operations or an established kernel for Booleans and offsets. Generate vertices and faces from dimensioned formulas, and draw the construction beside the result to trace defects to their inputs.
 
 ## Definition and dimensions
 
@@ -52,7 +52,7 @@ Tertiary features leave each part's overall shape intact.
 
 Build a tier only where its smallest feature and the gap to its neighbor together span at least two pixels at that distance. A feature and its gap make one period of the pattern. A period sampled fewer than two times cannot be resolved ([Shannon 1949](https://doi.org/10.1109/JRPROC.1949.232969)).
 
-At distance `d` meters, with vertical field of view `θ` and an image `H` pixels high, one meter covers `p = H / (2 d tan(θ / 2))` pixels.
+Let `d` be distance in meters, `θ` vertical field of view and `H` image height in pixels. At that distance, one meter covers `p = H / (2 d tan(θ / 2))` pixels.
 
 ### Segment budget
 

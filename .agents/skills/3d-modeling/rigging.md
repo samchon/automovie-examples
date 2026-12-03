@@ -46,13 +46,17 @@ Reuse a source rig when its joints map to the target. Request the nearest standa
 
 Transfer weights from a rigged body of the same kind and pose where the nearest surface matches in position and normal. Fill the remaining weights by smoothing from the transferred vertices.
 
+For bodies of different shapes, try [weight inpainting](https://github.com/rin-23/RobustSkinWeightsTransferCode) if nearest-surface transfer fails to preserve the required deformation.
+
 ### Automatic weights
 
 Compute the weights from the skeleton and the surface when the surface is one closed piece. Watch for weights crossing between touching surfaces, and for failure on open or disconnected geometry.
 
 ### Learned rigging model
 
-Use learned rigging when no existing skeleton fits. Map its joints and retarget its motion.
+Use learned rigging when no existing skeleton fits. Choose a model that supports the required anatomy, such as [UniRig](https://github.com/VAST-AI-Research/UniRig), [Puppeteer](https://github.com/Seed3D/Puppeteer) or [RigAnything](https://arxiv.org/abs/2502.09615). Check licenses for code, weights and data before adopting a model.
+
+When the model predicts joints before binding, correct the joints before adopting the skin. Map the joints and retarget the motion.
 
 ## Deformation proof
 
@@ -90,13 +94,3 @@ Compare evaluated source and imported deformation at matched times and views. Co
 ## Handoff
 
 Hand accepted skeleton interpretation, controls, inputs and unresolved limits to the motion owner. Repair rig defects in the rig.
-
-## References
-
-These primary sources are options, not installed features. A learned model's code, weights and data carry separate licenses to check at adoption.
-
-The [glTF skinning tutorial](https://github.com/KhronosGroup/glTF-Tutorials/blob/main/gltfTutorial/gltfTutorial_020_Skins.md) and [specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) show how scene hierarchy, joint palette, inverse binds and current transforms differ. The [Blender armature modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/armature.html) documents that tool's deformation choices and preserve-volume behavior.
-
-[Robust Skin Weights Transfer via Weight Inpainting](https://github.com/rin-23/RobustSkinWeightsTransferCode) transfers weights between bodies of different shape.
-
-[UniRig](https://github.com/VAST-AI-Research/UniRig) predicts a learned skeleton, then a skin from it, so correct the skeleton before taking the skin. [Puppeteer](https://github.com/Seed3D/Puppeteer) and [RigAnything](https://arxiv.org/abs/2502.09615) predict skeleton and weights for bodies no template fits.

@@ -6,23 +6,19 @@ Each screenplay section answers for what its audience can see and hear.
 
 Can the audience follow and feel the action through image, sound, timing and transitions?
 
-Realize the long-route script or the decisions the short's [brief](../../../story/layers/brief.md#what-it-holds) delegates. Preserve established choices, relationships, outcomes and reveal order, including relationships left open. Return an overdetermined parent to its author.
-
 Give consequential choices, tension, humor and loss enough time to play. A held look, short reply or deliberate summary may carry the moment. Show preparation, effort and recovery where the action depends on them.
 
-Choose the image, speech, text, silence or recurring motif that conveys what the audience should notice, understand or feel. Distinguish on-screen, off-screen and overlapping sources wherever that distinction changes the meaning. Ground each character's knowledge in what reaches them. Preserve intentional ambiguity and give inward meaning a perceptible form.
-
-Write action with a clear actor, target and result. Give speech and text the idiom of their period, variety and register.
+Choose the image, speech, text, silence or recurring motif that conveys what the audience should notice, understand or feel. Distinguish on-screen, off-screen and overlapping sources wherever that distinction changes the meaning. Preserve intentional ambiguity and give inward meaning a perceptible form.
 
 ## Beat decisions
 
-Can the next author stage the exchange from its cue through its outcome?
+Does the text establish the exchange's cause, changes of state and constraints on how the audience reads it?
 
-Establish opening light, camera and sound. Identify the places, people and objects the action tracks by subject record or scene-local name. Give starting positions, possessions, entrances and consequential routes, barriers and sightlines. Group other dressing and crowds.
+Identify the people, places and objects the action tracks. Follow the opening state, who can see or hear the cue, who responds and what changes. Track position, gaze, possession and condition where a later beat depends on them.
 
-Follow the exchange from cue to response. Show who acts, why and what changes, including participants whose movement or held position affects someone else's choice and objects that support or obstruct it. Track position, gaze, possession and state across cuts. For skilled practice, identify the observation supporting the action, spacing, pace and response. For a programmed performance, choose actions the installed vocabulary can express or a studied motion law supports.
+For skilled practice, cite the observation supporting the decisive action, space, pace or response. Identify an essential cue whose feasibility in the commissioned representation remains open.
 
-Record changes to the view and sound. A new shot gives its size and subject under [beat records](../../../story/layers/notation.md#records). Choose expressions the representation can show and identify any reaction reserved for a generation prompt. Specify exact synchronization where a line, lyric, count or edit depends on it. Code derives coordinates, offsets and other exact timings.
+Locate missing detail that makes causality, continuity or a fixed requirement ambiguous. Flag a specified movement, view or timing that constrains staging without changing the scene's meaning, effect or requirements.
 
 ## Performance timing
 
@@ -62,11 +58,11 @@ Follow speakers, actions, reaction targets, causes and spatial relationships acr
 
 ## Expression fidelity
 
-Does the wording preserve inherited facts, events, voice and uncertainty while realizing the choices left to this layer?
+Do the final words, action and sound preserve what the inherited passage does while developing what it leaves open?
 
-Compare a long-route screenplay with its script scene and treatments. Preserve what the exchange accomplishes and write the dialogue afresh, carrying through any wording fixed by the commission. On a short, use the brief and instructions. For direct writing, use the adopted instructions. Check causes, choices, consequences, knowledge and reveal order, names, quantities, dimensions and colors. Preserve the function of setups, payoffs, motivating speech, narrator voice and humor.
+Compare a long-route screenplay with its script scene and treatments. On a short with passes, use the brief and instructions. For direct writing, use the adopted instructions.
 
-Locate what a change lost. Keep details the audience needs for a choice or outcome and carry production measurements to their consumer. A new gesture, sound or line can clarify an implied actor or develop subtext. Refer changes to a settled meaning to its [earliest owner](../../../story/correction/repair.md#upstream-defects). After cutting surplus, reassess duration from the remaining performance.
+Write dialogue afresh and carry through any wording fixed by the commission. Preserve what a setup, exchange, running joke or narrator's voice accomplishes. A new gesture, sound or line can clarify an implied actor or develop subtext. Refer changes to a settled meaning to its [earliest owner](../../../story/correction/repair.md#upstream-defects).
 
 ## Speaker plausibility
 
@@ -80,10 +76,10 @@ Place cues, action and delivery where they clarify what prompted the line or fol
 
 What does each exchange accomplish through its wording and the listener's response?
 
-Check for speakers explaining what they both already know, arguments recited as lists, theme declarations, action repeated in words and exposition that displaces a revealing reply. Preserve what each speaker wants, knows and discloses. A marked speech habit, a lie or a direct explanation may be exactly what the situation calls for.
+Check for speakers explaining what they both already know and for arguments recited as lists. Check also for theme declarations, action repeated in words and exposition that displaces a revealing reply. Preserve what each speaker wants, knows and discloses. A marked speech habit, a lie or a direct explanation may be exactly what the situation calls for.
 
 ## Execution rhythm
 
 Do action, speech, directions, silence and interruptions make the passage playable at its intended pace and pressure?
 
-Read through the turns, including simultaneous actions. Look for uniform beats, a gesture or delivery label on every line, decisive dialogue buried in explanation and summary in place of an exchange. Preserve staging, sound, viewpoint and inherited outcomes. Judge urgency, comedy, weight and stillness by what the performance conveys.
+Read through the turns, including simultaneous actions. Look for uniform beats, a gesture or delivery label on every line, decisive dialogue buried in explanation and summary in place of an exchange. Preserve the cues, viewpoint and outcomes the scene depends on. Judge urgency, comedy, weight and stillness by what the written exchange conveys.

@@ -1,27 +1,31 @@
 # Image prompting
 
-How to write any image prompt. The chosen generator's own prompting guide, linked from [models](models.md), wins where it asks otherwise.
+Write the visual change the request must make. Use the chosen [endpoint's](models.md) syntax for roles, exclusions and settings.
 
 ## Structure
 
-Open with the subject, the image's use, its composition and its aspect, then give details and constraints; in a long prompt, label these as sections. Describe each subject in its record's words.
+For a new image, name its use and subject. Describe where the camera sees the subject, which forms overlap and what the viewer should notice first. Add the materials, palette and light that distinguish the intended look.
 
-Describe the intended subject, material, color, scale and light. Use exclusions in the wording or negative-prompt field the chosen guide supports.
+Use shot size, angle or focus language to describe the picture. Carry required camera geometry or occlusion through [conditioning](conditioning.md). Set size and aspect through the request fields when available.
 
-Render exact camera placement through [conditioning](conditioning.md).
+Describe the visible alternative for an exclusion. Use a negative-prompt field when the endpoint supports it.
+
+For a revision, write the [edit](editing.md) against an identified base image. For operations such as an exact resize, use the tool's settings.
 
 ## Input images
 
-Number the input images and assign each a role in the prompt. Reuse its label and specify which features to take or exclude.
+Name each input with a label the endpoint can resolve. Say what it supplies, such as identity, wardrobe, palette or geometry. Bind each reference to its subject when several appear.
 
-Order inputs by the chosen endpoint's documented roles, never by another model's order: the first may set the base image, the mask target, identity fidelity or the output aspect.
+Use the endpoint's documented input order and controls. The first image may select the edit base, mask target or output aspect. If a reference competes with the shot, choose a better view or narrow what it supplies.
 
-Set output size and aspect explicitly, and keep both the render's structural role and the canon references' identity roles clear when their order changes.
+For a shot frame with a pose guide and a wardrobe reference, adapt the following wording to the endpoint.
+
+> Use image 1 for framing and pose. Keep the counter in front of the potter's hands. Use image 2 for her face and ochre apron. Keep the potter in focus and the shelves soft.
 
 ## Lettering
 
-Quote the exact text with its placement and typeface, and specify which text may appear. Use the chosen guide's spelling aids where needed, then check spelling and legibility on the result.
+Quote exact lettering and specify its position, typeface and permitted surrounding text. Read the resulting text at delivery size. Composite fixed lettering if the generator cannot preserve it.
 
 ## Rewriting and grounding
 
-Disable optional rewriting and web grounding. Inspect and retain required expansions when exposed. Otherwise record the observation limit and keep the authored prompt and references.
+When wording or visible facts are fixed, disable optional rewriting or grounding that can change them. If either is used, retain the revised prompt and grounding sources when exposed. Record what the endpoint leaves unobservable.
