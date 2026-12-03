@@ -4,7 +4,7 @@ This workspace holds example films used to evaluate AutoMovie. Productions share
 
 ## Film production
 
-The commissioning viewer rejected all six AutoMovie 0.3.0 films after watching them on 19 November 2026. All six return to screenplay. The withdrawn set comprises [The Round](movies/shorts/kickboxing/PROJECT.md), [두 번째 손](movies/shorts/slam-dunk/PROJECT.md) and four one-minute films on [the Great St Bernard road](movies/shorts/sword/PROJECT.md). The [review report](docs/benchmarks/0.3.0-film-review-return.md) explains how the film reviews handled the evidence.
+The commissioning viewer rejected the six AutoMovie 0.3.0 films on 19 November 2026. See the [review report](docs/benchmarks/0.3.0-film-review-return.md) and [archived productions](https://github.com/samchon/automovie-examples/tree/6cea562ca762addc3c6d837785905094ef0ef508/movies/shorts).
 
 The [film tools](docs/direct-3d-tools.md) restore the offline English voices and Windows video probe used for these editions.
 
@@ -12,11 +12,11 @@ The [benchmark notes](docs/benchmarks/0.3.0-direct-3d.md) record what people cou
 
 ## Screenplays
 
-| Production | What to read |
+| Production | Screenplays |
 | --- | --- |
-| Kickboxing | Two neighbours follow a three-minute bout from the glove touch to the last clap at ringside. [Current screenplay](movies/shorts/kickboxing/docs/body/screenplay/kickboxing/020-the-round.md) · [Earlier edition](https://github.com/samchon/automovie-examples/blob/bdcc2e60a0e8efe1a9d706cf573bb2d3d24256ef/movies/shorts/kickboxing/docs/body/screenplay/kickboxing/010-the-round.md) |
-| The Great St Bernard road | Four one-minute stories in Savoy around 1460. [The Better Seat](movies/shorts/sword/docs/body/screenplay/the-better-seat/010-household-yard.md), [Bread Cloths](movies/shorts/sword/docs/body/screenplay/bread-cloths/010-two-bends.md), [Answer Me](movies/shorts/sword/docs/body/screenplay/answer-me/010-breeding-yard-road.md) and [The Last Carry](movies/shorts/sword/docs/body/screenplay/the-last-carry/010-valley-lane.md) |
-| Slam Dunk | A three-minute Korean broadcast follows all ten players through a tying dunk, a go-ahead three and the final rebound. [두 번째 손](movies/shorts/slam-dunk/docs/body/screenplay/two-hands/010-game.md) |
+| Slam Dunk | [15-second short](movies/shorts/bench-basketball/docs/body/screenplay/one-step/010-gym.md) and [3-minute short](movies/shorts/bench-basketball/docs/body/screenplay/right-here/010-gym.md) |
+| Knight | [Toll](movies/shorts/bench-knight/docs/body/screenplay/toll/010-mountain-path.md) |
+| Malfoy | [Hogwarts Library](movies/shorts/bench-malfoy/docs/body/screenplay/night-margin/010-hogwarts-library.md) |
 
 ## Layout
 

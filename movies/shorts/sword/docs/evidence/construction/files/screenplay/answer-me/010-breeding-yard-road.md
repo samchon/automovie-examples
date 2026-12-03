@@ -1,5 +1,0 @@
-# screenplay/answer-me/010-breeding-yard-road.md
-
-## @evidence shared/obligations/common.md#scope-and-ownership
-
-All four complete screenplays carry separate sixty-second progressions. The household yard owns the saddle wager and payment, the ascent owns the provision loss and rescue, the muster road owns the paid pursuit and reunion, and the lane owns the substitutions and missed burial passage. Removing any scene loses its particular encounter, promise and payoff. In the revised road scene, the payment at the open purse, the mare's unprompted return and Luc's visible release of Rémy's sleeve belong to that scene alone. The brief owns the identifiable people, horses and stable conditions. The commission owns English, audience, place and period, the minute and the outcome. Discovery identifies contemporary English as the rendering of invented speech. PROJECT holds the landscape framing and distinguishes the manuscript from the direct 3D commission. The four complete scenes and the adopted common brief provide the required sources. The revision calls for no additional shared subject, prescribed viewpoint or common beat duration.
