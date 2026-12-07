@@ -52,7 +52,8 @@ Put code that several productions share in `packages/<name>` as an ordinary pnpm
 
 | Command | Purpose |
 | --- | --- |
-| `pnpm lint` | Every member's `lint` |
+| `pnpm lint` | Check source and types across the whole workspace with root `tsconfig.json` |
+| `pnpm run watch` | Run the single workspace `ttsc --watch` (never start per-production watches) |
 | `pnpm evidence` | Every member's `evidence` |
 | `pnpm test` | Every member's `test` |
 | `pnpm --filter <name> <script>` | One member's script, such as `pnpm --filter <name> dev` |

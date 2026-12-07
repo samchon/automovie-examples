@@ -32,6 +32,7 @@ Work from evidence and verify the result.
 - [Study skilled performance](.agents/skills/story/planning/research.md#performance-study) even when using installed motions.
   - Research other uncertainties and refer unresolved choices to the user.
 - Follow the [workflow](.agents/skills/development/workflow.md) for code: research, develop, then test the whole scope.
+- Keep at most one `ttsc --watch` (`pnpm run watch`) per repository or workspace; in a workspace, run it at the root.
 - Finish each inspection round before repairing its findings together by cause.
 - Inspect spatial detail on frames. Judge pace in continuous playback.
   - [Record the observers](.agents/skills/review/delivery-review.md#acceptance-record).
@@ -64,7 +65,7 @@ For a full commission, start with the production skill. For scoped work, open th
 | [evidence](.agents/skills/evidence/SKILL.md) | Adopt requirements, configure checks or answer them |
 | [image](.agents/skills/image/SKILL.md) | Make appearance references, shot frames or set views |
 | [motion](.agents/skills/motion/SKILL.md) | Author or verify motion, staging, camera or channels |
-| [multi-agent](.agents/skills/multi-agent/SKILL.md) | Resume a Claude Code worker |
+| [multi-agent](.agents/skills/multi-agent/SKILL.md) | Resume an interrupted worker |
 | [production](.agents/skills/production/SKILL.md) | Choose a delivery route, assemble or hand off |
 | [prompting](.agents/skills/prompting/SKILL.md) | Write instructions or skills |
 | [review](.agents/skills/review/SKILL.md) | Review work or estimate quality |

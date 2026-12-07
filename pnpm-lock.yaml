@@ -227,8 +227,8 @@ catalogs:
       specifier: ^14.3.1
       version: 14.4.0
     '@ttsc/lint':
-      specifier: ^0.39.0
-      version: 0.39.0
+      specifier: ^0.39.3
+      version: 0.39.3
     '@types/node':
       specifier: ^22.19.17
       version: 22.20.5
@@ -260,8 +260,8 @@ catalogs:
       specifier: ^0.187.0
       version: 0.187.0
     ttsc:
-      specifier: ^0.39.0
-      version: 0.39.0
+      specifier: ^0.39.3
+      version: 0.39.3
     typescript:
       specifier: ^7.0.2
       version: 7.0.2
@@ -273,12 +273,27 @@ importers:
 
   .:
     devDependencies:
+      '@ttsc/lint':
+        specifier: 'catalog:'
+        version: 0.39.3(ttsc@0.39.3(typescript@7.0.2))
+      '@types/node':
+        specifier: 'catalog:'
+        version: 22.20.5
       automovie:
         specifier: catalog:automovie
         version: link:tools
       node:
         specifier: runtime:22.23.2
         version: runtime:22.23.2
+      ttsc:
+        specifier: 'catalog:'
+        version: 0.39.3(typescript@7.0.2)
+      typescript:
+        specifier: 'catalog:'
+        version: 7.0.2
+      vite:
+        specifier: 'catalog:'
+        version: 5.4.21(@types/node@22.20.5)
 
   movies/shorts/bench-basketball:
     dependencies:
@@ -330,7 +345,7 @@ importers:
         version: 14.4.0
       '@ttsc/lint':
         specifier: 'catalog:'
-        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.39.3(ttsc@0.39.3(typescript@7.0.2))
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.5
@@ -342,7 +357,7 @@ importers:
         version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: 'catalog:'
-        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.3(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -354,7 +369,7 @@ importers:
         version: 5.3.0
       ttsc:
         specifier: 'catalog:'
-        version: 0.39.0(typescript@7.0.2)
+        version: 0.39.3(typescript@7.0.2)
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -412,7 +427,7 @@ importers:
         version: 14.4.0
       '@ttsc/lint':
         specifier: 'catalog:'
-        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.39.3(ttsc@0.39.3(typescript@7.0.2))
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.5
@@ -424,7 +439,7 @@ importers:
         version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: 'catalog:'
-        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.3(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -436,7 +451,7 @@ importers:
         version: 5.3.0
       ttsc:
         specifier: 'catalog:'
-        version: 0.39.0(typescript@7.0.2)
+        version: 0.39.3(typescript@7.0.2)
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -494,7 +509,7 @@ importers:
         version: 14.4.0
       '@ttsc/lint':
         specifier: 'catalog:'
-        version: 0.39.0(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.39.3(ttsc@0.39.3(typescript@7.0.2))
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.5
@@ -506,7 +521,7 @@ importers:
         version: 0.187.0
       '@wrtnlabs/evidence':
         specifier: 'catalog:'
-        version: 0.11.1(ttsc@0.39.0(typescript@7.0.2))
+        version: 0.11.1(ttsc@0.39.3(typescript@7.0.2))
       automovie:
         specifier: catalog:automovie
         version: link:../../../tools
@@ -518,7 +533,7 @@ importers:
         version: 5.3.0
       ttsc:
         specifier: 'catalog:'
-        version: 0.39.0(typescript@7.0.2)
+        version: 0.39.3(typescript@7.0.2)
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -822,43 +837,43 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@ttsc/darwin-arm64@0.39.0':
-    resolution: {integrity: sha512-x3GiIF/ifFJF2GPoO+jE0dRgjchTsC+EKoovhRxjF8O5z8bZSN6KoZd5c2pV7r/e3/8bWXeGcnB/YNqP/g+SKA==}
+  '@ttsc/darwin-arm64@0.39.3':
+    resolution: {integrity: sha512-6KNv/hxhRE47HMqruiv1uoKDY7gGH1OlftNRtxlJR4yltt9UcneK6SaFZi5D63yL3vJUd3mjKDeF4oiqcvOrMw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@ttsc/darwin-x64@0.39.0':
-    resolution: {integrity: sha512-8N7UIFhCINw6SsKGwrFC9Axxhq1kbs2wKE4nPAuoGVrxhKou7xMZOBtcaJ623d407XgeFL4N0Fuz4jN2jTuDQQ==}
+  '@ttsc/darwin-x64@0.39.3':
+    resolution: {integrity: sha512-PXx+oGUYSqr4m5xoFaZNJ/1JehAc7nKhUlu7OSR8HW7d+ksCDbKi7mcSbQE56d5qYXsrZ0qCzvyy1IBRvyKgzw==}
     cpu: [x64]
     os: [darwin]
 
-  '@ttsc/lint@0.39.0':
-    resolution: {integrity: sha512-UaowMsQD14If20CRcAPNSYwbGrtM6ICUWH/5gqbGSklh26+eY+vpsAPJlB6p6/nIIxRReiZ/a2agAe307CsCSg==}
+  '@ttsc/lint@0.39.3':
+    resolution: {integrity: sha512-P9LNWtY156EsBAudITO1CBITlxX9Ir4Eosnj8/avNyNtG3Qond6UCzvUefpRHnpMMPvB4h43VBMOGIz9uCX5Zw==}
     peerDependencies:
-      ttsc: ^0.39.0
+      ttsc: ^0.39.3
 
-  '@ttsc/linux-arm64@0.39.0':
-    resolution: {integrity: sha512-nUfXOF8lszafeumGlQixZc9eTkAal2cIrV2KKdwl+UEGQWpI9wcCgsfffdXYZrFWzc5PtrgpJtHSVb3YGjXdBg==}
+  '@ttsc/linux-arm64@0.39.3':
+    resolution: {integrity: sha512-v2Z68j21hJKaemYBevy3Ac3nbq7VdvxWzAv8p+RsYzvPSX3/WQISifGbGDbyGcrQR3H9BkI9mIsz88x1dYP5yw==}
     cpu: [arm64]
     os: [linux]
 
-  '@ttsc/linux-arm@0.39.0':
-    resolution: {integrity: sha512-vSnIqkSLwMVfwbtrEKqqT1nUFmJPdbyQOGYB6f1voXOB5rDzwFpnC4Nq1DBNxxvfHq2YNOOv8LK9+GvKpAavyQ==}
+  '@ttsc/linux-arm@0.39.3':
+    resolution: {integrity: sha512-S4FVh2CtzUuhgrl7vklR5tq12aVCX95Ul/hqhIZA7oSggUkf4fsn21qvDe9mmtJVR9bnCRHi1TQnnLt/0QhyFw==}
     cpu: [arm]
     os: [linux]
 
-  '@ttsc/linux-x64@0.39.0':
-    resolution: {integrity: sha512-LQPVRzbq2/6YG3j6Ylsn05RGPMs/QzzMpntoJJddTvlnkt2W/TRVjR0tOWI/qlB8z5VjHBo/rKJpxljpap1zlg==}
+  '@ttsc/linux-x64@0.39.3':
+    resolution: {integrity: sha512-pmZEsI9XMxQ7raoDEJZFdfpPkK/XBRtlM3EbtAVgN2z6jK34dZKBMIVqxsEfdejEosSIjL3sRBF/sNPMD/d6AA==}
     cpu: [x64]
     os: [linux]
 
-  '@ttsc/win32-arm64@0.39.0':
-    resolution: {integrity: sha512-eUY8sNC1UY/kioxXvahlOQac8mY4Zpq+56WguplSvp7ICYxhfWDgf0Xt5atuClOf1h3u+9iyCo55zPOeCDVGrw==}
+  '@ttsc/win32-arm64@0.39.3':
+    resolution: {integrity: sha512-s0yToPeo0Icxq3+Jbl/qodQ0diQzFAS/dY4aUEvfrIAblxA53ffNttkOuAX3vEA1UvofrFF0Uu21Vjnrf6GZGQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@ttsc/win32-x64@0.39.0':
-    resolution: {integrity: sha512-BxebzKYj3Uk1f6k7SvO+GnfCXXi6QuymgbGtb8m7iES8T7kBvLG7ZEPhn4XP/2UZ/7cUQbNA1xkBEetWqiBIMQ==}
+  '@ttsc/win32-x64@0.39.3':
+    resolution: {integrity: sha512-G+k0ZhCiuiS7kR0jwMk2560fQEd82UhRsnP4M3Tyeqmb3QHmBy6d/8CvaTuPfG8MC4rH9q9RggXiYFs2DbHqZA==}
     cpu: [x64]
     os: [win32]
 
@@ -1301,8 +1316,8 @@ packages:
   tstl@3.0.0:
     resolution: {integrity: sha512-pR83y6/tbJx6jeGRqGJXk2t/eCUynaHEE6zsOLB0Zga8ej61LXtPfoeiROdhezpoCT15+1QMbqKB1Um5kasSKg==}
 
-  ttsc@0.39.0:
-    resolution: {integrity: sha512-mSF3RiwR+HPCIlOwVHpl3uDBsE2P8awqc/6vMdFzpZVQK6KivztptFGE6shpcdAuCCeTzucUrUYns9MZ6DFv+g==}
+  ttsc@0.39.3:
+    resolution: {integrity: sha512-zVpKWoQdfJf130T57VPbq2ddMcjgwjDMhbECsPrwN0YKRnQTCzUFe4474oWr1SPPGX1AqU272XZ1DIZ28KzYEw==}
     engines: {node: '>=22.15.0'}
     hasBin: true
     peerDependencies:
@@ -1531,29 +1546,29 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.68.2':
     optional: true
 
-  '@ttsc/darwin-arm64@0.39.0':
+  '@ttsc/darwin-arm64@0.39.3':
     optional: true
 
-  '@ttsc/darwin-x64@0.39.0':
+  '@ttsc/darwin-x64@0.39.3':
     optional: true
 
-  '@ttsc/lint@0.39.0(ttsc@0.39.0(typescript@7.0.2))':
+  '@ttsc/lint@0.39.3(ttsc@0.39.3(typescript@7.0.2))':
     dependencies:
-      ttsc: 0.39.0(typescript@7.0.2)
+      ttsc: 0.39.3(typescript@7.0.2)
 
-  '@ttsc/linux-arm64@0.39.0':
+  '@ttsc/linux-arm64@0.39.3':
     optional: true
 
-  '@ttsc/linux-arm@0.39.0':
+  '@ttsc/linux-arm@0.39.3':
     optional: true
 
-  '@ttsc/linux-x64@0.39.0':
+  '@ttsc/linux-x64@0.39.3':
     optional: true
 
-  '@ttsc/win32-arm64@0.39.0':
+  '@ttsc/win32-arm64@0.39.3':
     optional: true
 
-  '@ttsc/win32-x64@0.39.0':
+  '@ttsc/win32-x64@0.39.3':
     optional: true
 
   '@tweenjs/tween.js@23.1.3': {}
@@ -1649,13 +1664,13 @@ snapshots:
     dependencies:
       '@typia/interface': 15.3.1
 
-  '@wrtnlabs/evidence@0.11.1(ttsc@0.39.0(typescript@7.0.2))':
+  '@wrtnlabs/evidence@0.11.1(ttsc@0.39.3(typescript@7.0.2))':
     dependencies:
       '@prisma/prisma-schema-wasm': 7.10.0-2.d0368e25c88e68caa4d283b5f2d88d1b76ed9356
       '@typia/interface': 15.3.1
       '@typia/utils': 15.3.1
       tstl: 3.0.0
-      typia: 15.3.1(ttsc@0.39.0(typescript@7.0.2))
+      typia: 15.3.1(ttsc@0.39.3(typescript@7.0.2))
       web-tree-sitter: 0.27.0
       yaml: 2.9.1
     transitivePeerDependencies:
@@ -1833,19 +1848,19 @@ snapshots:
 
   tstl@3.0.0: {}
 
-  ttsc@0.39.0(typescript@7.0.2):
+  ttsc@0.39.3(typescript@7.0.2):
     dependencies:
       acorn: 8.16.0
       cjs-module-lexer: 2.2.1
       typescript: 7.0.2
     optionalDependencies:
-      '@ttsc/darwin-arm64': 0.39.0
-      '@ttsc/darwin-x64': 0.39.0
-      '@ttsc/linux-arm': 0.39.0
-      '@ttsc/linux-arm64': 0.39.0
-      '@ttsc/linux-x64': 0.39.0
-      '@ttsc/win32-arm64': 0.39.0
-      '@ttsc/win32-x64': 0.39.0
+      '@ttsc/darwin-arm64': 0.39.3
+      '@ttsc/darwin-x64': 0.39.3
+      '@ttsc/linux-arm': 0.39.3
+      '@ttsc/linux-arm64': 0.39.3
+      '@ttsc/linux-x64': 0.39.3
+      '@ttsc/win32-arm64': 0.39.3
+      '@ttsc/win32-x64': 0.39.3
       fsevents: 2.3.3
 
   typedarray@0.0.6: {}
@@ -1873,13 +1888,13 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  typia@15.3.1(ttsc@0.39.0(typescript@7.0.2)):
+  typia@15.3.1(ttsc@0.39.3(typescript@7.0.2)):
     dependencies:
       '@typia/interface': 15.3.1
       '@typia/utils': 15.3.1
       randexp: 0.5.3
     optionalDependencies:
-      ttsc: 0.39.0(typescript@7.0.2)
+      ttsc: 0.39.3(typescript@7.0.2)
 
   undici-types@6.21.0: {}
 
