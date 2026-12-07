@@ -7,15 +7,22 @@ const construction: Pick<
   IAutoMovieEvidenceProductionConstruction,
   "brief" | "screenplay"
 > = {
-  brief: "disabled",
-  screenplay: "disabled",
+  brief: "complete",
+  screenplay: "complete",
 };
 const screenplayFiles = ["screenplay/*/???-*.md", "screenplay/*/*/???-*.md"];
 
-/** 대본과 관련 문서를 검사하는 Short 경로 설정. */
-const config = AutoMovieEvidenceConfig.create({
+/** Short 경로의 완료된 기획·대본·연구와 전체 3D 개발 검증을 함께 관리하는 설정. */
+export default AutoMovieEvidenceConfig.create({
   location: import.meta.dirname,
   skills: "../../../.agents/skills",
+  research: "complete",
+  development: {
+    entities: "evidence",
+    behaviors: "evidence",
+    composition: "evidence",
+    catalog: "disabled",
+  },
   narrative: {
     mode: "short",
     construction,
@@ -29,7 +36,7 @@ const config = AutoMovieEvidenceConfig.create({
         evidenceFiles: screenplayFiles.map(
           (file) => `docs/evidence/construction/files/${file}`,
         ),
-        disabled: construction.screenplay === "disabled",
+        disabled: construction.screenplay !== "evidence",
         reference: {
           type: "markdown",
           root: "docs/contracts",
@@ -41,12 +48,4 @@ const config = AutoMovieEvidenceConfig.create({
       },
     ],
   },
-  research: "disabled",
 });
-
-export default {
-  ...config,
-  claims: config.claims.map((claim) =>
-    claim.type === "markdown" ? claim : { ...claim, disabled: true },
-  ),
-};

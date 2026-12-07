@@ -4,14 +4,16 @@
 
 ## 의뢰 범위
 
-새 대본 한 편과 그에 필요한 기획, 연구, 검증 및 검토 문서를 이 제작 폴더에서 작성한다. 후속 지시에 따라 기존 [Evidence 설정](evidence.config.ts)의 대본 검증에 필요한 갱신을 포함한다. 이전 말포이 쇼츠의 브리프와 대본은 이 작업의 입력에서 제외한다.
+완료된 기획·연구·대본([〈밤의 여백〉](docs/body/screenplay/night-margin/010-hogwarts-library.md))을 바탕으로 무성 3D 폴리곤 맨(Polygon Man) 영상 `night-margin` (1280×720, 30 fps, 60초, 6비트)을 제작한다.
+
+- **기획·대본·연구**: [Evidence 설정](evidence.config.ts)에서 `"complete"` 상태를 유지하며 기존 서사 문서와 링크를 보존한다.
+- **개발 및 렌더링**: `src/` 엔티티(드레이코, 로완, 연금술 필사본 상자, 호그와트 도서관 세트), 동작 법칙(`src/laws/`), 씬·필름 합성(`src/composition/`), 단위 테스트(`test/`), 그리고 `development` Evidence 단계(`entities`, `behaviors`, `composition`)를 구현·검증한다.
+- **출연자 표현**: `@automovie/human` 정규 폴리곤 맨(Polygon Man)만 사용하며 실사 Human/F1 경로는 사용하지 않는다.
 
 ## 집필 경로
 
-사용자가 2026-12-03 재개 메시지에서 지정한 [Short 경로](../../../.agents/skills/story/workflow/short.md)를 따른다. 새 글은 독립된 집필자가 작성하고, 별도 답변자와 검토자가 현재 판본을 읽는다. 감독은 인계마다 검수한다. [의뢰 조건](docs/instructions/commission.md)과 [요건 점검](docs/contracts/work/discovery/results.md)을 집필 입력으로 삼는다.
+사용자가 2026-12-03 재개 메시지에서 지정한 [Short 경로](../../../.agents/skills/story/workflow/short.md)를 따라 완료된 기획·연구·대본을 제작 입력으로 삼는다. [의뢰 조건](docs/instructions/commission.md)과 [요건 점검](docs/contracts/work/discovery/results.md)이 모든 6개 비트의 기준이다.
 
 ## 권한과 실행 조건
 
-사용자가 전제, 사건 순서, 분위기, 제출 범위를 정했다. 감독에게 제목, 말, 손짓, 몸의 배치, 화면, 소리와 세부 집필 판단을 위임했다.
-
-모든 작업자는 bench-malfoy 내부에서만 파일을 변경한다. `ttsc`와 `ttsx`의 직접·간접 실행을 금지한다. `pnpm automovie` 등 제작용 래퍼, 프로젝트 lint/test/build, TS 설정을 직접 읽는 Evidence CLI도 실행 금지다. 기존 설정은 자식 프로세스와 별도 파일 없이 Node의 네이티브 경로에서만 읽어 검사한다. 작업은 대본, 문서, 검증 설정으로 제한하며 커밋과 푸시는 금지한다.
+사용자와 프로듀서가 전제, 사건 순서, 분위기, 무성 3D 폴리곤 맨 연출 지침 및 최종 영상 제출 범위를 정했다. 감독은 `bench-malfoy` 제작 폴더 내부에서만 작업하며, `pnpm run lint`, `pnpm run evidence`, `pnpm test`, `pnpm run capture`, 그리고 최종 `pnpm run render`를 통해 품질을 검증한다. 루트 저장소나 다른 쇼츠 폴더는 변경하지 않으며 커밋과 푸시는 수행하지 않는다.
