@@ -1,9 +1,13 @@
 import type { IAutoMovieMotionHumanVerdicts } from "@automovie/interface";
 import type { IAutoMovieRenderFilm } from "@automovie/render";
 
-import { starter } from "./starter";
+import { createOneStepFilm } from "./oneStep";
+import { createRightHereFilm } from "./rightHere";
 
 /** The films registered under their screenplay film names. */
 export const films: Readonly<
   Record<string, IAutoMovieRenderFilm<IAutoMovieMotionHumanVerdicts.ISource>>
-> = { starter };
+> = {
+  "one-step": createOneStepFilm(),
+  "right-here": createRightHereFilm(),
+};
