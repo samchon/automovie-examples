@@ -3,12 +3,18 @@ import { AutoMovieEvidenceConfig } from "@automovie/evidence";
 export default AutoMovieEvidenceConfig.create({
   location: import.meta.dirname,
   skills: "../../../.agents/skills",
-  research: "disabled",
+  research: "complete",
+  development: {
+    entities: "evidence",
+    behaviors: "evidence",
+    composition: "evidence",
+    catalog: "disabled",
+  },
   narrative: {
     mode: "short",
     construction: {
-      brief: "disabled",
-      screenplay: "disabled",
+      brief: "complete",
+      screenplay: "complete",
     },
     claims: [
       {

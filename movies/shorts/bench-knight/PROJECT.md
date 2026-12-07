@@ -2,19 +2,27 @@
 
 ## 의뢰
 
-- 한국어 극영화 대본, 약 60초. 단편 하나의 완결된 시청각 원고를 납품한다.
+- 한국어 극영화 단편, 약 60초 (`toll`, `1280 × 720`, `30 fps`, 무대사 7비트 구성 + 비트 2 화면 번역 자막).
 - 1410년 무렵 몽스니를 넘어 수사로 향하는 길, 노발레사 인근의 가상 소로. 당시의 물성과 몸의 부담 속에서 약속을 지키는 선택을 보여 준다.
-- 사용자 선택으로 **AutoMovie 단편 워크플로의 새 집필**을 채택했다. 질문과 발견, 브리프, 대본, Evidence, 독립 낭독과 수정, 감독 인수 순으로 진행한다. 작가, Evidence 답변자, 독립 검토자는 새 문맥으로 각각 배정한다.
-- [창작 의뢰와 소스 경계](docs/instructions/commission.md) 및 [발견 결과](docs/contracts/work/discovery/results.md)를 따른다. 접수 시 미결 창작 사항은 없다.
+- 서사 원고(조사, 브리프, 대본)는 기존 단편 워크플로에서 완료되어 `evidence.config.ts`에 `"complete"`로 닫혀 있다.
+- **전면 3D 직접 렌더링 제작 위임(갱신)**: 기존의 텍스트 전용 제한을 해제하고, `@automovie/human` 표준 폴리곤 맨(Polygon Man) 기반의 3D 프로그램드 퍼포먼스, 세트·소품·카메라·조명 구현, 개발 Evidence 검증(`entities`, `behaviors`, `composition`), `pnpm run lint`, `pnpm run evidence`, `pnpm test`, `pnpm run capture`, 최종 `pnpm run render`(`film.mp4`)까지 전 과정을 제작한다.
+- [창작 의뢰와 소스 경계](docs/instructions/commission.md) 및 [발견 결과](docs/contracts/work/discovery/results.md)를 따른다.
+
+## 납품 프로파일
+
+- **전달 방식**: Direct 3D 렌더링 (`film.mp4`, H.264 MP4, sRGB)
+- **해상도 및 프레임레이트**: `1280 × 720` (16:9), `30 fps`, 총 `60.0 s` (`1800` 프레임)
+- **인물 표현**: `@automovie/human` 정규 폴리곤 맨(Polygon Man) 전용 (`AutoMovieHumanCanonicalBody` + `AutoMovieRenderHumanPolygon`). 사실적 인체 스킨은 사용하지 않는다.
+- **사운드 및 자막**: 무대사 시각 서사 중심(무음 직접 3D 영상). 비트 2(접힌 천 아래 쪽지 확인)에서 한국어 화면 번역 자막 `약속대로 이 성모상을 예배당에 맡겨 주십시오.`를 그림을 가리지 않는 하단 안전 영역에 선명하게 표시한다.
 
 ## 작업 범위
 
-현재 단편 폴더에 필요한 문서만 작성하거나 수정한다. 기존 다른 작품의 이야기, 브리프, 대본은 참조 대상에서 제외한다. 영상·이미지·오디오·모션 제작, 프로그램과 스킬 변경, Git 커밋과 푸시, 로그·임시 파일을 범위에서 제외한다.
-
-모든 작업자에게 `ttsc`, `ttsx`의 직접 및 간접 실행 금지가 적용된다. 빌드, 린트, 테스트, `pnpm automovie` 래퍼 및 TS 설정을 실행하는 Evidence CLI를 호출하지 않는다. 작업 폴더의 워치는 별도 로컬 세션에서 담당한다.
-
-사용자 승인에 따라 이 단편의 `evidence.config.ts`에만 문서 단계 선택을 저장한다. 읽기 전용 Node 프로세스가 저장된 설정을 직접 불러 설치된 Evidence 계획 평가 API에 전달한다. 브리프, 대본, 연구의 통과 판본과 전체 결과를 남긴 뒤 같은 파일에서 해당 단계를 `disabled`로 닫는다.
+- 이 단편 폴더(`examples/movies/shorts/bench-knight/**`) 내부 파일만 작성·수정한다. 루트 저장소(`packages/**`, `test/**`, `gallery/**`, `.github/**`) 및 다른 단편 폴더는 수정하지 않는다.
+- 닫힌 서사 Evidence(`research`, `brief`, `screenplay`)는 대본 비트를 수정하지 않는 한 재개하지 않는다.
+- `src/` 소스 구현과 테스트, 개발 Evidence 답변(`@evidence`), 키프레임 시각 검수 캡처 및 라운드 수정을 거쳐 프로듀서 확인 후 최종 렌더링으로 인도한다.
+- Git 커밋·푸시 및 임시·로그 파일 생성을 금지한다.
 
 ## 납품과 판정
 
-[대본의 인수 기록](docs/acceptance/toll.md)에 판본, 문서 검토와 수정, 확인 한계를 적는다. 시간은 지문으로 구현할 동작, 정지, 소리의 겹침과 편집을 읽어 추정한다.
+- [대본의 인수 기록](docs/acceptance/toll.md)에 원고 인수 기록을 보존한다.
+- 개발·시각 검수 결과는 캡처 키프레임과 테스트·린트·Evidence 실행 결과로 검증한다.
