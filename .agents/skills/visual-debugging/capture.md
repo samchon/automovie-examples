@@ -42,13 +42,15 @@ Frame a close-up from outside the subject. Reuse its resolved camera in later [c
 
 ### Times
 
-Use focused stills to diagnose a specific state. To review a whole cut, decode its exact render in contiguous windows of up to 10 seconds. Include the first and last frames.
+Review the exact cut in contiguous windows of up to 10 seconds. Include the first and last frames and decode rendered files.
 
-Inspect native frames at most 0.1 seconds apart. If the source cadence cannot meet this interval, inspect every native frame and record the limit.
+- Inspect at least 10 distinct frames per second, at most 0.1 seconds apart.
+  - A 10-second window needs at least 100 frames.
+- Inspect every native frame through decisive moves, contacts, cuts and joins.
+  - Include adjacent frames.
+- Match source and delivery times. Record windows and frame indices.
 
-Inspect every native frame at decisive actions, contacts, cuts and joins. Include adjacent frames. Match source and delivery times, and record windows and frame indices.
-
-Watch the cut continuously at 1× to judge pace.
+Use focused stills for diagnosis and separate continuous 1× playback for pace.
 
 ## Stills and sheets
 

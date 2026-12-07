@@ -1,8 +1,8 @@
 # Behaviors
 
-When the behavior stage is selected, exported functions and public methods in `.ts` files under `src/laws/`, `src/interactions/` and `src/consequences/` answer these items. Their comments also answer [common](common.md) and [implementation](implementation.md).
+Each exported function and method under `src/laws/`, `src/interactions/` and `src/consequences/` answers these items beside [common](common.md) and [implementation](implementation.md).
 
-Answer for the declaration's responsibility:
+Answer for what the declaration implements, wherever its file lives:
 
 | Responsibility | Owns |
 | --- | --- |

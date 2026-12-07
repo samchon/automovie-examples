@@ -1,6 +1,6 @@
 # Film sound
 
-Finish the film's mix. Source any additional beds, effects and score through [acquisition](acquisition.md).
+Finish the film's sound across takes. Source any additional beds, effects and score through [acquisition](acquisition.md).
 
 ## Sound across cuts
 
@@ -8,11 +8,17 @@ When sound drives a reveal or response, track when the character hears it, when 
 
 ## Separation
 
-Keep a usable mix intact. Separate a mixed take when a repair or required delivery stem needs individual tracks. Isolate the affected material and preserve the rest.
+When a mixed take needs a line or bed replaced, isolate the affected material and remix it. Choose a separator that:
 
-Compare the separator on similar mixes. Check that the separated tracks sum to the original level. Verify the sample rate, channels and whether the code and weight licenses cover the intended use.
+- separates dialogue, music and effects stems;
+  - A voice-only tool discards the bed.
+- proves reliable on real film mixes, where effects are the hardest stem;
+  - Synthetic mixes alone are insufficient.
+- returns stems that sum back to the original mix at its level;
+- licenses commercial use for its weights as well as its code;
+- supports the film's sample rate and channels.
 
-Test it on the affected take. [Listen](listening.md#listening-and-acceptance) for lost expression, residual sound and damage to the bed in the repaired mix. Keep the editable tracks separate when mixing independently or delivering stems.
+Test it on the affected take. [Listen](listening.md#listening-and-acceptance) for lost expression, residual sound and damage to the bed in the repaired mix.
 
 ## Ambience and score
 
@@ -20,6 +26,10 @@ For a continuous space, carry its ambience across cuts. Keep usable take audio a
 
 ## Loudness
 
-Use the release specification adopted in the [delivery profile](../production/project-context.md#the-delivery-profile), such as [EBU R 128](https://tech.ebu.ch/publications/r128). Record integrated loudness, tolerance, measurement scope and the true-peak limit.
+Record the release's integrated loudness target and tolerance, measurement scope and true-peak limit in the [delivery profile](../production/project-context.md#the-delivery-profile). Ask the user which release specification applies, such as [EBU R 128](https://tech.ebu.ch/publications/r128).
+
+A direct 3D film sets these targets in its render loudness record.
 
 Measure loudness and true peak on the decoded mix. [Listen](listening.md#listening-and-acceptance) for the intelligibility and masking the beat requires. Measure by [ITU-R BS.1770](https://www.itu.int/rec/R-REC-BS.1770), with dialogue gating where the target asks for it.
+
+When editing sound separately or delivering stems, keep dialogue, music and effects on separate tracks. Separate a generated mix when those tracks are needed.

@@ -2,7 +2,7 @@
 
 For a film, start with the director's first programming assignment and [stage the decisive passage](#the-decisive-passage). For a standalone case, start from its subject facts and promised behavior.
 
-For a generated film, prepare the staging, timing and actions assigned to the motion hint. For a direct render, prepare every action the finished picture must show.
+For a generated film, prepare the motion the chosen hint inputs must carry. When the model can supply delegated detail, start with the positions, timing and cues its inputs must preserve. Increase control only where the observed result loses a required action or contact. For a direct render, prepare every action the film itself must show.
 
 ## Standalone case
 

@@ -6,9 +6,13 @@ Each screenplay section answers for what its audience can see and hear.
 
 Can the audience follow and feel the action through image, sound, timing and transitions?
 
+Realize the long-route script or the decisions the short's [brief](../../../story/layers/brief.md#what-it-holds) delegates. Preserve established choices, relationships, outcomes and reveal order, including relationships left open. Return an overdetermined parent to its author.
+
 Give consequential choices, tension, humor and loss enough time to play. A held look, short reply or deliberate summary may carry the moment. Show preparation, effort and recovery where the action depends on them.
 
-Choose the image, speech, text, silence or recurring motif that conveys what the audience should notice, understand or feel. Distinguish on-screen, off-screen and overlapping sources wherever that distinction changes the meaning. Preserve intentional ambiguity and give inward meaning a perceptible form.
+Choose the image, speech, text, silence or recurring motif that conveys what the audience should notice, understand or feel. Distinguish on-screen, off-screen and overlapping sources wherever that distinction changes the meaning. Ground each character's knowledge in what reaches them. Preserve intentional ambiguity and give inward meaning a perceptible form.
+
+Write action with a clear actor, target and result. Give speech and text the idiom of their period, variety and register.
 
 ## Beat decisions
 
@@ -58,11 +62,11 @@ Follow speakers, actions, reaction targets, causes and spatial relationships acr
 
 ## Expression fidelity
 
-Do the final words, action and sound preserve what the inherited passage does while developing what it leaves open?
+Does the wording preserve inherited facts, events, voice and uncertainty while realizing the choices left to this layer?
 
-Compare a long-route screenplay with its script scene and treatments. On a short with passes, use the brief and instructions. For direct writing, use the adopted instructions.
+Compare a long-route screenplay with its script scene and treatments. Preserve what the exchange accomplishes and write the dialogue afresh, carrying through any wording fixed by the commission. On a short, use the brief and instructions. For direct writing, use the adopted instructions. Check causes, choices, consequences, knowledge and reveal order, names, quantities, dimensions and colors. Preserve the function of setups, payoffs, motivating speech, narrator voice and humor.
 
-Write dialogue afresh and carry through any wording fixed by the commission. Preserve what a setup, exchange, running joke or narrator's voice accomplishes. A new gesture, sound or line can clarify an implied actor or develop subtext. Refer changes to a settled meaning to its [earliest owner](../../../story/correction/repair.md#upstream-defects).
+Locate what a change lost. Keep details the audience needs for a choice or outcome and carry production measurements to their consumer. A new gesture, sound or line can clarify an implied actor or develop subtext. Refer changes to a settled meaning to its [earliest owner](../../../story/correction/repair.md#upstream-defects). After cutting surplus, reassess duration from the remaining performance.
 
 ## Speaker plausibility
 

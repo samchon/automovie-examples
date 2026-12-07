@@ -43,8 +43,6 @@ Start an authorized fresh context with the author's model. Pass the job and inpu
 
 ## Completion
 
-For each Evidence pass, read the unfiltered report while its required stages are active. Resolve its findings, record the checked revision in `docs/acceptance/<output>.md`, and disable the finished stages before independent review.
-
-If an Evidence pass serves several outputs, record its closure once with the checked revision and all affected outputs. Link to the closure from their other acceptance records.
+For each Evidence pass, read the unfiltered report while its required stages are active. Resolve its findings, record the checked revision in `docs/acceptance/<output>.md`, and set the finished stages to `"complete"` before independent review (the same applies to finished development stages and research).
 
 Check the reviewer's unit records and verdict against the revision read. Report later changes and open findings under [closed passes](../correction/repair.md#closed-passes).

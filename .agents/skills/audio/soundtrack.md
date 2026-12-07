@@ -1,6 +1,6 @@
 # Commissioned soundtrack
 
-Record a commissioned soundtrack's tracks and [loudness](film-sound.md#loudness) target in the [delivery profile](../production/project-context.md#the-delivery-profile). Follow [acquisition](acquisition.md) for material, [sound effects](sound-effects.md) for cue design and [listening](listening.md#listening-and-acceptance) for acceptance.
+Record a commissioned soundtrack's tracks in the [delivery profile](../production/project-context.md#the-delivery-profile) with the [loudness](film-sound.md#loudness) target, acquire its material under [acquisition](acquisition.md) and build it under [sound effects](sound-effects.md). Follow [listening](listening.md#listening-and-acceptance) for acceptance.
 
 A direct 3D film's dialogue belongs to its soundtrack. Follow [direct film speech](../video/rendering/speech.md#faces-and-speech) to time the mouths.
 
@@ -24,6 +24,6 @@ For a commissioned silent cut, omit `sound` and `delivery.audio.path`. Leave `de
 
 ## Loudness record
 
-Record the delivery profile's [loudness](film-sound.md#loudness) targets in the delivery intent's `loudness` record. Give dialogue its separate target when the profile calls for one. For a supplied soundtrack, master it to the declared target before rendering.
+Write the delivery profile's [loudness](film-sound.md#loudness) targets in the delivery intent's `loudness` record, with a separate dialogue target when dialogue sits at its own level. Without the record, the render applies EBU R 128: −23 LUFS, 0.5 LU and −1 dBTP. Check the record against the delivery profile.
 
-For an internal `sound` mix without a declared target, the mixer applies EBU R 128 (−23 LUFS, 0.5 LU and −1 dBTP). The internal mixer levels synthesized lines to the dialogue target. It rejects a line that requires more than 12 dB of correction. Record such a line again nearer the target. `IAutoMovieLoudnessIntent` defines the targets. `IAutoMovieDeliveryContentAudit` names the loudness findings that block publication.
+The render levels each adopted line to the dialogue target and refuses a line that needs more than 12 dB either way. Regenerate such a line nearer the target. `IAutoMovieLoudnessIntent` sets how the render brings the mix to the targets, and `IAutoMovieDeliveryContentAudit` names the loudness findings that block publication.

@@ -20,17 +20,15 @@ Use [entity work](../development/entities.md#coarse-first) for people and provid
 
 If a coarse form reads poorly, check its scale, silhouette and arrangement before adding detail.
 
-## Build or adopt a form
+## Commissioned detail
 
-Choose the route from the views, contacts and controls the asset must serve.
+For a [detail option](../development/entities.md#detail), choose the source and degree of detail within the commission. Work from the views, contacts and controls the asset must serve.
 
 | Read | To |
 | --- | --- |
+| [Diffusion](diffusion/SKILL.md) | Generate the form with a diffusion model |
 | [Crafting](crafting/SKILL.md) | Build, loft or reconstruct a form in code |
 | [Sources](sources.md) | Find an existing mesh, material, environment map or motion clip |
 | [Conditioning](conditioning.md) | Use a found or generated mesh, or vary it by parameter |
 | [Rigging](rigging.md) | Add or change a skeleton, skin, attachment or deformation control |
-
-## Commissioned detail
-
-Follow the [detail option](../development/entities.md#detail) for a commissioned representation. Use [diffusion](diffusion/SKILL.md) to generate its form or [materials](materials.md) to author its finish.
+| [Materials](materials.md) | Author surfaces, generated finishes and wear |

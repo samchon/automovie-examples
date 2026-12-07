@@ -4,13 +4,13 @@ Inspect a form under visual debugging with the checks below.
 
 ## Measures
 
-Record applicable measures in the form's `IAutoMovieFormExpectation` where it has a field. Measure them before judging appearance:
+Settle these by measurement before looking. Before measuring, write each one that has a field into the form's `IAutoMovieFormExpectation`:
 
-- overall dimensions against the required ones, as its `size`;
+- overall dimensions against the real ones, as its `size`;
 - clearances and contacts between parts, as its `pairs`;
 - the number of separate pieces, as its `pieces`;
 - the triangle count;
-- open or nonmanifold edges against the intended openings and connections;
+- open edges and edges that more than two triangles share;
 - reversed faces, triangles without area and a surface passing through itself.
 
 Check the form against the expectation with `AutoMovieEngineGeometry.checkFormExpectation` from `@automovie/engine`. The check also tries the form's box and convex hull, which a useful expectation rejects. When it reports either as loose, add the empty point or genus that tells the form from it. List it in `matches` when the form is meant to equal it.
@@ -35,7 +35,7 @@ A part whose 2D definitions are accepted goes to the 3D passes with its neighbor
 
 ## Construction
 
-For a generated surface, inspect the definitions that make it:
+Inspect the definitions that generate the surface:
 
 - a curve network's sections, guides and cage;
 - code CAD's sketches, axes and boolean operands;
@@ -43,7 +43,7 @@ For a generated surface, inspect the definitions that make it:
 - an implicit surface's primitives;
 - a field's defining curves.
 
-For an adopted mesh, choose passes that expose the properties under review:
+A mesh without a generating definition has no construction, so these passes take its place:
 
 | Judging | Pass |
 | --- | --- |
@@ -51,13 +51,13 @@ For an adopted mesh, choose passes that expose the properties under review:
 | Which way each face points | Front and back faces in different colors |
 | Shading breaks | Normals shown as color |
 
-To judge a generating definition, use one camera for construction alone, construction over the shaded surface and surface alone. Show joins where the selection depends on them.
+Use one camera for construction alone, construction over the shaded surface and surface alone. Apply all three passes to every planned selection, with joins visible.
 
-Compare each stage with its reference. Distinguish original 2D curves, derived 3D curves, unconnected studies, operands and joins. Verify the displayed paths and stage in the capture record.
+Compare against the reference at each stage. Distinguish original 2D curves, derived 3D curves, unconnected studies, operands and joins. Verify paths and stage in the capture record.
 
 ## Light and material
 
-Inspect form in clay when material detail hides shape. Judge the final lighting and materials in the beauty render.
+Inspect form in clay under the scene's lights with material detail disabled. Judge lighting and materials in the beauty render.
 
 ## Fields judged only for their use
 

@@ -2,9 +2,11 @@
 
 Each exported function and method in `src/composition/scenes/<film>/<scene>/` answers these items and [implementation](implementation.md) in its doc comment. Use these realization items in place of [common](common.md). Screenplay films answer [films](films.md). Catalogs answer [catalog](catalog.md).
 
-For authored text, cite each realized H2 section and H3 beat with `@evidence docs/body/screenplay/<film folder>/<scene file>#<anchor> <what it realizes>`. For fixed text, cite the whole scene file without an anchor. Identify the realized passage or existing heading in the answer. Without narrative passes, cite the instruction sections the composition realizes.
+A scene cites its screenplay scene file, or each section and beat of it, as `@evidence docs/body/screenplay/<film folder>/<scene file>#<anchor> <what it realizes>`. Omit the anchor for a whole file.
 
-Account for each scene's action, cues and state changes. For an `OMITTED` authored section or beat, add an `@evidenceExclude` to its scene composition. Exclude a whole omitted scene on its film under [scene order](films.md#scene-order).
+Without narrative passes, scenes also cite the instructions they realize. For a fixed screenplay, tag the whole scene file. Identify the realized passage or existing heading in the answer.
+
+Account for the action, cues and state changes of each assigned scene. For authored text, cover each section and beat. For an `OMITTED` section or beat, add an `@evidenceExclude` to the composition that would have realized it. Exclude a whole omitted scene on its film under [scene order](films.md#scene-order).
 
 ## Screenplay realization
 
@@ -54,11 +56,11 @@ const composition = AutoMovieMotionHumanChain.subject("mara")
 
 ## Composition only
 
-Does the scene realize its choices with accepted capabilities, locally authored actions and installed operators?
+Does the scene use accepted module capabilities and installed operators for its realization choices?
 
 Follow [composition rules](../../development/modules.md#how-the-parts-work-together) and [frame evaluation](../../motion/frame-evaluation.md#output-time-and-performance). [Retarget clips](../../motion/retargeting.md) to their performers and fix [refusals](../../motion/compose/refusals.md) at the named axis.
 
-Identify the capabilities and [scene-local templates](../../development/source-layout.md#laws-interactions-and-consequences) used for the body, load, support and partner conditions. Use [catalog cases](../../motion/catalog-cases.md) for separate capability checks.
+Identify the accepted capabilities the scene relies on for its body, load, support and partner conditions. Use [catalog cases](../../motion/catalog-cases.md) for separate capability checks.
 
 ## Living scene
 

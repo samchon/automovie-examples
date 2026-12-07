@@ -4,7 +4,7 @@ Compose the behavior the beat calls for. Use the installed JSDoc to match suppor
 
 ## Choosing movement
 
-Read the performer's intent, skill, circumstances and style in the beat and subject record. For action that [needs a study](../../story/planning/research.md#what-needs-a-study), use it for posture, timing, weight transfer and reactions.
+Read the performer's intent, skill, circumstances and style in the beat and subject record. Take visible cues, posture, timing, weight transfers and reactions from the [performance study](../../story/planning/research.md#performance-study).
 
 ### Selecting an implementation
 

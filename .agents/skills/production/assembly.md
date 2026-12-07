@@ -4,9 +4,7 @@ Assemble the delivered video to the scope in [project context](project-context.m
 
 ## Film assembly
 
-For programmed work, build one native source film per screenplay folder. Check [scene realization](../contracts/development/composition.md#screenplay-realization) and [order](../contracts/development/films.md#scene-order) for missing or unintended repeated beats. Carry the composed cuts, pauses, transitions, titles and [control channels](../motion/control-channels.md) into assembly. Schedule cuts with [frame evaluation](../motion/frame-evaluation.md).
-
-If the delivery combines source films, assemble them externally and record their order and boundaries.
+Build one film per screenplay folder. Check [scene realization](../contracts/development/composition.md#screenplay-realization) and [order](../contracts/development/films.md#scene-order) for missing or unintended repeated beats. Carry the composed cuts, pauses, transitions, titles and [control channels](../motion/control-channels.md) into assembly. Schedule cuts with [frame evaluation](../motion/frame-evaluation.md).
 
 The render, capture and inspector use the film's `playback` transitions. `crossDissolve` mixes overlapping shots. `fade` dips through black. Both require [`seekShot`](../development/modules.md#shots-and-films).
 
@@ -41,11 +39,11 @@ Include only commissioned [sound](../audio/film-sound.md) and [captions](caption
 
 Follow [delivery repairs](../review/delivery-review.md#repairs) for a failed cut. Hand off the candidate with:
 
-- revision, media IDs, fixed inputs, source, dependencies and rerun commands
+- revision, media IDs, fixed inputs, source, dependencies and rerun commands;
 - checks, observers and outstanding limits;
 - for a hint, shot names, frame ranges, cameras and lenses;
 - rights, attribution, generation requests and the derivatives they produced;
-- takes with content credentials and the locked cut's required disclosures
-  - Include a cue sheet if required.
+- takes with content credentials and the locked cut's required disclosures.
+  - Include a cue sheet when music rights or the release require one.
 
 For an AutoMovie render, take frame ranges from `cut` in the [verified render report](media-records.md#render-reports). For an external assembly, take them from the decoded cut's presentation times. Keep secrets out of the handoff.

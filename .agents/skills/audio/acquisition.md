@@ -6,19 +6,27 @@ Before wiring audio, check the installed format and mixing contracts and the del
 
 ## Source choice
 
-Start with the user's recordings or provider. [Research](../story/planning/research.md) reference sounds as needed. Compare libraries, hosted and local generation by language, performance, privacy, cost and time. Reuse connectors and CLI tools.
+Start with the user's recordings or provider. [Research](../story/planning/research.md) reference sounds that affect a cue or source choice. Compare libraries, hosted and local generation by language, performance, privacy, cost and time. Reuse connectors and CLI tools.
 
-Check [all rights layers](../production/media-records.md#records) for the intended use. For recorded music in the film, clear composition synchronization and recording master use. Check raw-file distribution when the files will be shared.
+Check [all rights layers](../production/media-records.md#records) for commercial use, adaptation, attribution and release. Check synchronization and raw-file distribution separately. For recorded music, clear composition synchronization and recording master use.
 
 Clone or design a voice after a real person only with that person's recorded consent. Use the provider's own voice verification where it has one.
 
-## Voice preview
+## Speech
 
-Make a voice preview only when requested. Select a recording or generate a take under [source choice](#source-choice). Include effects only when requested.
+### Generating speech
 
-Play the preview alongside the motion hint if available. Record the accepted voice and performance choices.
+Write speech and voice descriptions as audio prompts, or clone a reference voice or convert an existing performance, under this skill's audio generation pages.
 
-## Take adoption
+### Voice preview
+
+Make a preview, generated as above, only when the user wants to hear voices before video generation, with effects only when requested too.
+
+Play the preview alongside the motion hint for the requested review. Carry the film's required sound in its generation request.
+
+## Takes
+
+### Take adoption
 
 Keep accepted bytes and their record under [media records](../production/media-records.md#records). Treat a regeneration as a new take for [listening](listening.md#listening-and-acceptance).
 
@@ -28,4 +36,4 @@ Convert a take for any other output to a format the installed packages admit, at
 
 Measure durations and trims from the accepted bytes, and place dialogue, captions, cuts and cues against them. When a line does not fit, edit the take, script or shot deliberately and [listen](listening.md#listening-and-acceptance) to the result.
 
-Keep the accepted passage's tempo map when music drives screenplay events or cut timing.
+Keep each accepted music take's tempo map with it for screenplay events and scene timing. Make the cue sheet from the locked cut under assembly.

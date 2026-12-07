@@ -1,6 +1,6 @@
 ---
 name: audio
-description: Plans, sources and verifies film or standalone sound.
+description: Plans, generates and finishes a film's sound.
 ---
 
 # Audio
@@ -8,9 +8,9 @@ description: Plans, sources and verifies film or standalone sound.
 | Read | To |
 | --- | --- |
 | [Generated sound](generated-sound.md) | Decide a shot's sound for its video request |
-| [Film sound](film-sound.md) | Join, mix or measure a soundtrack |
+| [Film sound](film-sound.md) | Finish a generated film's sound across its takes |
 | [Audio generation](diffusion/SKILL.md) | Choose a generator, write audio prompts or clone a voice |
-| [Voice preview](acquisition.md#voice-preview) | Make a requested preview |
+| [Voice preview](acquisition.md#voice-preview) | Make a voice preview |
 | [Commissioned soundtrack](soundtrack.md) | Author the soundtrack, sound list or loudness |
 | [Listening](listening.md) | Verify an adopted take, mix or audio delivery |
 | [Acquisition](acquisition.md) | Find, license and adopt speech, music or recordings |

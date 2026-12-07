@@ -1,6 +1,6 @@
 # Common population obligations
 
-Each question compares the complete declared layer population and has exactly one answering body file, through its detached construction evidence. Questions may have different respondents; individual H2 answers cannot replace these comparisons.
+Each question compares the complete declared layer population and has exactly one answering body file, through its detached construction evidence. Questions may have different respondents. Individual H2 answers cannot replace these comparisons.
 
 ## Scope and ownership
 
@@ -10,7 +10,7 @@ Is each required decision findable and usable at its owning layer, so downstream
 
 Map promised starts, endings, intervals, people, events, facts, constraints, relationships and results to the smallest unit that can own them. Report unauthorized omissions, conflicting duplicates, unrelated decisions buried together and material whose removal costs nothing. Keep inseparable operations and dependent attributes together.
 
-Compare central and peripheral development. Does the brief, settings or treatment settle what subsequent writers need? Can the reader follow the story from one script scene to the next? Use counts, lengths, ratios and diffs to locate passages for inspection.
+Compare central and peripheral development. Does the brief, settings or treatment settle what subsequent writers need? Can the reader follow the story from one script scene to the next? Does the screenplay give its action enough time? Use counts, lengths, ratios and diffs to locate passages for inspection.
 
 ### Ownership across layers
 

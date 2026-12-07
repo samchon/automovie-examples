@@ -14,7 +14,7 @@ Define a conic loft by front and side outlines, an axis and fullness, which cont
 
 Preserve grooves, creases and valleys with longitudinal inflection lines. Fit each section to the actual surface and preserve its concavities.
 
-Choose correspondence by the section. `polar` requires a star-shaped section. `sagittal` admits non-star-shaped sections when its plane crossings mark the intended front and back. `arclength` follows the whole outline from the front crossing. When the section cannot keep a valid correspondence in the family, use a separate family under [connections](#connections).
+Each section must be star-shaped about the path point: every ray from it meets the section once. Join a feature that folds back as a separate family under [connections](#connections). Check the section types and literature before assuming a limitation.
 
 Fit and reflect one half of a symmetric section, with both endpoints constrained to the symmetry plane.
 

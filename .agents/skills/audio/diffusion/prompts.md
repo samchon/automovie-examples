@@ -1,6 +1,6 @@
 # Audio prompts
 
-Translate the commission or screenplay's sound cues into the chosen [endpoint's](models.md) speech, effects or music inputs. Use supported settings for output format, duration, language and speaker binding.
+Translate the screenplay's audible cues into the chosen [endpoint's](models.md) speech, effects or music inputs. Use supported settings for output format, duration, language and speaker binding.
 
 ## Speech
 
@@ -52,4 +52,4 @@ Describe the score's role, instruments, pulse and arrangement. Use a documented 
 
 > Instrumental score beneath the kitchen dialogue. Sparse piano and bowed bass hold a slow pulse. The bass falls away after the reply. End on one soft piano note with room for its decay.
 
-Measure the accepted passage before placing a musical hit against a cut. Keep the timing record under [take adoption](../acquisition.md#take-adoption). Use the surrounding passage as context for a supported extension or repair.
+Measure the accepted passage before placing a musical hit against a cut. Keep its tempo map under [take adoption](../acquisition.md#take-adoption). Use the surrounding passage as context for a supported extension or repair.

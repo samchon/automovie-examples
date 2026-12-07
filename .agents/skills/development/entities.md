@@ -10,9 +10,9 @@ Keep forms simple enough to read motion, staging, timing and camera. Distinguish
 
 Compose crowd bodies through the group capability.
 
-Use a surface-free polygon man for the coarse person. Model a face, clothing or further anatomy only when the detail option needs it.
+A person has no modeled surface of its own. Clothing, a face and a build beyond the body facts stay out.
 
-Attach worn and held equipment as objects fitted to the wearer under [rigging](../3d-modeling/rigging.md#binding). Hang a sheath or scabbard with `AutoMovieMotionProp.hang` from `@automovie/motions`.
+Attach worn and held equipment as objects fitted to the wearer under [rigging](../3d-modeling/rigging.md#binding). Place a hip carrier with `AutoMovieMotionProp.hang` and seat its blade with `AutoMovieMotionProp.sheathe` from `@automovie/motions`.
 
 ### Objects
 

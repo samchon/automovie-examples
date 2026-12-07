@@ -6,7 +6,7 @@ If sound is outside scope, use the endpoint's mute option when available. Check 
 
 When the model generates speech, allow time for the words, pauses and reaction. Check the speaker, wording and timing against the moving picture.
 
-A description and seed can yield different voices across requests. Define each voice once in the [shared description](../video/diffusion/prompts.md#shared-description). Supply an accepted voice reference when the endpoint can bind it to the speaker and the scene needs that consistency.
+A description and seed can yield different voices across requests. Define each voice once in the [shared description](../video/diffusion/prompts.md#shared-description). Supply the user's accepted reference where speaker binding is supported.
 
 Compare voices across cuts under [listening](listening.md#listening-and-acceptance). For drift, consider a retake or [performance conversion](diffusion/cloning.md#performance-conversion) if it preserves the approved performance and voice.
 

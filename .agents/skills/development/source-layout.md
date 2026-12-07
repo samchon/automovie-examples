@@ -28,9 +28,9 @@ Entities, scenes and films are every film's base. Add the laws, interactions and
 
 ### Scenes and films
 
-A scene realizes its screenplay file.
+A scene realizes its screenplay file, sections and beats.
 
-A film owns scene order, transitions, titles and subtitles. A direct 3D film also owns any commissioned or declared camera response, grade and sound. The delivered render follows the [delivery profile](../production/project-context.md#the-delivery-profile). A hint render follows the format its consumer needs.
+A film owns scene order, transitions, titles and subtitles. A direct 3D film also owns its camera response and grade, its sound list and its loudness record. A film's delivered render implements the [delivery profile](../production/project-context.md#the-delivery-profile), and a channel render departs from it.
 
 Register every film in `src/composition/films/index.ts`. Derive `<film>` from its path under `docs/body/screenplay/` by replacing `/` with `--`, and `<scene>` from its file name without `.md`. Keep the film's media in `media/automovie/<film>/` under [media records](../production/media-records.md).
 
@@ -38,7 +38,7 @@ A catalog case is a function or public method its implementation module exports.
 
 ### Laws, interactions and consequences
 
-Keep a custom template made from public commands and its playing in the composition while only that scene uses them. Put reusable custom templates and rules in `src/laws/<discipline>/`. Send missing package primitives to their package owner.
+Keep a custom action in its scene while only that scene uses it. Put reusable custom actions and rules in `src/laws/<discipline>/`. Send missing package primitives to their package owner.
 
 A relation stays in its scene until a second scene, a catalog case included, uses it.
 

@@ -38,7 +38,7 @@ Run the [pre-composition discovery checkpoint](../story/planning/discovery.md#ch
 
 Start with the director's [first programming assignment](director.md#first-programming-assignment). Resolve findings under [upstream repairs from production](director.md#upstream-repairs-from-production).
 
-A motion hint or direct 3D film is silent by default. Use the [soundtrack route](../audio/soundtrack.md) when sound is commissioned for the hint or direct render itself.
+A motion hint or direct 3D film is silent by default. Follow the [soundtrack route](../audio/soundtrack.md) when the commission includes sound.
 
 ## Production checks
 

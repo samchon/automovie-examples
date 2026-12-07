@@ -1,6 +1,6 @@
 # Authoring an action
 
-Compose a production template when public commands can express a needed interval that installed templates leave open. Follow [source layout](../../development/source-layout.md#laws-interactions-and-consequences) for scene-local and reusable templates.
+Compose a production template when public commands can express a needed interval that installed templates leave open. Keep a scene-specific playing in its composition. Put reusable templates under [source layout](../../development/source-layout.md#laws-interactions-and-consequences).
 
 ## Preparing with commands
 

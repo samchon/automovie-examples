@@ -5,7 +5,7 @@ Start with the existing geometry. Choose a technique by what must hold. See [3D 
 | Technique | What must hold |
 | --- | --- |
 | Geometry condition | The layout and proportions, while detail is added |
-| Texture on the given mesh | The accepted mesh and required UVs |
+| Texture on the given mesh | Exact geometry while adding appearance |
 | Refinement of the given mesh | The silhouette, while surface detail is added |
 | Views rendered from the shape | The layout, when no model takes a shape |
 | Pose condition and rigging onto the given skeleton | A body's skeleton |
@@ -18,9 +18,7 @@ Geometry conditioning guides a new mesh's layout and proportions. Supply appeara
 
 ### Texture on the given mesh
 
-Use an accepted mesh and a prompt or appearance reference. Check the endpoint's preservation settings. Compare placement, vertex positions, connectivity and UVs where the deliverable requires them.
-
-If texturing changes a required property, keep the accepted mesh. When the surfaces correspond, transfer compatible maps through a supported bake, such as [Selected to Active](https://docs.blender.org/manual/en/5.4/render/cycles/baking.html#selected-to-active). Check seams and feature alignment on the accepted mesh before use.
+A texturing model paints the given mesh from a prompt or a reference image and keeps its geometry exactly. Use it once the shape is final: on a coarse form it only paints the primitives.
 
 ### Refinement of the given mesh
 

@@ -1,6 +1,6 @@
 # Sound effects
 
-Build separately sourced effects for standalone delivery, a requested preview or a soundtrack. For generated video, follow this page when the adopted sound route needs a separate effect or bed.
+Build effects for a requested voice preview, a commissioned soundtrack, or a bed or effect a generated film's sound needs beyond its takes. A generated film's own effects come first from its prompts.
 
 Match the event, material, action, intensity, distance and space with recorded sound, Foley or generation. Keep close effects separate from ambience and speech.
 

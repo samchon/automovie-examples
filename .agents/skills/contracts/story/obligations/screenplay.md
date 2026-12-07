@@ -4,11 +4,13 @@ Answer each question once across the selected screenplay. For recurring forms, v
 
 ## Complete realization
 
-Does the screenplay give its events an audiovisual form within the commissioned format and running time?
+Where does the screenplay deliver each central promise, and can the whole fit its commissioned format and duration?
 
-Trace the long-route script scenes into the screenplay and back. On a short, trace the brief and the screenplay's own choices. Locate events a cut leaves to implication and verify any agreed delay or off-screen realization.
+Trace the long-route script into the final scenes and back. On a short, trace the brief and the screenplay's own choices. Follow changes in place, possession, relationships and knowledge across cuts.
 
-Estimate the whole playing time from the scene timings, overlaps and cuts. Give the basis for the estimates and any agreed duration ceiling. Identify placeholders and outstanding work.
+Locate the passage that delivers each promise and estimate its playing time. Follow the choices, consequences, reveals and image-sound transitions. A cut from setup to aftermath may skip the promised event. Account for an agreed delay or off-screen event.
+
+Give the basis for timing estimates and any justified duration ceiling. Identify placeholders and outstanding work. Distinguish missing material from redundant repetition and preserve functional refrains.
 
 ## Recurrent frames
 

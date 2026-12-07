@@ -6,17 +6,15 @@ Direct the commission within the user's [delegated choices](../story/planning/di
 
 Confirm [scope and authority](project-context.md#intake). Give each author the inputs, decisions they own and expected artifact. Follow the user's authority over roles and worker count.
 
-Use [separate contexts](../story/workflow/routes.md#separate-contexts) where the route calls for them. The independent reviewer owns the verdict. Before resuming sustained work, verify its [actual state](sustained-runs.md#actual-state).
+Use [separate contexts](../story/workflow/routes.md#separate-contexts) where the route calls for them. The independent reviewer owns the verdict. [Resume an interrupted worker](../multi-agent/continuing.md).
 
 ### Feasibility before short screenplay acceptance
 
-If executable performance or media is commissioned, test uncertain essential cues in that path before Evidence. Use the shortest passage that can show whether the intended picture or sound carries the cue.
+Before Evidence, test each essential cue whose feasibility is uncertain. Use the shortest passage that can show whether the intended picture or sound path carries it.
 
-For screenplay-only work, research the cue and record unresolved feasibility for the recipient.
+Give the writer the result and limits from the [passage observations](../review/delivery-review.md#passage-observations).
 
-When a probe runs, give the writer its result and limits from [passage observations](../review/delivery-review.md#passage-observations).
-
-Recheck a tested cue before acceptance when a repair changes the cue or its production path.
+Recheck before acceptance if a repair changes the tested cue or how it will be conveyed.
 
 ### First programming assignment
 

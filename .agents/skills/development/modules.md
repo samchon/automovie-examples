@@ -10,7 +10,7 @@ Compose an entity's fragments into capabilities named for what it does and to wh
 
 Compose each person's performance from their prepared body, recorded proficiency and scene targets.
 
-Scenes, films and catalog cases compose capabilities and consequences. Keep calculations, constants, geometry, law imports and runtime selection with their owners. Follow [source layout](source-layout.md#laws-interactions-and-consequences) for custom templates. When a catalog case verifies a scene's capability, use the same capability and parameter kinds in both.
+Scenes, films and catalog cases compose capabilities and consequences. Keep calculations, constants, geometry, law imports and runtime selection with their owners. When a catalog case verifies a scene's capability, use the same capability and parameter kinds in both.
 
 Use [time sampling](../motion/frame-evaluation.md#sampling) for scheduled motion. Derive every random stream from the film's seed. Start a continuation from the prior film's final state snapshots.
 

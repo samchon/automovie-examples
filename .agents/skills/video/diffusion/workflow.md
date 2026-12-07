@@ -1,6 +1,6 @@
 # Diffusion workflow
 
-Generate the finished picture and any commissioned sound the endpoint can supply. Take performance from the motion hint and appearance from references and prompts.
+Generate the finished picture and any supported sound. Take performance from the motion hint and appearance from references and prompts.
 
 ## Model and inputs
 
@@ -14,13 +14,13 @@ Work from the accepted screenplay revision required by its [route](../../story/w
 
 ### Prepare the shared inputs
 
-Write the [shared description](prompts.md#shared-description). Prepare the [canon references](../../image/canon-references.md) that support the planned cues in roles the endpoint accepts.
+Write the [shared description](prompts.md#shared-description). Prepare the [canon references](../../image/canon-references.md) the endpoint accepts.
 
 ### Prepare a request
 
 1. Plan the [interval, cue coverage and input roles](requests.md).
 2. Prepare any required [shot frames](../../image/diffusion/conditioning.md#shot-frames) and control channels.
-3. Plan any commissioned [sound](../../audio/generated-sound.md).
+3. Choose how to supply the commissioned [sound](../../audio/generated-sound.md).
 4. Write the [prompt](prompts.md) and complete the request record.
 
 ### Generate and finish

@@ -6,7 +6,9 @@ A coarse form shows a subject's identity, dimensions and moving parts in the sta
 
 Choose volumes that make the subject recognizable in the staged view. Keep the arrangement that distinguishes it and the dimensions the staged action needs.
 
-Include parts the action touches or moves separately, even when the camera cannot resolve them. Define their affordances under entity work. Keep other identifying parts when the camera resolves their [form tier](crafting/construction.md#form-tiers).
+Add only parts a scene interacts with or moves separately, at any size. Define their affordances under entity work.
+
+Keep any other part only where the scene's camera distance resolves its [form tier](crafting/construction.md#form-tiers).
 
 ## Size
 

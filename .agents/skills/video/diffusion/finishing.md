@@ -23,13 +23,13 @@ Upscale the selected take if the approved delivery size requires it. Verify iden
 
 ### Frame-rate conform
 
-When a take's decoded frame timing differs from the delivery profile, use the conform method recorded in project context. Check picture timing and any sound against it after conversion.
+Generate at the model's frame rate, and conform each take to the delivery profile by the method project context records:
 
-| Method | Check |
+| Method | Cost |
 | --- | --- |
-| Interpolation | Creates in-between frames. Check consecutive contact frames |
-| Speed change | Check pitch when the take includes sound |
-| Duplicated or dropped frames | Watch moving edges for judder |
+| Interpolation | Invents contact frames. Check consecutive frames there |
+| Speed change | Changes the running time and the pitch of generated sound |
+| Duplicated or dropped frames | Motion judders |
 
 ### Take matching
 

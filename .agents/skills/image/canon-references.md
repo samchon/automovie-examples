@@ -1,10 +1,10 @@
 # Canon references
 
-A canon reference fixes a subject's look for later images or video. Make the promised views and those the adopted model needs. Get approval under the [recorded authority](../production/project-context.md#authority-and-open-choices).
+A canon reference fixes a subject's look for later images and video. Make the views promised in the commission or needed by the adopted model. Have the user accept them and reuse the accepted originals.
 
 ## Views
 
-Model-neutral casting photographs can precede video model selection. Embed each candidate view in its [subject record](../story/document-layout.md#canon-records) and mark it pending until approved.
+Model-neutral casting photographs can precede video model selection. Embed each candidate view in its [subject record](../story/document-layout.md#canon-records) and mark it pending until the user accepts it.
 
 For model-specific references, use the chosen model's documented limits and required views. Budget its inputs across the subjects in each shot.
 
@@ -18,13 +18,13 @@ Where the commission and guide leave a character's views open, use these default
 
 For a prop reference, use a plain background. For a location plate, show the empty set in the required light. Save each view separately.
 
-When the endpoint disallows a reference, choose a permitted input that preserves the required identity. Refer any reserved choice under the recorded authority.
+Where the chosen model's terms reject references with real human faces or minors, ask the user how to give it identity. Record the answer in [project context](../production/project-context.md).
 
 ## Prompts
 
-Use the [defining wording](diffusion/consistency.md#words) from the subject record and write the request under [prompting](diffusion/prompting.md). For generated video, use the same appearance and style in the [shared description](../video/diffusion/prompts.md#shared-description).
+Use the subject's record wording and the film's medium or rendering style, shared with the video prompts' [description](../video/diffusion/prompts.md#shared-description). Repeat its defining details beside the references, as [words](diffusion/consistency.md#words) sets, and write the rest of the request under [prompting](diffusion/prompting.md).
 
-Use a render alongside a canon prompt when [control images](diffusion/conditioning.md#control-images) are needed for its shape.
+A canon reference or plate needs no render beside its prompt, except where [control images](diffusion/conditioning.md#control-images) set one.
 
 ## States
 

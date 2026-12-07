@@ -14,7 +14,7 @@ Fix a failure in the source, input or model choice before repeating it across re
 
 Before submission, check the [request record](requests.md#record) and [prompt](prompts.md#pre-submission-check). Fill a cue gap at its source or choose an input the model can use. Record the exact input bytes and source revision under [media records](../../production/media-records.md). Check the existing job before retrying. Respect cost and quality limits and retain downloaded originals separately.
 
-Check the provider's content policy, including refusal billing and account limits. If the endpoint refuses a request, choose a permitted input, depiction or endpoint that preserves the cue within the recorded scope. Refer reserved decisions or scope changes to the user.
+Check the provider's content policy, including refusal billing and account limits. Describe the scripted movement and impact. Report a refused beat for the user's decision on allowed alternatives.
 
 ## Takes
 

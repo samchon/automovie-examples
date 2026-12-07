@@ -1,6 +1,6 @@
 # Short route
 
-For a short with narrative passes, accept the brief and screenplay. If performance is commissioned, finish these steps before programming the whole film.
+For a short with narrative passes, accept the brief and screenplay before programming the whole film.
 
 A short has no settings, treatments, scripts or outline. Wherever a skill or contract cites settings or brief facts, a short cites its brief, or its screenplay for what the [brief leaves to it](../layers/brief.md#what-it-holds).
 
@@ -18,15 +18,15 @@ Write the [brief](../layers/brief.md).
 
 ### 3. Screenplay
 
-Write the complete [screenplay](../layers/screenplay.md). Repair brief decisions that the draft exposes as missing or wrong. Address essential uncertainties under the director's [feasibility guidance](../../production/director.md#feasibility-before-short-screenplay-acceptance).
+Write the complete [screenplay](../layers/screenplay.md). Repair brief decisions that the screenplay draft exposes as missing or wrong. If performance is commissioned, apply the director's [feasibility check](../../production/director.md#feasibility-before-short-screenplay-acceptance).
 
 ### 4. Evidence
 
-Enable the brief and screenplay stages together in the [Evidence configuration](../../evidence/configuration.md#story). The [Evidence answerer](../answers.md) checks both and any active research. The writer repairs gaps and closes the checked stages under [route completion](routes.md#completion). This route skips independent sentence classification.
+Enable the brief and screenplay stages together. The [Evidence answerer](../answers.md) checks both and their studies. The writer repairs gaps and sets both stages (and research, if active) to `"complete"` under [route completion](routes.md#completion). This route skips independent sentence classification.
 
 ### 5. Independent review
 
-Have one reviewer [read the complete screenplay](../../review/independent-reading.md#reading-as-the-recipient) and lock the first response before opening the brief, contracts or earlier records. Then have that reviewer read the brief as its recipient and lock that response before comparing the two. Record findings for both under [narrative rounds](../../review/narrative-rounds.md#records).
+Have one reviewer [read the complete screenplay independently](../../review/independent-reading.md#reading-as-the-recipient), then compare it with the brief. Record findings for both under [narrative rounds](../../review/narrative-rounds.md#records).
 
 Resolve findings under [narrative rounds](../../review/narrative-rounds.md#findings-and-decisions).
 

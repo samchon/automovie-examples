@@ -5,7 +5,7 @@ description: Generates and finishes a film using a staged motion hint.
 
 # Video diffusion
 
-Use the motion hint to guide the picture. When the adopted sound route uses picture conditioning, supply the endpoint's documented input.
+Use the motion hint to guide generated picture and the commissioned sound.
 
 | Read | To |
 | --- | --- |

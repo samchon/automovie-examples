@@ -25,7 +25,7 @@ The author finishes the whole body while its stage is disabled, inspects it unde
 
 The [evidence answerer](../answers.md) enables the stage through [evidence configuration](../../evidence/configuration.md), writes the answers and returns the gaps it cannot answer truthfully. The author fills them.
 
-Close the Evidence stage under [route completion](routes.md#completion) before independent review.
+Close the Evidence stage by setting it to `"complete"` under [route completion](routes.md#completion) before independent review.
 
 ### 3. Review
 
@@ -39,6 +39,6 @@ The author decides each finding and repairs the accepted ones at their owners.
 
 Run at most two review rounds.
 
-A first round with no accepted findings completes independent review. Otherwise, a fresh reviewer reads the repaired body in a second and final round.
+A round in which the author accepts no finding closes the pass. Otherwise a fresh reviewer reads the repaired body in a second and last round, and the pass closes once that round's accepted findings are repaired.
 
-The director verifies the last accepted repairs before closing the layer. Record which revisions independent reviewers read and which repaired revision the director accepted. Follow [closed passes](../correction/repair.md#closed-passes) during review and later repairs.
+Record the revision that closes the layer. Follow [closed passes](../correction/repair.md#closed-passes) for later repairs.

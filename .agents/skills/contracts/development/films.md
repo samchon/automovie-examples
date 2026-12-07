@@ -12,15 +12,15 @@ Keep transitions specified in the screenplay in the film's `playback` sequence. 
 
 ## Delivery profile
 
-Does the film take its raster, frame rate and running time from the delivery profile? Does its commissioned sound meet the profile's loudness targets?
+Does the film take its raster, frame rate and running time from the delivery profile? For a direct 3D film with commissioned sound, does its loudness record take the profile's targets?
 
 Use the [delivery profile](../../production/project-context.md#the-delivery-profile) for raster, frame rate and running time. A [channel render](../../video/diffusion/requests.md#request-render) may use the model's format.
 
-Verify adopted sound against the profile. For sound mixed from a declared list, check the [loudness record](../../audio/soundtrack.md#loudness-record) in `delivery.loudness` against the same targets.
+When a direct 3D film includes commissioned sound, its [loudness record](../../audio/soundtrack.md#loudness-record) takes the delivery profile's targets. Check `delivery.loudness` against the profile.
 
 ## Camera response
 
-Where a direct 3D film declares camera response, do its choices follow the adopted look, finishing approach and metering?
+For a direct 3D film, do its camera response choices follow its adopted look, finishing approach and metering?
 
 Check the grade, tone curve and each scene's `ev100` under [camera response](../../video/rendering/optics.md#camera-response). For each deliberate exposure change, locate its staging choice or screenplay cue. For each `change: true`, cite the screenplay cue that authorizes the diagnostic exemption.
 

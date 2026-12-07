@@ -25,6 +25,6 @@ Inspect each shot's full action at delivery aspect and scale:
 - Check unintended occlusion, clipping and crowding.
 - Check screen direction, eyelines and light against the intended join.
 
-Camera inspection checks near surfaces only when the sample has a required subject. Set `nearSurface` in the `inspectionCamera` return when a shot needs to enforce its distance and coverage limit. Inspect the delivered view when the measure is unavailable.
+Inspection warns when surfaces nearer than 1 m cover more than half a frame. Set `nearSurface` in `inspectionCamera` to apply the shot's limit, using `IAutoMovieRenderFilmProduction` from `@automovie/render`.
 
 Use diagnostic views for hidden physical relationships, and judge audience understanding in the film camera. Repair framing in the composition within the beat's required view and space. Send lighting defects to the light entity, and gaze, contact or penetration to the performing module.

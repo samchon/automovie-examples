@@ -44,7 +44,7 @@ Check reveal, continuity and commissioned sound on both sides of affected joins.
 
 ### Assets
 
-Open each commissioned [appearance reference](../image/canon-references.md) from its subject record and compare it with the description. Record the accepted views and their approver.
+Open each commissioned [appearance reference](../image/canon-references.md) from its subject record, compare it with the description and record which views the user accepted.
 
 Test visual assets in the commissioned use, including promised views and controls. Inspect shape, contact, deformation and movement under [form inspection](../3d-modeling/inspection.md) where applicable. For audio, follow [listening](../audio/listening.md).
 

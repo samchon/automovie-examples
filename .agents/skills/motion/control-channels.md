@@ -16,7 +16,7 @@ Render from the scene any control mask a video request asks for, never estimate 
 
 ## Dense channels
 
-Match the pass to the needed property. Use depth for distance, normals for surface direction and masks for regions.
+Dense conditioning carries placement and shape. Use the lightest documented control that preserves the required cue in a representative take.
 
 ## Channel alignment
 
