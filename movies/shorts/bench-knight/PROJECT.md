@@ -1,28 +1,26 @@
-# 통행료
+# 중갑 기사 대 산적 다섯 (bench-knight)
 
 ## 의뢰
 
-- 한국어 극영화 단편, 약 60초 (`toll`, `1280 × 720`, `30 fps`, 무대사 7비트 구성 + 비트 2 화면 번역 자막).
-- 1410년 무렵 몽스니를 넘어 수사로 향하는 길, 노발레사 인근의 가상 소로. 당시의 물성과 몸의 부담 속에서 약속을 지키는 선택을 보여 준다.
-- 서사 원고(조사, 브리프, 대본)는 기존 단편 워크플로에서 완료되어 `evidence.config.ts`에 `"complete"`로 닫혀 있다.
-- **전면 3D 직접 렌더링 제작 위임(갱신)**: 기존의 텍스트 전용 제한을 해제하고, `@automovie/human` 표준 폴리곤 맨(Polygon Man) 기반의 3D 프로그램드 퍼포먼스, 세트·소품·카메라·조명 구현, 개발 Evidence 검증(`entities`, `behaviors`, `composition`), `pnpm run lint`, `pnpm run evidence`, `pnpm test`, `pnpm run capture`, 최종 `pnpm run render`(`film.mp4`)까지 전 과정을 제작한다.
-- [창작 의뢰와 소스 경계](docs/instructions/commission.md) 및 [발견 결과](docs/contracts/work/discovery/results.md)를 따른다.
+- 한국어 무대사 극영화 단편(Direct 3D 렌더링, `1280 × 720`, `30 fps`, 약 `45~60초`).
+- **핵심 소재**: 완전 관절식 판금 갑옷(15세기 후기 플레이트 하니스)을 착용한 중세 기사가 산적 5명과 맞서 싸우는 실전 중심의 고증 전투 단편.
+- **고증 및 실전성 원칙**: 중갑옷의 실제 무게 배분과 기동성, 날붙이 베기가 강철판에 미끄러지는 물성, 타격·관절 틈새·중심 무너뜨리기·하프소딩(half-swording)·폼멜·체중 싣기·그래플링(Harnischfechten), 좁은 지형(교량·협로·폐허 아치 등)을 이용한 수적 열세 극복, 산적 5명의 무장(곤봉·창·단검·팔션 등)과 망설임·측면 포위 시도·2~3명 무력화 이후 사기 붕괴까지 철저한 역사·HEMA 조사에 근거해 구축한다.
+- **정규 단편 경로(Short route)**: 이전 `toll` 모듈은 전면 폐기하였으며, 조사(`research`) → 브리프(`brief`) → 대본(`screenplay`) → 서사 Evidence(`research`/`brief`/`screenplay` 검증 후 `"complete"` 닫기) → 독립 서사 검토 및 대본 인수 → 결정적 구간(first programming assignment) 선행 검증 → 전체 3D 필름 구현 → 개발 Evidence(`entities`/`behaviors`/`composition`) → 최종 비차단 `film.mp4` 렌더링 → 독립 영상 검토 및 인수 기록까지 정규 워크플로를 처음부터 끝까지 완수한다.
 
 ## 납품 프로파일
 
-- **전달 방식**: Direct 3D 렌더링 (`film.mp4`, H.264 MP4, sRGB)
-- **해상도 및 프레임레이트**: `1280 × 720` (16:9), `30 fps`, 총 `60.0 s` (`1800` 프레임)
-- **인물 표현**: `@automovie/human` 정규 폴리곤 맨(Polygon Man) 전용 (`AutoMovieHumanCanonicalBody` + `AutoMovieRenderHumanPolygon`). 사실적 인체 스킨은 사용하지 않는다.
-- **사운드 및 자막**: 무대사 시각 서사 중심(무음 직접 3D 영상). 비트 2(접힌 천 아래 쪽지 확인)에서 한국어 화면 번역 자막 `약속대로 이 성모상을 예배당에 맡겨 주십시오.`를 그림을 가리지 않는 하단 안전 영역에 선명하게 표시한다.
+- **전달 방식**: Direct 3D 렌더링 (`media/automovie/<slug>/videos/film.mp4`, H.264 MP4, sRGB, `status: "completed"`, `hasBlockingFinding: false`)
+- **해상도 및 프레임레이트**: `1280 × 720` (16:9), `30 fps`, 약 `45~60 s`
+- **인물 표현**: `@automovie/human` 정규 폴리곤 맨(Polygon Man, `AutoMovieHumanCanonicalBody` + `AutoMovieRenderHumanPolygon`) 기반에 15세기 후기 판금 갑옷 및 산적 복식·무장을 관절·실루엣이 깨끗하게 읽히도록 구현한다.
+- **문서·작성 경로**: 한국어 문서·대본. 에이전트 작성 단편 정규 경로(별도 문맥 작가·Evidence 답변자·독립 검토자 사용). 무대사 시각 서사 중심.
 
 ## 작업 범위
 
-- 이 단편 폴더(`examples/movies/shorts/bench-knight/**`) 내부 파일만 작성·수정한다. 루트 저장소(`packages/**`, `test/**`, `gallery/**`, `.github/**`) 및 다른 단편 폴더는 수정하지 않는다.
-- 닫힌 서사 Evidence(`research`, `brief`, `screenplay`)는 대본 비트를 수정하지 않는 한 재개하지 않는다.
-- `src/` 소스 구현과 테스트, 개발 Evidence 답변(`@evidence`), 키프레임 시각 검수 캡처 및 라운드 수정을 거쳐 프로듀서 확인 후 최종 렌더링으로 인도한다.
-- Git 커밋·푸시 및 임시·로그 파일 생성을 금지한다.
+- 이 단편 폴더(`examples/movies/shorts/bench-knight/**`) 내부 파일만 작성·수정한다. 루트 저장소(`packages/**`, `test/**`, `gallery/**`, `.github/**`) 및 다른 단편 폴더는 절대 수정하지 않는다.
+- Git 커밋·푸시 및 저장소 내 임시·로그·스크래치 파일 생성을 금지한다.
 
-## 납품과 판정
+## 위임 및 확인된 접수 결정
 
-- [대본의 인수 기록](docs/acceptance/toll.md)에 원고 인수 기록을 보존한다.
-- 개발·시각 검수 결과는 캡처 키프레임과 테스트·린트·Evidence 실행 결과로 검증한다.
+- **작성 경로**: 정규 단편 경로 (`narrative.mode: "short"`, 별도 문맥의 연구/작가·Evidence 답변자·독립 검토자 투입 승인).
+- **제목·슬러그·지형·전투 전개 세부**: 감독과 작가가 역사·HEMA 조사와 `@automovie/motions` 실전 동작 검증에 근거해 결정한다.
+- **시각·물리 품질 기준**: 공중 부유 무기/소품, 비접촉 허공 휘두르기, 좀비 A-포즈, 카메라 관통, 붕 뜬 판자형 망토, 차단된 렌더(`film.blocked.mp4`)는 즉시 불합격 처리한다.

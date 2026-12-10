@@ -1,0 +1,13 @@
+# docs/research/combat/harnischfechten-chokepoint.md
+
+## @evidence principles/research.md#depicted-practice
+
+#plate-mobility는 15세기 후기 전신 야전 갑옷의 무게 분산(`~23 kg`, 키 `180 cm`·체중 `82 kg` 기준)과 관절 가동 범위를 근거로 기사의 절제된 평소 보폭과 `0.35~0.55 s` 단발 폭발 진입이라는 작품 제작 선택을 뒷받침한다. #deflection-and-threats는 15세기 후기 담금질 경화 강철(`1.5~3.0 mm` 흉갑, `0.8~1.5 mm` 사지 판금, `300~400 VPH`)과 곡면 경사면에서 팔션 베기가 빗나가고 공격자가 앞으로 쏠리는 조건을 설정하는 한편, `~1.8 kg` 철퇴의 운동량 충격(`balanceRecovery`), `2.1 m` 보병창의 사거리 통제, 론델 단검의 관절 틈새 위협을 실제 위협으로 구분한다.
+
+#harnischfechten-techniques는 `118 cm`·`1.53 kg` 기사 장검의 4대 가드(`Pflug`, `Halbschwert`, `Ochs`/`Vom Tag`, `Alber`)와 세 구간의 연속 동작 흐름을 수행자 기준 좌표계(시작 거리, 진입·접촉·이탈·복구 단계별 시간, 무게 이동, 결과)로 구체화한다: (1) 섹션 2의 `1.55 m` 사선 베기 편향(`~30°`)→`0.65 m` 폭발 진입·폼멜 타격·밀어내기(`knockdown`), (2) 섹션 3의 창잡이 `2.45 m`/철퇴잡이 `1.65 m` 동시 압박에서 `Halbschwert` 전환→창 쳐내기→철퇴 접촉·반 보 `balanceRecovery`→`0.95 m` 직선 압박 찌르기·어깨 밀어붙이기(`knockdown`), (3) 섹션 4의 `2.25 m` 창 2차 찌르기 하방 제압→`0.75 m` 사각 돌파·건틀릿/폼멜 타격·골반 밀어내기(`knockdown`)→상단 가드 복귀. #chokepoint-and-morale은 폭 `2.6 m`(난간 `0.88 m`, 길이 `14 m`) 협로의 2인 전열 제한과 비정규 산적 5인의 3인 무력화 이후 2단계 사기 붕괴(단검잡이 선도주→도끼잡이 뒷걸음 패주)를 뒷받침한다. #timing-and-staging-limits는 잠정 `54초`(`10 / 10 / 13 / 10 / 11 s`) 배분과 SDK 프리미티브 대응을 확인하고, 하프소딩 왼손 파지 구속·팔션 편향 접촉각·철퇴 `balanceRecovery` 진폭·쓰러진 3인 비간섭 배치·실측 실행 시간 5개 항목을 3D 직접 검증 대상으로 명시한다.
+
+## @evidence principles/research.md#traceable-sources
+
+모든 외부 출처와 위치는 [조사 출처 색인](../index.md)에 영구 URL·소장번호·학술 서지와 함께 등록되어 있다. #plate-mass-distribution은 [Met `29.150.8a–q`](../index.md#src-met-23205)(`20.53 kg`/쇄자갑 포함 `24.7 kg`), [Royal Armouries 15세기 고딕 갑옷군](../index.md#src-royal-armouries-115)(`18~22 kg`), [Met Open Collection API 6건](../index.md#src-met-api-pieces)(아르메 `23232` `2.75 kg`, 흉갑 `22359` `4.54 kg`, 건틀릿 `23255` `0.79 kg`, 뱀브레이스 `24896` `0.35 kg`, 그리브 `22970` `0.67 kg`, 창촉 `24939` `54.0 cm`·`444 g`)을 박물관 실물 계측치와 `±2~3 kg` 편차 범위까지 구분해 보고한다. #plate-rom-and-agility는 [자케 외(2016)](../index.md#src-jaquet-2016)(*Historical Methods* 49(3):169–186, DOI 링크)의 모션 캡처 ROM 분석을, #edge-deflection은 [윌리엄스(2003)](../index.md#src-williams-2003)(Brill, 약 600점 야금 분석, 두께 `1.5~3.0 mm`/`0.8~1.5 mm`, 경도 `300~400 VPH` 및 공방·열처리 편차)를 인용한다.
+
+#guards-and-longsword와 #pommel-and-ringen은 [Royal Armouries `IX.16`](../index.md#src-royal-armouries-115)(전장 `118 cm`, 검신 `93 cm`, `1.53 kg`), [피오레 《전투의 꽃》 Getty MS Ludwig XV 13](../index.md#src-fiore-getty)(fols. 32v–37v 일대), [링게크 주해서 MS Dresd.C.487](../index.md#src-ringeck-dresd)을 1차 사료 근거로 연결한다. 문서 전반에서 **보고된 실측치**, **1차 사료·직접 관찰**, **추론**, **작품 제작 선택** 네 범주를 항목마다 분리 표기했고, #open-verification-targets에 아직 3D 캡처로 실측되지 않은 5개 미검증(Open evidence) 항목과 잠정 시간(`54 s`)의 한계를 명시했다.

@@ -1,6 +1,6 @@
 # Composing a performance
 
-Compose the behavior the beat calls for. Use the installed JSDoc to match supported motion to the performance.
+Compose the behavior the beat calls for. Read installed JSDoc for what each template, input and default performs.
 
 ## Choosing movement
 
@@ -8,14 +8,14 @@ Read the performer's intent, skill, circumstances and style in the beat and subj
 
 ### Selecting an implementation
 
-Find candidates in the installed `@automovie/motions` exports. Compare the template's documented entry posture, support, targets, contacts and events with what the beat requires.
+Find candidates in `@automovie/motions` exports and compare each template's entry posture, support, targets, contacts and events with the beat. Do not rebuild a fitting action from stand or pose parts, because installed templates already coordinate weight transfer, contacts, timing and legal cuts.
 
 | What the beat needs | Where to work |
 | --- | --- |
-| An installed action fits | Play its template with the beat's parameters |
+| An installed template fits | Play it with the beat's parameters |
 | The same fitted action recurs | Share its named playing and parameters |
 | Fitted actions need coordination | [Join or overlap them](#combining-actions) |
-| A beat needs a behavior a template leaves open | [Compose commands](../laws/declaring.md) |
+| No installed template fits | [Compose commands](../laws/declaring.md) |
 | No public mechanism fits | Follow [refusals](refusals.md#when-no-repair-holds) |
 
 Use [scene recipes](scene-recipes.md) to find staged examples that combine supported roles and actions.
@@ -53,6 +53,10 @@ Use the installed defaults where they serve the choice. Return missing story cho
 Use layers for ongoing breath or gaze when they affect the delivered performance. When one person's move changes another's options, compose the cue and the other person's choice together. Sync reactions to their cause using the law's studied reaction time where available.
 
 Match travel to the visible steps. Carry speed through an intermediate mark on a continuing run. Give a stop or turn the support and weight transfer it needs.
+
+### Props and custody
+
+Register every interacted prop in `AutoMovieMotionHumanPerformance`. Drive it through custody, transfer or release actions rather than animating a detached mesh, because the performance couples each held prop to its gripping hand and tracks custody across transfers and releases.
 
 ### Forces and outcomes
 

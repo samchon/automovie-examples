@@ -18,4 +18,6 @@ For a generation hint, name any required cue it leaves to generation or finishin
 
 ## Review rounds
 
-Recheck repaired windows and adjacent joins. Isolate module defects in a catalog case. Finish with [whole-cut review](../review/delivery-review.md#video).
+Verify coarse structural legality fast, then capture and inspect the played segment before tuning parameters. Do not repeat test-only loops over isolated margin thresholds before viewing frames and playback, because uninspected blocking, stance, action choice or framing can be the real cause and supersede those edits.
+
+Collect visual and diagnostic findings from the round and repair their causes together rather than adjusting isolated numbers. Recheck repaired windows and adjacent joins. Isolate module defects in a catalog case. Finish with [whole-cut review](../review/delivery-review.md#video).

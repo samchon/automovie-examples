@@ -1,13 +1,20 @@
-import { AutoMovieMotionHumanVerdictInspection } from "@automovie/motions";
 import {
-  type AutoMovieRenderDrawSubjects,
   AutoMovieRenderFilm,
+  type AutoMovieRenderDrawSubjects,
 } from "@automovie/render";
 
-import { films } from "./composition/films";
+import {
+  createNarrowBridgeFilm,
+  NARROW_BRIDGE_FILM_ID,
+} from "./composition/films/narrowBridgeFilm";
 
+/**
+ * Registered render and capture subjects for `bench-knight` (`narrow-bridge`).
+ *
+ * Exposes the complete 54-second deliverable Direct 3D armored-combat short
+ * film (`narrow-bridge`) for capture, check, viewer, and delivery render.
+ */
 export const subjects: AutoMovieRenderDrawSubjects =
-  AutoMovieRenderFilm.subjects(
-    films,
-    AutoMovieMotionHumanVerdictInspection.read,
-  );
+  AutoMovieRenderFilm.subjects({
+    [NARROW_BRIDGE_FILM_ID]: createNarrowBridgeFilm(),
+  });

@@ -73,3 +73,19 @@ b8fc56d1580a1a054828d7b89e5a1e8f8bf7ebd9c0225203bfe3fc3aa83484e4 docs/research/w
 | `docs/research/conservation/manuscript-handling.md` | `afa31d65d7e4ff9ae3e3d4c98323df4ef08ff50ca4e75426429a402db52e84e1` | `421c8dc17571657c4b526a335d691af1c1023ebd1fa74aa32e8f63bee02d44f6` |
 
 위의 Evidence 결과와 23개 검사 대상의 판본 기록 및 답변은 링크 정리 전 검사를 가리킨다. 링크 정리 뒤에는 `PROJECT.md`와 검토 기록을 포함한 `docs/`의 Markdown 문서 32개에서 상대 링크 202개의 대상 파일과 지정된 앵커를 읽기 전용으로 확인했다. 끊긴 링크와 문서 간 순환은 각각 0건이었다.
+
+## 무성 3D 제작 상류 교정 기록 (2026-12-10 · 닫힌 단계 유지)
+
+2026-12-10 전면 재제작 착수 시, 무성 3D 폴리곤 맨 쇼츠에서 대사 없이도 6개 비트(도착·업무 종료·떠날 자유와 손짓 권유·머무름의 선택과 자세 이완·빈자리 손바닥 두드림 초대·미소 응답과 나란히 착석)가 오해 없이 읽히고 인체공학적인 인계·운반·착석 치수(인계대 약 0.84 m×0.62 m, 보조 탁자 약 0.68 m, 창가 의자 약 0.46 m, 클램셸 상자 약 0.34×0.085×0.26 m)가 성립하도록 `repair.md#closed-passes` 규칙에 따라 상류 교정을 수행했다.
+
+- **닫힌 Evidence 단계 보존**: `evidence.config.ts`의 `research`, `narrative.construction.brief`, `narrative.construction.screenplay`는 모두 `"complete"` 상태를 유지하고 기존 Evidence 판본 기록을 보존했다.
+- **별도 문맥 집필 및 독립 검토**: 별도 문맥 작가가 대본 1편과 브리프 4편을 개정했고, 감독의 상영 순서 전수 읽기와 별도 문맥 독립 검토자의 읽기 전용 검토에서 **PASS** 판정을 받았다(결함 0건, 22개 상대 링크 및 20개 앵커 전수 일치).
+- **개정 파일 SHA-256**:
+
+```text
+579806919d171a4fae6679b10917aa9598b06c47843b4e31b3d4e8fbff13ef5e docs/body/screenplay/night-margin/010-hogwarts-library.md
+cef7891a350c80f2ef408b19e2e94ad83fe84ad9cae92bad999c10d96ae380ae docs/body/brief/cast/draco-malfoy.md
+47f8ab16f57fb9c05e20049fbbba8bce3218d40b17cac59c645eb78d4a028332 docs/body/brief/cast/rowan-reed.md
+b406dcdf425be38975f8de7023d4288a918ad74ffd6f0dbcdf63d723b986fb4d docs/body/brief/props/alchemical-manuscript.md
+e1395a74ca8b969b64edccaadc159cfcc7affe939380b371bc97e90dd1d49af5 docs/body/brief/sets/hogwarts-library.md
+```

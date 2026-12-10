@@ -1,29 +1,19 @@
-# docs/body/brief/cast/knight.md#차림
+# docs/body/brief/cast/knight.md#build-and-appearance
 
 ## @evidence principles/common.md#scope-preservation
 
-“어깨가 다부진 성인 기사”의 차림을 모직 망토, 황동 징과 진흙 묻은 가죽신으로 고정한다. “이름과 대사는 없다”는 제약과 수사 쪽으로 걸어 내려오는 상태를 한곳에서 찾을 수 있다.
+기사의 체격(`#knight-build`)과 복장·장비 구성(`#knight-wardrobe`)을 신장·체중·갑옷 총중량·실루엣·내부 복식·무기 초기 파지까지 빠짐없이 고정했다. 비트별 동작과 카메라 시점은 대본과 연출에 남겼다.
 
 ## @evidence principles/brief.md#needed-decisions
 
-비에 젖은 짙은 모직 망토가 몸에 붙고 들릴 때 몸통 갑옷의 징이 일부 보인다. 갑옷에 남은 천과 황동을 확인한 연구 `mont-cenis.md#clothing`을 연결한다. 몸의 크기와 걸음의 구체적인 활용은 같은 사람의 다른 절과 대본에서 정한다.
+신장 `180 cm`, 비무장 체중 `82 kg`, `~23 kg` 판금 하니스 포함 전투 중량 `~105 kg`을 [전신 중량 실측](../../../research/combat/harnischfechten-chokepoint.md#plate-mass-distribution)에 근거해 확정했다. `@automovie/human` 정규 폴리곤 맨 위에 관절 축을 일치시킨 전신 [판금 갑옷](../props/weapons-and-harness.md#plate-harness), 짙은 차콜색 아밍 더블릿, 망토 미착용 원칙(판자형 망토 금지), 초기 양손 `Pflug` 파지 [기사 장검](../props/weapons-and-harness.md#knight-longsword)을 연결해 산적 5인과 즉각 분리되는 외형을 제공한다.
 
-# docs/body/brief/cast/knight.md#몸에-밴-버릇
+# docs/body/brief/cast/knight.md#proficiency-and-habits
 
 ## @evidence principles/common.md#scope-preservation
 
-왼팔로 아랫귀를 받치고 오른손으로 윗부분을 누르는 기본 상태가 있다. 오른손을 따로 쓰면 “왼팔과 가슴으로 목판을 눌러 받친다”는 대체 자세가 있어 두 소품을 다루는 차례를 대본에서 정할 수 있다.
+기사의 움직임 경제성(`#economy-of-motion`)과 갑옷전 기량·물리적 한계(`#harnischfechten-mastery`)를 구체적 보폭, 시선 전달 방식, 기술 선택, 둔기 피격 반응, 전투 종료 태도로 명시했다.
 
 ## @evidence principles/brief.md#needed-decisions
 
-돌이 번들거릴 때 가까이 디딘 뒤 몸을 싣고, 짧고 고르게 걷다가 팔에서 처진 짐을 끌어올린다. 목판 포장은 `props/panel.md#wrap`, 앞짐과 경사에서 가져온 보행 근거는 `load-carriage.md#descent`가 맡는다. 걸음의 기본 박자는 같은 기사에게 충돌 후 새 박자를 비교할 기준을 준다.
-
-# docs/body/brief/cast/knight.md#달라지는-몸
-
-## @evidence principles/common.md#scope-preservation
-
-새 상처가 생기는 쪽을 오른쪽 무릎으로 고정한다. 체중을 옮기려 하면 무릎이 접히고 왼발이 일찍 닿으며 다음 오른발을 오래 기다리는 같은 박자가 남는다.
-
-## @evidence principles/brief.md#needed-decisions
-
-“옷감이 찢어져 쓸린 살이 드러난다”는 의상과 몸의 표시, 오른발 지지와 왼발의 빠른 보상에서 드러나는 동작의 표시가 모두 있다. `load-carriage.md#resumption`은 그 비대칭을 인물의 연기 선택으로 기록한다. 어느 순간에 처음 상처를 보여 줄지는 대본의 결정이다.
+[관절 가동성 조사](../../../research/combat/harnischfechten-chokepoint.md#plate-rom-and-agility)와 [피오레·링게크 교범](../../../research/combat/harnischfechten-chokepoint.md#harnischfechten-techniques)을 인용해 평시 체력 보존과 빈틈 발생 시 `0.35~0.55 s` 단발 폭발 진입, 닫힌 아르메 투구 방향 전환으로 드러나는 위협 추적 시선을 고정했다. 베기 교환 회피, 곡면 편향 후 `Halbschwert`·폼멜 타격·`Ringen` 제압, 철퇴 강타 시 반 보 밀리는 `balanceRecovery` 한계, 쓰러진 적 확인 사살 금지와 `Alber` 종료 자세를 정해 대본 전 구간의 행동 일관성을 뒷받침한다.

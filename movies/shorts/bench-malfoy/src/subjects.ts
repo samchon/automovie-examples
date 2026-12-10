@@ -1,13 +1,18 @@
-import { AutoMovieMotionHumanVerdictInspection } from "@automovie/motions";
+import { AutoMovieRenderFilm } from "@automovie/render";
+
+import { createNightMarginFilm } from "./composition/films/nightMargin";
 import {
-  type AutoMovieRenderDrawSubjects,
-  AutoMovieRenderFilm,
-} from "@automovie/render";
+  createDecisivePassageFilm,
+  DECISIVE_PASSAGE_SUBJECT,
+} from "./composition/scenes/night-margin/decisivePassage";
+import { NIGHT_MARGIN_SUBJECT } from "./composition/scenes/night-margin/nightMarginScene";
 
-import { films } from "./composition/films";
+/**
+ * Render subjects registered for Viewer, `pnpm run capture`, and `pnpm run render`.
+ */
+export const subjects = AutoMovieRenderFilm.subjects({
+  [NIGHT_MARGIN_SUBJECT]: createNightMarginFilm(),
+  [DECISIVE_PASSAGE_SUBJECT]: createDecisivePassageFilm(),
+});
 
-export const subjects: AutoMovieRenderDrawSubjects =
-  AutoMovieRenderFilm.subjects(
-    films,
-    AutoMovieMotionHumanVerdictInspection.read,
-  );
+export default subjects;
