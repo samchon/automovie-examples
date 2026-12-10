@@ -22,6 +22,8 @@ Use [scene recipes](scene-recipes.md) to find staged examples that combine suppo
 
 ### Combining actions
 
+Join continuous movement with `until` and layer simultaneous upper-body acting with `over` where the carrier admits them rather than chaining serial `play` acts, because serial chains force repeated full stops between connected moves.
+
 Play the fitted approach or follow-through around a custom action. To use only the start of a template, cut it within its admitted window. To enter a template partway through, use an admitted cut into the named event or share. Prepare the next occurrence from the resolved entry.
 
 Keep the carrier running when the local action uses channels it yields. Check the available channels across the whole overlap. If the detail changes support, travel or a held contact, join a separate action or prepare both parts together.
