@@ -195,11 +195,37 @@ function reflectToHumanSpace(v: IAutoMovieVector3): IAutoMovieVector3 {
   return { x: v.z, y: v.y, z: v.x };
 }
 
+/** Clamp cartoon face cues so intervals remain strictly ordered and non-overlapping. */
+function normalizeFaceCues(
+  raw: readonly AutoMovieRenderHumanCartoon.IFaceCue[],
+): readonly AutoMovieRenderHumanCartoon.IFaceCue[] {
+  const sorted = [...raw].sort((a, b) => a.at - b.at);
+  const out: AutoMovieRenderHumanCartoon.IFaceCue[] = [];
+  for (const cue of sorted) {
+    const prev = out[out.length - 1];
+    if (prev !== undefined) {
+      const prevEase = prev.ease ?? 0;
+      const minStart = prev.at + prevEase + 0.05;
+      if (cue.at <= minStart) {
+        if (prev.hold !== undefined) prev.hold = 0;
+        const shiftedAt = Math.max(cue.at, minStart + 0.05);
+        out.push({ ...cue, at: shiftedAt });
+        continue;
+      }
+      if (prev.hold !== undefined && prev.at + prevEase + prev.hold > cue.at - 0.05) {
+        prev.hold = Math.max(0, cue.at - prev.at - prevEase - 0.05);
+      }
+    }
+    out.push({ ...cue });
+  }
+  return out;
+}
+
 /** Build Draco's 6-beat FACS expression arc across the 52 s silent film. */
 function buildDracoFaceCues(
   t: IDracoFaceTiming,
 ): readonly AutoMovieRenderHumanCartoon.IFaceCue[] {
-  return [
+  return normalizeFaceCues([
     // Beat 1: brisk, composed professional reserve
     {
       at: 0,
@@ -305,7 +331,7 @@ function buildDracoFaceCues(
       ],
       jaw: { opening: 3 },
     },
-  ];
+  ]);
 }
 
 /**
