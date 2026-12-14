@@ -3,7 +3,6 @@ import {
   AutoMovieMotionHumanChain,
   AutoMovieMotionHumanFencing,
   AutoMovieMotionHumanGait,
-  AutoMovieMotionHumanLocomotion,
   AutoMovieMotionHumanPerformance,
   AutoMovieMotionHumanReaction,
   AutoMovieMotionHumanStrike,
@@ -12,17 +11,23 @@ import {
 import { prepareCombatant } from "../../src/entities/combatants";
 import { createBridgeWeaponProps } from "../../src/entities/weapons";
 import { BRIDGE_LAYOUT } from "../../src/laws/bridgeLayout";
-import { staggerDropWeapon } from "../../src/laws/harnischfechtenActions";
+import {
+  armedCombatTravel,
+  COMBAT_GUARDS,
+  staggerDropWeapon,
+} from "../../src/laws/harnischfechtenActions";
 
 /**
  * Verifies the core installed `@automovie/motions` templates
- * (`Locomotion.travel`, `Fencing.guard`, `Strike.parry`, `Reaction.knockdown`,
- * `Reaction.flinch`, `Gait.run`) with canonical Polygon Man bodies and
- * installed `@automovie/archetypes` worn armor and weapon props.
+ * (`Fencing.guard`, `Strike.parry`, `Reaction.knockdown`, `Reaction.flinch`,
+ * `Gait.run`) plus `armedCombatTravel` with canonical Polygon Man bodies and
+ * installed `@automovie/archetypes` worn armor and weapon props, including
+ * Dagger's continuous rondel-dagger custody through `Reaction.flinch` and
+ * `Gait.run("sprint")`.
  *
- * @evidence contracts/development/common.md#meaningful-documentation Exercises three isolated single-performer chains covering installed `@automovie/motions` templates (`Locomotion.travel`, `Fencing.guard`, `Strike.parry`, `Reaction.knockdown`, `Reaction.flinch`, `Gait.run`) plus `staggerDropWeapon` on `knight`, `brigand-falchion`, and `brigand-dagger` with fitted `@automovie/archetypes` armor and weapon props.
- * @evidence contracts/development/testing.md#behavioral-verification Discovered test entry building three minimal in-memory `AutoMovieMotionHumanPerformance` fixtures—(1) `knight` `Locomotion.travel` + `Fencing.guard("tail")` + `Strike.parry("highOutside")` carrying `knight-longsword` and all 8 worn armor props, (2) `brigand-falchion` `staggerDropWeapon` + `Reaction.knockdown`, and (3) `brigand-dagger` `staggerDropWeapon` + `Reaction.flinch` + `Gait.run("sprint")`—directly verifying motion solving without mounting Three.js or a renderer.
- * @evidence contracts/development/testing.md#independent-expectations Derives expectations from geometry and template contracts: `knightPerf.end > 3.5 s` from explicit walk (`1.8 s`), guard (`1.4 s`), and parry phases, exact count of `8` worn armor props with finite world positions and elevated held longsword (`y > 0.4 m`), `Reaction.knockdown` lowering falchion's pelvis root near the `y = 0` deck (`y < 0.45 m`), and `Gait.run("sprint")` carrying dagger north off the bridge (`z < -6.0 m` toward `BRIDGE_LAYOUT.routExit.dagger.z = -6.8 m`).
+ * @evidence contracts/development/common.md#meaningful-documentation Exercises three isolated single-performer chains covering `armedCombatTravel`, installed `@automovie/motions` templates (`Fencing.guard`, `Strike.parry`, `Reaction.knockdown`, `Reaction.flinch`, `Gait.run`), and `staggerDropWeapon` on `knight`, `brigand-falchion`, and `brigand-dagger` with fitted `@automovie/archetypes` armor and weapon props.
+ * @evidence contracts/development/testing.md#behavioral-verification Discovered test entry building three minimal in-memory `AutoMovieMotionHumanPerformance` fixtures—(1) `knight` `armedCombatTravel` + `Fencing.guard("middle")` + `Strike.parry("highOutside")` carrying `knight-longsword` and all 12 rigid sub-props assembled from the 8 museum armor pieces, (2) `brigand-falchion` `staggerDropWeapon` + `Reaction.knockdown`, and (3) `brigand-dagger` `Reaction.flinch` + `Gait.run("sprint")` keeping continuous custody of `brigand-dagger-weapon`—directly verifying motion solving without mounting Three.js or a renderer.
+ * @evidence contracts/development/testing.md#independent-expectations Derives expectations from geometry and template contracts: `knightPerf.end > 3.0 s` from explicit armed walk (`1.2 s`), guard (`1.4 s`), and parry phases, exact count of `12` worn armor sub-props emitted by `assembleCostumeArmour` for the 8 museum armor pieces with finite world positions and elevated held longsword (`y > 0.4 m`), `Reaction.knockdown` lowering falchion's pelvis root near the `y = 0` deck (`y < 0.45 m`), and `Gait.run("sprint")` carrying dagger north off the bridge (`z < -6.0 m` toward `BRIDGE_LAYOUT.routExit.dagger.z = -6.95 m`) while keeping `brigand-dagger-weapon` in hand (`separation < 0.55 m`).
  */
 export async function test_decisive_passage(): Promise<void> {
   const allProps = createBridgeWeaponProps();
@@ -30,17 +35,17 @@ export async function test_decisive_passage(): Promise<void> {
   const falchion = prepareCombatant("brigand-falchion");
   const dagger = prepareCombatant("brigand-dagger");
 
-  // 1. Installed Locomotion.travel + Fencing.guard(shoulder) + Strike.parry on Knight with all 8 worn armor archetypes
+  // 1. armedCombatTravel + Fencing.guard(middle) + Strike.parry on Knight with all 8 worn armor archetypes
   const knightChain = AutoMovieMotionHumanChain.subject("knight")
     .play({
       name: "approach",
-      template: AutoMovieMotionHumanLocomotion.travel,
+      template: armedCombatTravel,
       params: {
         mode: "walk",
         path: [BRIDGE_LAYOUT.knightCrownMark],
-        seconds: 1.8,
-        facing: { type: "yaw", yaw: 180 },
-        armSwing: 0,
+        seconds: 1.2,
+        yaw: 180,
+        twoHand: { prop: "knight-longsword", pose: COMBAT_GUARDS.knightPflug },
       },
     })
     .play({
@@ -48,7 +53,7 @@ export async function test_decisive_passage(): Promise<void> {
       template: AutoMovieMotionHumanFencing.guard,
       params: {
         blade: "knight-longsword",
-        guard: "tail",
+        guard: "middle",
         duration: 1.4,
       },
     })
@@ -77,10 +82,10 @@ export async function test_decisive_passage(): Promise<void> {
     ],
     composition: knightChain.node,
   });
-  assert.ok(knightPerf.end > 3.5);
-  assert.equal(knight.armourProps.length, 8);
+  assert.ok(knightPerf.end > 3.0);
+  assert.equal(knight.armourProps.length, 12);
   for (const ap of knight.armourProps) {
-    const tr = knightPerf.prop(ap.subject)(2.2);
+    const tr = knightPerf.prop(ap.subject)(1.8);
     assert.ok(
       Number.isFinite(tr.position.x) &&
         Number.isFinite(tr.position.y) &&
@@ -88,7 +93,7 @@ export async function test_decisive_passage(): Promise<void> {
       `Worn armor ${ap.subject} transform must be finite`,
     );
   }
-  const swordTr = knightPerf.prop("knight-longsword")(2.2);
+  const swordTr = knightPerf.prop("knight-longsword")(1.8);
   assert.ok(Number.isFinite(swordTr.position.y) && swordTr.position.y > 0.4);
 
   // 2. Installed Reaction.knockdown after combat weapon release (Brigand Falchion)
@@ -100,7 +105,7 @@ export async function test_decisive_passage(): Promise<void> {
         prop: "brigand-falchion-weapon",
         side: "right",
         velocity: { x: -0.9, y: 0.35, z: -0.45 },
-        duration: 1.0,
+        duration: 0.9,
       },
     })
     .play({
@@ -125,30 +130,19 @@ export async function test_decisive_passage(): Promise<void> {
   const downPose = falchionPerf.pose("brigand-falchion")(falchionPerf.end - 0.5);
   assert.ok(downPose.root !== null, "Installed Reaction.knockdown must emit a root transform");
   const downRootY = downPose.root.translation.y;
-  const isDownOnFloor = downRootY < 0.45;
   assert.ok(
-    isDownOnFloor,
+    downRootY < 0.45,
     `Installed Reaction.knockdown must lower root to floor (got y=${downRootY.toFixed(3)})`,
   );
 
-  // 3. Installed Reaction.flinch + Gait.run sprint rout after panic weapon drop (Brigand Dagger)
+  // 3. Installed Reaction.flinch + Gait.run sprint rout KEEPING rondel dagger custody (Brigand Dagger)
   const daggerChain = AutoMovieMotionHumanChain.subject("brigand-dagger")
-    .play({
-      name: "drop",
-      template: staggerDropWeapon,
-      params: {
-        prop: "brigand-dagger-weapon",
-        side: "right",
-        velocity: { x: -0.45, y: 0.25, z: -0.35 },
-        duration: 0.65,
-      },
-    })
     .play({
       name: "flinch",
       template: AutoMovieMotionHumanReaction.flinch,
       params: {
-        target: { kind: "point", at: { x: 0, y: 1.45, z: -1.35 }, frame: "world" },
-        intensity: 0.85,
+        target: { kind: "point", at: { x: 0, y: 1.44, z: -1.9 }, frame: "world" },
+        intensity: 0.9,
       },
     })
     .play({
@@ -180,5 +174,15 @@ export async function test_decisive_passage(): Promise<void> {
   assert.ok(
     hasFledNorth,
     `Installed Gait.run sprint must carry dagger north off the bridge (got z=${fledRootZ.toFixed(2)})`,
+  );
+  const daggerPropEnd = daggerPerf.prop("brigand-dagger-weapon")(daggerPerf.end).position;
+  const daggerSep = Math.hypot(
+    fledPose.root.translation.x - daggerPropEnd.x,
+    fledPose.root.translation.z - daggerPropEnd.z,
+  );
+  const daggerKeptWeapon = daggerSep < 0.55;
+  assert.ok(
+    daggerKeptWeapon,
+    `Dagger must retain rondel dagger through sprint rout (got sep=${daggerSep.toFixed(3)} m)`,
   );
 }

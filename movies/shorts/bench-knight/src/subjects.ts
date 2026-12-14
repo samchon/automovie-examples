@@ -11,7 +11,7 @@ import {
 /**
  * Registered render and capture subjects for `bench-knight` (`narrow-bridge`).
  *
- * Exposes the complete 54-second deliverable Direct 3D armored-combat short
+ * Exposes the complete 49-second deliverable Direct 3D armored-combat short
  * film (`narrow-bridge`) for capture, check, viewer, and delivery render.
  */
 export const subjects: AutoMovieRenderDrawSubjects =

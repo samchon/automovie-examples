@@ -10,7 +10,7 @@ import {
  * Executable production checks for **《좁은 돌다리》 (`narrow-bridge`)**.
  *
  * Verifies deterministic motion preparation, beat ordering (falchion drop ->
- * mace drop -> spear drop), and final non-blocked 54 s / 1280x720 / 30 fps
+ * mace drop -> spear drop), and final non-blocked 49 s / 1280x720 / 30 fps
  * delivery render compliance.
  */
 const checks: readonly IAutoMovieProductionCheck[] = [
@@ -24,9 +24,9 @@ const checks: readonly IAutoMovieProductionCheck[] = [
         id: "motion-drop-order",
         kind: "measure",
         title:
-          "Falchion, mace, and spear knockdowns drop weapons in screenplay order inside 54 s",
+          "Falchion, mace, and spear knockdowns drop weapons in screenplay order inside 49 s",
         scope:
-          "All 6 combatants and 7 weapons in narrow-bridge across 0..54 s",
+          "All 6 combatants and 7 weapons in narrow-bridge across 0..49 s",
         source: "src/composition/films/narrowBridgeFilm.ts",
         inputs: [
           "src/composition/films/narrowBridgeFilm.ts",
@@ -58,7 +58,7 @@ const checks: readonly IAutoMovieProductionCheck[] = [
         id: "delivery-film",
         kind: "delivery",
         title:
-          "Final narrow-bridge film.mp4 renders non-blocked at 1280x720 30 fps for 54 s",
+          "Final narrow-bridge film.mp4 renders non-blocked at 1280x720 30 fps for 49 s",
         scope: "media/automovie/narrow-bridge/videos/film.mp4",
         subject: NARROW_BRIDGE_FILM_ID,
         report: "media/automovie/narrow-bridge/videos/render-report.json",

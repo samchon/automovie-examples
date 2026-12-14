@@ -6,8 +6,14 @@ import {
 
 import { films } from "./composition/films";
 
-/** Draw subjects exposed to the AutoMovie Viewer, capture and render CLIs. */
-export const subjects: AutoMovieRenderDrawSubjects = AutoMovieRenderFilm.subjects(
-  films,
-  AutoMovieMotionHumanVerdictInspection.read,
-);
+/**
+ * The registered films as the subjects the inspector and capture draw.
+ *
+ * A film exposes verdicts and findings from its prepared human motion.
+ */
+export const subjects: AutoMovieRenderDrawSubjects =
+  AutoMovieRenderFilm.subjects(
+    films,
+    AutoMovieMotionHumanVerdictInspection.read,
+    AutoMovieMotionHumanVerdictInspection.readPreparedMotion,
+  );

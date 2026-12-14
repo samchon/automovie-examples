@@ -7,34 +7,83 @@ import {
 } from "../../src/composition/films/narrowBridgeFilm";
 
 /**
- * Verify that the complete 54-second `narrow-bridge` armored combat film
+ * Verify that the complete 49-second `narrow-bridge` armored combat film
  * prepares all 6 combatants, 7 weapons, 12 worn armor pieces, and 7 editorial
- * shots cleanly.
+ * shots cleanly, preserves Dagger's continuous rondel-dagger custody, and hits
+ * close-quarters `Harnischfechten` engagement distances.
  *
- * @evidence contracts/development/common.md#meaningful-documentation Exercises `buildEditorialPlayback()` and `prepareNarrowBridgePerformance()`, verifying editorial admission, exact 54 s runtime, screenplay weapon-drop order, and finite world transforms across all 6 combatants, 7 weapons, and 12 worn armor pieces over 11 sample times spanning all 5 sections.
- * @evidence contracts/development/testing.md#behavioral-verification Discovered test entry exercising the production scene composition and editorial timeline directly in memory (no renderer or disk I/O), sampling all 6 combatant pose evaluators, 7 weapon transform evaluators, and 12 worn armor transform evaluators across 11 timestamps (`0, 5, 13, 17, 24, 27, 31, 38, 42, 48, 53 s`).
- * @evidence contracts/development/testing.md#independent-expectations Derives expectations directly from `docs/body/screenplay/narrow-bridge/010-stone-bridge.md` and `docs/instructions/commission.md`: exact `54 s` total runtime, strict chronological knockdown/drop ordering (`12 s < falchionDropAt < maceDropAt < spearDropAt < 49 s`, leaving `> 5 s` for Section 5's rout), and finite `x/y/z` coordinates on every performer root, weapon prop, and worn armor transform across all 5 screenplay sections.
+ * @evidence contracts/development/common.md#meaningful-documentation Exercises `buildEditorialPlayback()` and `prepareNarrowBridgePerformance()`, verifying editorial admission, exact 49 s runtime, screenplay weapon-drop order, Dagger's continuous custody, close-quarters clinch ranges, and finite world transforms across all 6 combatants, 7 weapons, and 12 worn armor pieces over 11 sample times spanning all 5 sections.
+ * @evidence contracts/development/testing.md#behavioral-verification Discovered test entry exercising the production scene composition and editorial timeline directly in memory (no renderer or disk I/O), sampling all 6 combatant pose evaluators, 7 weapon transform evaluators, and 12 worn armor transform evaluators across 11 timestamps (`0, 4, 9.5, 13, 18.2, 20, 24.5, 31.5, 35.5, 42, 48.5 s`).
+ * @evidence contracts/development/testing.md#independent-expectations Derives expectations directly from `docs/body/screenplay/narrow-bridge/010-stone-bridge.md` and `docs/instructions/commission.md`: exact `49 s` total runtime, strict chronological knockdown/drop ordering (`11 s < falchionDropAt < maceDropAt < spearDropAt < 40 s`, leaving the full `38–49 s` rout window), continuous Dagger custody (`z < -5.5 m` with dagger prop staying within `0.45 m` of Dagger's root at rout), genuine close-quarters clinch spacing (`< 0.95 m` during Falchion, Mace, and Spear finishes), and finite `x/y/z` coordinates on every performer root, weapon prop, and worn armor transform.
  */
 export async function test_narrow_bridge_film(): Promise<void> {
   const editorial = buildEditorialPlayback();
   assert.ok(editorial.cut.success, "editorial cut succeeded");
   assert.equal(editorial.timeline.runtime, NARROW_BRIDGE_DURATION_SECONDS);
+  assert.equal(NARROW_BRIDGE_DURATION_SECONDS, 49);
+
   const prepared = prepareNarrowBridgePerformance();
   assert.equal(prepared.durationSeconds, NARROW_BRIDGE_DURATION_SECONDS);
   assert.ok(
-    prepared.falchionDropAt > 12 && prepared.falchionDropAt < prepared.maceDropAt,
-    `falchion drop ${prepared.falchionDropAt}s precedes mace drop ${prepared.maceDropAt}s`,
+    prepared.falchionDropAt > 11 && prepared.falchionDropAt < prepared.maceDropAt,
+    `falchion drop ${prepared.falchionDropAt.toFixed(2)}s precedes mace drop ${prepared.maceDropAt.toFixed(2)}s`,
   );
   assert.ok(
     prepared.maceDropAt < prepared.spearDropAt,
-    `mace drop ${prepared.maceDropAt}s precedes spear drop ${prepared.spearDropAt}s`,
+    `mace drop ${prepared.maceDropAt.toFixed(2)}s precedes spear drop ${prepared.spearDropAt.toFixed(2)}s`,
   );
   assert.ok(
-    prepared.spearDropAt < NARROW_BRIDGE_DURATION_SECONDS - 5,
-    `spear drop ${prepared.spearDropAt}s leaves full rout window`,
+    prepared.spearDropAt < 40,
+    `spear drop ${prepared.spearDropAt.toFixed(2)}s leaves full rout window`,
   );
 
-  const sampleTimes = [0, 5, 13, 17, 24, 27, 31, 38, 42, 48, 53];
+  // Verify genuine close-quarters Harnischfechten clinch distances (anti-social-distancing check)
+  const dist2D = (a: { x: number; z: number }, b: { x: number; z: number }): number =>
+    Math.hypot(a.x - b.x, a.z - b.z);
+  const knightFalchionClinch = dist2D(
+    prepared.poses.knight(12.6).root!.translation,
+    prepared.poses["brigand-falchion"](12.6).root!.translation,
+  );
+  assert.ok(
+    knightFalchionClinch < 0.95,
+    `Falchion clinch distance must be genuine Harnischfechten range (got ${knightFalchionClinch.toFixed(3)} m)`,
+  );
+  const knightMaceClinch = dist2D(
+    prepared.poses.knight(24.8).root!.translation,
+    prepared.poses["brigand-mace"](24.8).root!.translation,
+  );
+  assert.ok(
+    knightMaceClinch < 0.95,
+    `Mace Ringen clinch distance must be genuine Harnischfechten range (got ${knightMaceClinch.toFixed(3)} m)`,
+  );
+  const knightSpearClinch = dist2D(
+    prepared.poses.knight(34.5).root!.translation,
+    prepared.poses["brigand-spear"](34.5).root!.translation,
+  );
+  assert.ok(
+    knightSpearClinch < 0.95,
+    `Spear dead-zone clinch distance must be genuine Harnischfechten range (got ${knightSpearClinch.toFixed(3)} m)`,
+  );
+
+  // Verify Dagger keeps continuous custody of his rondel dagger through the north rout
+  const daggerEndRoot = prepared.poses["brigand-dagger"](48.0).root!.translation;
+  const daggerWeaponEnd = prepared.props["brigand-dagger-weapon"](48.0).position;
+  const daggerWeaponDist = Math.hypot(
+    daggerEndRoot.x - daggerWeaponEnd.x,
+    daggerEndRoot.z - daggerWeaponEnd.z,
+  );
+  const daggerFledNorth = daggerEndRoot.z < -5.5;
+  assert.ok(
+    daggerFledNorth,
+    `Dagger must sprint north off bridge (got z=${daggerEndRoot.z.toFixed(2)})`,
+  );
+  const daggerKeptCustody = daggerWeaponDist < 0.55;
+  assert.ok(
+    daggerKeptCustody,
+    `Dagger must retain rondel dagger custody through rout (got separation ${daggerWeaponDist.toFixed(3)} m)`,
+  );
+
+  const sampleTimes = [0, 4, 9.5, 13, 18.2, 20, 24.5, 31.5, 35.5, 42, 48.5];
   for (const t of sampleTimes) {
     for (const [id, readPose] of Object.entries(prepared.poses)) {
       const pose = readPose(t);

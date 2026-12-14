@@ -275,12 +275,14 @@ export function createStoneBridgeSet(): IBridgeSet {
   root.add(substructure);
 
   // 5. North & South earthen road approaches (flat flush with y = 0) + flanking stone wing walls
+  const approachesGroup = new THREE.Group();
+  approachesGroup.name = "bridge.approaches";
   for (const zSign of [-1, 1] as const) {
     const approachGeo = trackGeo(new THREE.BoxGeometry(10.5, 2.2, 14.0));
     const approach = new THREE.Mesh(approachGeo, mudBankMat);
     approach.position.set(0, -1.105, zSign * (BRIDGE_LAYOUT.spanLength * 0.5 + 7.0));
     approach.receiveShadow = true;
-    root.add(approach);
+    approachesGroup.add(approach);
 
     // Flared stone wing-walls anchoring the bridge abutments into the gorge banks
     for (const xSign of [-1, 1] as const) {
@@ -294,9 +296,10 @@ export function createStoneBridgeSet(): IBridgeSet {
       wing.rotation.y = xSign * zSign * 0.34;
       wing.castShadow = true;
       wing.receiveShadow = true;
-      root.add(wing);
+      approachesGroup.add(wing);
     }
   }
+  root.add(approachesGroup);
 
   // 5b. Sculpted multi-tiered gorge embankments and layered distant mountain ridges
   // framing the valley in depth (replacing the empty grey horizon void).
@@ -375,11 +378,14 @@ export function createStoneBridgeSet(): IBridgeSet {
   landscape.name = "bridge.landscape";
 
   const rockTemplates = [0, 1, 2, 3].map((idx) => {
-    const model = AutoMovieArchetypeRock.create(
+    const res = AutoMovieArchetypeRock.create(
       { id: `bridge-boulder-${idx}`, kind: "boulder", form: "irregular" },
       1485 + idx * 31,
     );
-    const tpl = AutoMovieRenderPreparedModel.prepare(model);
+    if (!res.success) {
+      throw new Error(`bridge-boulder-${idx} failed: ${JSON.stringify(res.errors)}`);
+    }
+    const tpl = AutoMovieRenderPreparedModel.prepare(res.value);
     ownedTemplates.push(tpl);
     return tpl;
   });
@@ -414,12 +420,14 @@ export function createStoneBridgeSet(): IBridgeSet {
     landscape.add(rockObj);
   }
 
-  const firTemplate = AutoMovieRenderPreparedModel.prepare(
-    AutoMovieArchetypeTree.create(
-      { id: "bridge-fir", kind: "douglasFir", crownBase: 0.36 },
-      148502,
-    ),
+  const firRes = AutoMovieArchetypeTree.create(
+    { id: "bridge-fir", kind: "douglasFir", crownBase: 0.36 },
+    148502,
   );
+  if (!firRes.success) {
+    throw new Error(`bridge-fir failed: ${JSON.stringify(firRes.errors)}`);
+  }
+  const firTemplate = AutoMovieRenderPreparedModel.prepare(firRes.value);
   ownedTemplates.push(firTemplate);
 
   // Pull archetype trees deep onto the far gorge embankments AND add layered

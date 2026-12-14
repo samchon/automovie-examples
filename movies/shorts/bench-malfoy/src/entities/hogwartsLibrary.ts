@@ -31,61 +31,63 @@ import * as THREE from "three";
  */
 export const LIBRARY_LAYOUT = {
   room: {
-    width: 10.4,
-    depth: 8.8,
-    height: 5.4,
+    width: 9.6,
+    depth: 8.2,
+    height: 5.2,
   },
   /** Standing wooden conservation desk (`AutoMovieArchetypeTable` kind `"counter"`). */
   desk: {
-    center: { x: -1.15, y: 0, z: -0.48 } as IAutoMovieVector3,
-    width: 1.42,
-    depth: 0.508,
+    center: { x: -0.78, y: 0, z: -0.36 } as IAutoMovieVector3,
+    width: 1.36,
+    depth: 0.56,
     height: 0.914,
   },
-  /** Rowan's standing mark behind the conservation desk (facing +Z, 28.6 cm clear of desk). */
-  rowanDeskMark: { x: -1.15, y: 0, z: -1.02 } as IAutoMovieVector3,
+  /** Rowan's standing mark behind the conservation desk (facing +Z, 30 cm clear of desk back edge). */
+  rowanDeskMark: { x: -0.78, y: 0, z: -0.94 } as IAutoMovieVector3,
   /** Rowan's stepped-back mark after completing formal handover (facing +Z). */
-  rowanSteppedBackMark: { x: -1.15, y: 0, z: -1.32 } as IAutoMovieVector3,
-  /** Draco's entry start inside the warm-lit east corridor doorway. */
-  dracoEntryStart: { x: 2.35, y: 0, z: 0.55 } as IAutoMovieVector3,
-  /** Draco's standing mark in front of the conservation desk (facing -Z, 26.6 cm clear of desk). */
-  dracoDeskMark: { x: -1.15, y: 0, z: 0.04 } as IAutoMovieVector3,
+  rowanSteppedBackMark: { x: -0.78, y: 0, z: -1.16 } as IAutoMovieVector3,
+  /** Rowan's shifted mark near the open east end of the desk during Beat 3-5 (clear of the aisle, facing window/doorway). */
+  rowanDeskEndMark: { x: -0.34, y: 0, z: -1.08 } as IAutoMovieVector3,
+  /** Draco's pre-roll entry start inside the warm-lit east corridor doorway so Frame 0 catches her mid-stride. */
+  dracoEntryStart: { x: 3.1, y: 0, z: 0.55 } as IAutoMovieVector3,
+  /** Draco's standing mark in front of the conservation desk (facing -Z, 27 cm clear of desk front edge). */
+  dracoDeskMark: { x: -0.78, y: 0, z: 0.19 } as IAutoMovieVector3,
   /** Manuscript box start position on Rowan's side of the desk top. */
-  boxStartMark: { x: -1.15, y: 0.916, z: -0.55 } as IAutoMovieVector3,
+  boxStartMark: { x: -0.78, y: 0.916, z: -0.44 } as IAutoMovieVector3,
   /** Manuscript box handover position on Draco's side of the desk top. */
-  boxHandoffMark: { x: -1.15, y: 0.916, z: -0.38 } as IAutoMovieVector3,
-  /** Unobstructed doorway halt mark where warm corridor light meets the aisle. */
-  doorwayHaltMark: { x: 1.55, y: 0, z: 0.2 } as IAutoMovieVector3,
+  boxHandoffMark: { x: -0.78, y: 0.916, z: -0.22 } as IAutoMovieVector3,
+  /** Unobstructed doorway halt mark where warm corridor gold meets cool silver moonlight. */
+  doorwayHaltMark: { x: 1.45, y: 0, z: 0.36 } as IAutoMovieVector3,
   /** East corridor doorway threshold on the +X wall. */
-  doorwayThreshold: { x: 3.25, y: 0, z: 0.55 } as IAutoMovieVector3,
+  doorwayThreshold: { x: 2.85, y: 0, z: 0.55 } as IAutoMovieVector3,
   /** Flat wooden side table beside the window bench (`AutoMovieArchetypeTable` `"pupilDesk"` `height30`). */
   sideTable: {
-    center: { x: 2.18, y: 0, z: -1.36 } as IAutoMovieVector3,
+    center: { x: 1.78, y: 0, z: -1.16 } as IAutoMovieVector3,
     width: 0.6096,
     depth: 0.4572,
     height: 0.762,
   },
-  /** Draco's standing mark south of the side table facing straight north (-Z, 18 cm clear of table front edge). */
-  dracoSideTableMark: { x: 2.12, y: 0, z: -0.95 } as IAutoMovieVector3,
+  /** Draco's standing mark south of the side table facing straight north (-Z, 21 cm clear of table front edge). */
+  dracoSideTableMark: { x: 1.74, y: 0, z: -0.72 } as IAutoMovieVector3,
   /** Flat resting position of the manuscript box on the side table. */
-  boxSideTableMark: { x: 2.12, y: 0.764, z: -1.25 } as IAutoMovieVector3,
-  /** Timber window bench (`AutoMovieArchetypeSeat` kind `"bench"`, 2 places). */
+  boxSideTableMark: { x: 1.74, y: 0.764, z: -1.1 } as IAutoMovieVector3,
+  /** Timber window bench (`AutoMovieArchetypeSeat` kind `"bench"`, 2 places) ~1.96 m from the desk. */
   bench: {
-    center: { x: 1.05, y: 0, z: -1.92 } as IAutoMovieVector3,
+    center: { x: 0.72, y: 0, z: -1.62 } as IAutoMovieVector3,
     width: 1.22,
     depth: 0.51,
     seatHeight: 0.44,
     /** Front edge Z of the bench seat (`center.z + depth / 2`). */
-    frontEdgeZ: -1.665,
+    frontEdgeZ: -1.365,
   },
-  /** Draco's seat off-center on the right (+X) side of the window bench (facing +Z, respectful 70 cm center spacing). */
-  dracoBenchStandMark: { x: 1.4, y: 0, z: -1.36 } as IAutoMovieVector3,
-  /** Empty seat on the left (-X, desk-facing) side of the bench (facing +Z, respectful 70 cm center spacing). */
-  rowanBenchStandMark: { x: 0.7, y: 0, z: -1.36 } as IAutoMovieVector3,
-  /** Exact world point on the open empty bench seat surface where Draco rests and pats her palm. */
-  emptySeatPatTarget: { x: 1.06, y: 0.472, z: -1.78 } as IAutoMovieVector3,
-  /** Tall Gothic mullioned window center on the north wall behind the bench. */
-  windowCenter: { x: 1.05, y: 2.25, z: -2.42 } as IAutoMovieVector3,
+  /** Draco's seat on the right (+X) side of the window bench (0.52 m hip center spacing -> ~15-18 cm shoulder gap). */
+  dracoBenchStandMark: { x: 0.98, y: 0, z: -1.06 } as IAutoMovieVector3,
+  /** Empty seat on the left (-X, desk-facing) side of the bench (0.52 m hip center spacing -> ~15-18 cm shoulder gap). */
+  rowanBenchStandMark: { x: 0.46, y: 0, z: -1.06 } as IAutoMovieVector3,
+  /** Exact world point on the open empty bench seat surface where Draco rests and pats her flat palm twice. */
+  emptySeatPatTarget: { x: 0.56, y: 0.462, z: -1.48 } as IAutoMovieVector3,
+  /** Tall Gothic mullioned window center on the north wall directly behind the bench. */
+  windowCenter: { x: 0.72, y: 2.25, z: -2.14 } as IAutoMovieVector3,
 } as const;
 
 /**
@@ -227,6 +229,18 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
     ownedGeometries.push(mesh.geometry);
     staticMeshes.push(mesh);
     return mesh;
+  };
+
+  const unwrapArchetype = <T extends IAutoMovieModel>(
+    built: { readonly success: boolean; readonly value: T | null; readonly errors?: readonly { readonly reason: string }[] },
+    label: string,
+  ): T => {
+    if (!built.success || built.value === null) {
+      throw new Error(
+        `Failed to construct archetype ${label}: ${(built.errors ?? []).map((e) => e.reason).join("; ")}`,
+      );
+    }
+    return built.value;
   };
 
   /**
@@ -523,25 +537,25 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
   floor.position.set(0, -0.072, 0.5);
   root.add(floor);
 
-  // 2. North wall (z = -2.55) split around the tall Gothic mullioned window bay
-  const northZ = -2.55;
+  // 2. North wall (z = -2.25) split around the tall Gothic mullioned window bay
+  const northZ = -2.25;
   const wallH = LIBRARY_LAYOUT.room.height;
   const winCenterX = LIBRARY_LAYOUT.windowCenter.x;
-  const winW = 1.9;
-  const winSillY = 0.9;
-  const winTopY = 4.25;
+  const winW = 1.85;
+  const winSillY = 0.88;
+  const winTopY = 4.15;
 
-  const leftNorthW = winCenterX - winW * 0.5 - -5.2;
+  const leftNorthW = winCenterX - winW * 0.5 - -4.8;
   const leftNorthWall = track(
     new THREE.Mesh(new THREE.BoxGeometry(leftNorthW, wallH, 0.28), stoneWallMat),
     false,
   );
   leftNorthWall.name = "library.wall.northLeft";
-  leftNorthWall.position.set(-5.2 + leftNorthW * 0.5, wallH * 0.5, northZ);
+  leftNorthWall.position.set(-4.8 + leftNorthW * 0.5, wallH * 0.5, northZ);
   root.add(leftNorthWall);
 
   const rightNorthX0 = winCenterX + winW * 0.5;
-  const rightNorthW = 5.2 - rightNorthX0;
+  const rightNorthW = 4.8 - rightNorthX0;
   const rightNorthWall = track(
     new THREE.Mesh(new THREE.BoxGeometry(rightNorthW, wallH, 0.28), stoneWallMat),
     false,
@@ -642,32 +656,32 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
     root.add(transom);
   }
 
-  // West wall (x = -4.2)
+  // West wall (x = -3.7)
   const westWall = track(
-    new THREE.Mesh(new THREE.BoxGeometry(0.28, wallH, 8.8), stoneWallMat),
+    new THREE.Mesh(new THREE.BoxGeometry(0.28, wallH, 8.2), stoneWallMat),
     false,
   );
   westWall.name = "library.wall.west";
-  westWall.position.set(-4.2, wallH * 0.5, 0.5);
+  westWall.position.set(-3.7, wallH * 0.5, 0.4);
   root.add(westWall);
 
-  // East wall (x = +3.25) with open warm-lit corridor doorway at z = 0.55
-  const eastX = 3.25;
+  // East wall (x = +2.85) with open warm-lit corridor doorway at z = 0.55
+  const eastX = LIBRARY_LAYOUT.doorwayThreshold.x;
   const doorCenterZ = LIBRARY_LAYOUT.doorwayThreshold.z;
   const doorW = 1.1;
   const doorH = 2.22;
 
-  const eastNorthLen = doorCenterZ - doorW * 0.5 - -2.65;
+  const eastNorthLen = doorCenterZ - doorW * 0.5 - -2.35;
   const eastNorthWall = track(
     new THREE.Mesh(new THREE.BoxGeometry(0.28, wallH, eastNorthLen), stoneWallMat),
     false,
   );
   eastNorthWall.name = "library.wall.eastNorth";
-  eastNorthWall.position.set(eastX, wallH * 0.5, -2.65 + eastNorthLen * 0.5);
+  eastNorthWall.position.set(eastX, wallH * 0.5, -2.35 + eastNorthLen * 0.5);
   root.add(eastNorthWall);
 
   const eastSouthZ0 = doorCenterZ + doorW * 0.5;
-  const eastSouthLen = 4.9 - eastSouthZ0;
+  const eastSouthLen = 4.6 - eastSouthZ0;
   const eastSouthWall = track(
     new THREE.Mesh(new THREE.BoxGeometry(0.28, wallH, eastSouthLen), stoneWallMat),
     false,
@@ -688,10 +702,17 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
   root.add(doorHeader);
 
   // Installed AutoMovieArchetypeDoor articulated open 90 deg into the warm corridor
-  const doorArchetype = AutoMovieArchetypeDoor.create({
-    id: "library.door",
-    kind: "hinged",
-  }).articulate({ hinge: 90 });
+  const doorModel = unwrapArchetype(
+    AutoMovieArchetypeDoor.create({
+      id: "library.door",
+      kind: "hinged",
+    }),
+    "library.door",
+  );
+  const doorArchetype = unwrapArchetype(
+    doorModel.articulate({ hinge: 90 }),
+    "library.door.articulate",
+  );
   const builtDoor = mountArchetype(
     doorArchetype,
     "library.door",
@@ -716,13 +737,13 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
   root.add(corridorBack);
 
   // Overhead Gothic oak ceiling ribs (custom vaulted library ceiling architecture)
-  for (const bx of [-2.8, -0.8, 1.2, 2.8]) {
+  for (const bx of [-2.4, -0.7, 1.0, 2.4]) {
     const beam = track(
-      new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.26, 7.6), darkOakMat),
+      new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.26, 7.2), darkOakMat),
       false,
     );
     beam.name = `library.ceilingBeam.${bx}`;
-    beam.position.set(bx, 4.75, 0.4);
+    beam.position.set(bx, 4.6, 0.3);
     root.add(beam);
   }
 
@@ -737,7 +758,10 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
     yaw: number,
     withHeroBooks: boolean,
   ): void => {
-    const bcArchetype = AutoMovieArchetypeBookcase.create({ id });
+    const bcArchetype = unwrapArchetype(
+      AutoMovieArchetypeBookcase.create({ id }),
+      id,
+    );
     const builtBc = mountArchetype(
       bcArchetype,
       id,
@@ -755,9 +779,12 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
       if (withHeroBooks && (s === 2 || s === 3)) {
         // Place genuine AutoMovieArchetypeBook volumes standing upright on hero shelves
         for (let b = 0; b < 3; ++b) {
-          const bookModel = AutoMovieArchetypeBook.create({
-            id: `${id}.heroBook.${s}.${b}`,
-          });
+          const bookModel = unwrapArchetype(
+            AutoMovieArchetypeBook.create({
+              id: `${id}.heroBook.${s}.${b}`,
+            }),
+            `${id}.heroBook.${s}.${b}`,
+          );
           const coverMat =
             shelfBookMats[(s * 3 + b + Math.floor(rng.float(rngIdx++) * 5)) % shelfBookMats.length]!;
           const builtVol = mountArchetype(
@@ -794,48 +821,55 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
     }
   };
 
-  // North wall bookcases (lower + upper gallery tiers left of the Gothic window)
-  placeArchetypeBookcase("library.bookcase.northA", -3.2, 0, -2.24, 0, true);
-  placeArchetypeBookcase("library.bookcase.northA.upper", -3.2, 2.02, -2.24, 0, false);
-  placeArchetypeBookcase("library.bookcase.northB", -2.36, 0, -2.24, 0, true);
-  placeArchetypeBookcase("library.bookcase.northB.upper", -2.36, 2.02, -2.24, 0, false);
-  placeArchetypeBookcase("library.bookcase.northC", -1.48, 0, -2.24, 0, true);
-  placeArchetypeBookcase("library.bookcase.northC.upper", -1.48, 2.02, -2.24, 0, false);
-  placeArchetypeBookcase("library.bookcase.northD", -0.64, 0, -2.24, 0, false);
-  placeArchetypeBookcase("library.bookcase.northD.upper", -0.64, 2.02, -2.24, 0, false);
+  // North wall bookcases (lower + upper gallery tiers left of the Gothic window,
+  // positioned cleanly clear of the carved stone window sill left overhang)
+  placeArchetypeBookcase("library.bookcase.northA", -3.18, 0, -1.96, 0, true);
+  placeArchetypeBookcase("library.bookcase.northA.upper", -3.18, 2.02, -1.96, 0, false);
+  placeArchetypeBookcase("library.bookcase.northB", -2.36, 0, -1.96, 0, true);
+  placeArchetypeBookcase("library.bookcase.northB.upper", -2.36, 2.02, -1.96, 0, false);
+  placeArchetypeBookcase("library.bookcase.northC", -1.54, 0, -1.96, 0, true);
+  placeArchetypeBookcase("library.bookcase.northC.upper", -1.54, 2.02, -1.96, 0, false);
+  placeArchetypeBookcase("library.bookcase.northD", -0.72, 0, -1.96, 0, false);
+  placeArchetypeBookcase("library.bookcase.northD.upper", -0.72, 2.02, -1.96, 0, false);
   // West wall bookcases framing the Restricted Section alcove
-  placeArchetypeBookcase("library.bookcase.westA", -3.9, 0, -1.25, Math.PI * 0.5, true);
-  placeArchetypeBookcase("library.bookcase.westA.upper", -3.9, 2.02, -1.25, Math.PI * 0.5, false);
-  placeArchetypeBookcase("library.bookcase.westB", -3.9, 0, -0.38, Math.PI * 0.5, false);
-  placeArchetypeBookcase("library.bookcase.westB.upper", -3.9, 2.02, -0.38, Math.PI * 0.5, false);
-  placeArchetypeBookcase("library.bookcase.westC", -3.9, 0, 0.52, Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.westA", -3.4, 0, -1.1, Math.PI * 0.5, true);
+  placeArchetypeBookcase("library.bookcase.westA.upper", -3.4, 2.02, -1.1, Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.westB", -3.4, 0, -0.24, Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.westB.upper", -3.4, 2.02, -0.24, Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.westC", -3.4, 0, 0.62, Math.PI * 0.5, false);
   // East-north corner bookcase beside the window bay
-  placeArchetypeBookcase("library.bookcase.eastNorthA", 2.94, 0, -1.82, -Math.PI * 0.5, true);
-  placeArchetypeBookcase("library.bookcase.eastNorthA.upper", 2.94, 2.02, -1.82, -Math.PI * 0.5, false);
-  placeArchetypeBookcase("library.bookcase.eastNorthB", 2.94, 0, -0.96, -Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.eastNorthA", 2.55, 0, -1.62, -Math.PI * 0.5, true);
+  placeArchetypeBookcase("library.bookcase.eastNorthA.upper", 2.55, 2.02, -1.62, -Math.PI * 0.5, false);
+  placeArchetypeBookcase("library.bookcase.eastNorthB", 2.55, 0, -0.78, -Math.PI * 0.5, false);
 
   // 4. Roped Restricted Section boundary built from AutoMovieArchetypeRopeStanchions
-  //    placed cleanly clear of west wall bookcases.
-  const stanchionsArchetype = AutoMovieArchetypeRopeStanchions.create({
-    id: "library.restricted",
-  });
+  //    placed cleanly clear of west wall bookcases and conservation desk.
+  const stanchionsArchetype = unwrapArchetype(
+    AutoMovieArchetypeRopeStanchions.create({
+      id: "library.restricted",
+    }),
+    "library.restricted",
+  );
   const builtStanchions = mountArchetype(
     stanchionsArchetype,
     "library.restricted",
     (part) => (part.toLowerCase().includes("rope") ? velvetRopeMat : brassMat),
   );
-  builtStanchions.object.position.set(-2.62, 0, -1.02);
-  builtStanchions.object.rotation.y = -0.88;
+  builtStanchions.object.position.set(-2.35, 0, -0.88);
+  builtStanchions.object.rotation.y = -0.86;
   root.add(builtStanchions.object);
 
   // 5. Standing wooden conservation desk built from AutoMovieArchetypeTable ("counter")
   const desk = LIBRARY_LAYOUT.desk;
-  const deskArchetype = AutoMovieArchetypeTable.create({
-    id: "library.desk",
-    kind: "counter",
-    length: desk.width,
-    depth: desk.depth,
-  });
+  const deskArchetype = unwrapArchetype(
+    AutoMovieArchetypeTable.create({
+      id: "library.desk",
+      kind: "counter",
+      length: desk.width,
+      depth: desk.depth,
+    }),
+    "library.desk",
+  );
   const builtDesk = mountArchetype(
     deskArchetype,
     "library.desk",
@@ -845,30 +879,38 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
   root.add(builtDesk.object);
   const deskTop = findFirstMesh(builtDesk.object, "top");
 
-  // Warm amber desk lamp built from AutoMovieArchetypeLight ("tableLamp")
-  const lampArchetype = AutoMovieArchetypeLight.create({
-    id: "library.desk.lamp",
-    kind: "tableLamp",
-  });
+  // Warm amber desk lamp built from AutoMovieArchetypeLight ("tableLamp"),
+  // positioned on the west (-X) end of the desk so it casts rich warm amber
+  // across the manuscript and faces without occluding Rowan's east-end gesture.
+  const lampArchetype = unwrapArchetype(
+    AutoMovieArchetypeLight.create({
+      id: "library.desk.lamp",
+      kind: "tableLamp",
+    }),
+    "library.desk.lamp",
+  );
   const builtLamp = mountArchetype(
     lampArchetype,
     "library.desk.lamp",
     (part) => (part.toLowerCase().includes("shade") ? lampShadeMat : brassMat),
   );
-  const lampWorldX = desk.center.x + desk.width * 0.36;
+  const lampWorldX = desk.center.x - desk.width * 0.34;
   const lampWorldZ = desk.center.z - 0.1;
   builtLamp.object.position.set(lampWorldX, desk.height, lampWorldZ);
   root.add(builtLamp.object);
 
   // 6. Timber window bench built from AutoMovieArchetypeSeat ("bench", 2 places)
   const bench = LIBRARY_LAYOUT.bench;
-  const benchArchetype = AutoMovieArchetypeSeat.create({
-    id: "library.bench",
-    kind: "bench",
-    places: 2,
-    seatHeight: bench.seatHeight,
-    seatDepth: bench.depth,
-  });
+  const benchArchetype = unwrapArchetype(
+    AutoMovieArchetypeSeat.create({
+      id: "library.bench",
+      kind: "bench",
+      places: 2,
+      seatHeight: bench.seatHeight,
+      seatDepth: bench.depth,
+    }),
+    "library.bench",
+  );
   const builtBench = mountArchetype(
     benchArchetype,
     "library.bench",
@@ -880,11 +922,14 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
 
   // 7. Flat wooden side table built from AutoMovieArchetypeTable ("pupilDesk", height30)
   const sideTable = LIBRARY_LAYOUT.sideTable;
-  const sideTableArchetype = AutoMovieArchetypeTable.create({
-    id: "library.sideTable",
-    kind: "pupilDesk",
-    size: "height30",
-  });
+  const sideTableArchetype = unwrapArchetype(
+    AutoMovieArchetypeTable.create({
+      id: "library.sideTable",
+      kind: "pupilDesk",
+      size: "height30",
+    }),
+    "library.sideTable",
+  );
   const builtSideTable = mountArchetype(
     sideTableArchetype,
     "library.sideTable",
@@ -898,65 +943,66 @@ export function createHogwartsLibrarySet(): IHogwartsLibrarySet {
   // never report spurious self-collisions.
   AutoMovieRenderCollisionSource.bindAssembly(root, staticMeshes);
 
-  // 8. Cinema lighting: warm amber desk lamp + warm corridor spill vs. cool
-  // silver-blue moonlight pouring through the Gothic window.
-  const ambientHemi = new THREE.HemisphereLight(0x88a7d0, 0x2a2420, 0.72);
+  // 8. Cinema lighting: distinct warm-amber brass desk lamp & golden corridor
+  // spill contrasted against cool silver-blue moonlight pouring through the
+  // Gothic window bay.
+  const ambientHemi = new THREE.HemisphereLight(0x6484bc, 0x201812, 0.48);
   ambientHemi.name = "library.light.ambient";
   root.add(ambientHemi);
 
   // Warm amber key anchored at the AutoMovieArchetypeLight tableLamp emitter
   const lampEmitter = lampArchetype.affordance("light").frame.translation;
-  const deskLampLight = new THREE.PointLight(0xffb45c, 5.8, 6.5, 1.5);
+  const deskLampLight = new THREE.PointLight(0xff9636, 6.4, 4.6, 1.75);
   deskLampLight.name = "library.light.deskLamp";
   deskLampLight.position.set(
     lampWorldX + lampEmitter.x,
     desk.height + lampEmitter.y + 0.14,
-    lampWorldZ + lampEmitter.z + 0.14,
+    lampWorldZ + lampEmitter.z + 0.12,
   );
   deskLampLight.castShadow = true;
   deskLampLight.shadow.mapSize.set(1024, 1024);
   deskLampLight.shadow.bias = -0.0005;
   root.add(deskLampLight);
 
-  // Subtle warm fill above desk so both actors' faces and badges read clearly
-  const deskFaceFill = new THREE.PointLight(0xffcf94, 2.2, 4.8, 1.6);
+  // Focused warm amber face fill over the conservation desk so both faces and silver badges gleam cleanly
+  const deskFaceFill = new THREE.PointLight(0xffb562, 1.85, 3.4, 1.75);
   deskFaceFill.name = "library.light.deskFaceFill";
-  deskFaceFill.position.set(desk.center.x + 0.15, 1.85, desk.center.z + 0.85);
+  deskFaceFill.position.set(desk.center.x + 0.18, 1.78, desk.center.z + 0.72);
   root.add(deskFaceFill);
 
-  // Warm golden corridor spill through the open east doorway
+  // Warm golden corridor spill pouring through the open east doorway onto the aisle
   const corridorLight = new THREE.SpotLight(
-    0xffb266,
-    8.5,
-    7.0,
-    Math.PI * 0.34,
-    0.65,
-    1.4,
+    0xff9e40,
+    11.5,
+    6.2,
+    Math.PI * 0.32,
+    0.62,
+    1.45,
   );
   corridorLight.name = "library.light.corridor";
-  corridorLight.position.set(eastX + 0.9, 2.1, doorCenterZ);
-  corridorLight.target.position.set(0.7, 0.0, doorCenterZ);
+  corridorLight.position.set(eastX + 0.85, 2.08, doorCenterZ);
+  corridorLight.target.position.set(0.65, 0.0, doorCenterZ - 0.1);
   root.add(corridorLight, corridorLight.target);
 
   // Cool silver-blue moonlight streaming through the Gothic mullioned window
-  // onto the timber bench, stone flagstones, and seated faces.
-  const moonKey = new THREE.DirectionalLight(0x9bc0f0, 2.1);
+  // onto the timber bench, stone flagstones, side table, and seated faces.
+  const moonKey = new THREE.DirectionalLight(0x7eb6ff, 2.65);
   moonKey.name = "library.light.moonKey";
-  moonKey.position.set(winCenterX + 0.4, 3.8, northZ - 2.6);
-  moonKey.target.position.set(winCenterX - 0.1, 0.4, -0.4);
+  moonKey.position.set(winCenterX + 0.35, 3.7, northZ - 2.4);
+  moonKey.target.position.set(winCenterX - 0.05, 0.4, -0.35);
   moonKey.castShadow = true;
   moonKey.shadow.mapSize.set(1024, 1024);
-  moonKey.shadow.camera.left = -4.5;
-  moonKey.shadow.camera.right = 4.5;
-  moonKey.shadow.camera.top = 4.0;
+  moonKey.shadow.camera.left = -4.2;
+  moonKey.shadow.camera.right = 4.2;
+  moonKey.shadow.camera.top = 3.8;
   moonKey.shadow.camera.bottom = -2.0;
   moonKey.shadow.bias = -0.0005;
   root.add(moonKey, moonKey.target);
 
-  // Soft cool bounce in the window bay so seated expressions stay crisp and luminous
-  const windowBounce = new THREE.PointLight(0xaad0ff, 2.8, 4.8, 1.5);
+  // Crisp cool silver-blue bounce right in the window bay so seated expressions & smiles glow clearly
+  const windowBounce = new THREE.PointLight(0x88bfff, 3.0, 4.0, 1.65);
   windowBounce.name = "library.light.windowBounce";
-  windowBounce.position.set(winCenterX, 1.65, -0.85);
+  windowBounce.position.set(winCenterX, 1.56, -0.68);
   root.add(windowBounce);
 
   return {

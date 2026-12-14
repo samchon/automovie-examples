@@ -63,7 +63,7 @@ export interface IWeaponVisual {
    * @evidence contracts/development/common.md#meaningful-documentation Writes world translation (metres) and normalized quaternion rotation from `transform` directly onto `object`.
    * @evidence contracts/development/implementation.md#principled-implementation Copies `(x, y, z)` translation and normalizes `(x, y, z, w)` rotation so numerical drift never denormalizes the Three.js quaternion.
    * @evidence contracts/development/implementation.md#efficient-algorithms Constant `O(1)` in-place mutation of `object.position` and `object.quaternion` with zero heap allocations per frame.
-   * @evidence contracts/development/entities.md#settings-realization Tracks every weapon's exact held or dropped pose throughout the 54 s film.
+   * @evidence contracts/development/entities.md#settings-realization Tracks every weapon's exact held or dropped pose throughout the 49 s film.
    * @evidence contracts/development/entities.md#object-shape Accepts an immutable `IAutoMovieRigidTransform` without altering custody or scene state.
    * @evidence contracts/development/entities.md#controls-and-source Applies the exact world rigid frame produced by `AutoMovieMotionHumanPerformance.prop` or floor-resting drop placement.
    */
@@ -81,42 +81,73 @@ export interface IWeaponVisual {
   dispose(): void;
 }
 
+/** Unwrap an installed archetype construction result into an `IAutoMovieModel`. */
+function unwrapWeaponModel(
+  res:
+    | { readonly success: true; readonly value: IAutoMovieModel }
+    | { readonly success: false; readonly errors: readonly unknown[] },
+  id: BridgeWeaponId,
+): IAutoMovieModel {
+  if (!res.success) {
+    throw new Error(`Weapon archetype "${id}" refused: ${JSON.stringify(res.errors)}`);
+  }
+  return res.value;
+}
+
 /** Build the canonical installed `@automovie/archetypes` model for each bridge weapon. */
 function buildWeaponArchetypeModel(id: BridgeWeaponId): IAutoMovieModel {
   switch (id) {
     case "knight-longsword":
-      return AutoMovieArchetypeSword.create({
+      return unwrapWeaponModel(
+        AutoMovieArchetypeSword.create({
+          id,
+          kind: "longsword",
+          model: "crecy",
+        }),
         id,
-        kind: "longsword",
-        model: "crecy",
-      });
+      );
     case "brigand-spear-weapon":
-      return AutoMovieArchetypePolearm.create({
+      return unwrapWeaponModel(
+        AutoMovieArchetypePolearm.create({
+          id,
+          kind: "spear",
+          model: "walesIron",
+          length: 2.0,
+        }),
         id,
-        kind: "spear",
-        model: "walesIron",
-        length: 2.0,
-      });
+      );
     case "brigand-mace-weapon":
-      return AutoMovieArchetypeStageMaceProp.create({ id, height: 0.68 });
+      return unwrapWeaponModel(
+        AutoMovieArchetypeStageMaceProp.create({ id, height: 0.68 }),
+        id,
+      );
     case "brigand-falchion-weapon":
-      return AutoMovieArchetypeSword.create({
+      return unwrapWeaponModel(
+        AutoMovieArchetypeSword.create({
+          id,
+          kind: "sabre",
+          model: "trooper",
+        }),
         id,
-        kind: "sabre",
-        model: "trooper",
-      });
+      );
     case "brigand-axe-weapon":
-      return AutoMovieArchetypeForestAxe.create({ id });
+      return unwrapWeaponModel(AutoMovieArchetypeForestAxe.create({ id }), id);
     case "brigand-buckler":
-      return AutoMovieArchetypeShield.create({
+      return unwrapWeaponModel(
+        AutoMovieArchetypeShield.create({
+          id,
+          kind: "buckler",
+        }),
         id,
-        kind: "buckler",
-      });
+      );
     case "brigand-dagger-weapon":
-      return AutoMovieArchetypeSword.create({
+      return unwrapWeaponModel(
+        AutoMovieArchetypeSword.create({
+          id,
+          kind: "dagger",
+        }),
         id,
-        kind: "dagger",
-      });
+      );
   }
 }
 
@@ -139,7 +170,7 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "knight-longsword",
     longswordArch,
     {
-      at: { x: 0.15, y: 1.0, z: 2.3 },
+      at: { x: 0.15, y: 1.0, z: 1.45 },
       yaw: 180,
       fixed: false,
     },
@@ -208,7 +239,7 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-spear-weapon",
     spearArch,
     {
-      at: { x: 0.68, y: 1.0, z: -3.45 },
+      at: { x: 0.58, y: 1.0, z: -2.85 },
       yaw: 0,
       fixed: false,
     },
@@ -241,6 +272,10 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     length: 0.16,
     aperture: 0.032,
   };
+  const spearTip = spearBase.points.tip ?? {
+    point: { x: 0, y: 1.98, z: 0 },
+    normal: { x: 0, y: 1, z: 0 },
+  };
   const spearProp: IAutoMovieMotionHumanProp = {
     ...spearBase,
     affordances: [
@@ -248,6 +283,14 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
       spearRearAffordance,
       spearLeadAffordance,
     ],
+    points: {
+      ...spearBase.points,
+      point: spearTip,
+      edge: {
+        point: { x: 0, y: spearTip.point.y - 0.12, z: 0.02 },
+        normal: { x: 0, y: 0, z: 1 },
+      },
+    },
     held: {
       subject: "brigand-spear",
       side: "right",
@@ -262,13 +305,28 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-mace-weapon",
     maceArch,
     {
-      at: { x: -0.72, y: 1.0, z: -4.65 },
+      at: { x: -0.78, y: 1.0, z: -3.55 },
       yaw: 0,
       fixed: false,
     },
   );
   const maceProp: IAutoMovieMotionHumanProp = {
     ...maceBase,
+    points: {
+      ...maceBase.points,
+      strike: {
+        point: { x: 0, y: 0.62, z: 0 },
+        normal: { x: 0, y: 0, z: 1 },
+      },
+      point: {
+        point: { x: 0, y: 0.66, z: 0 },
+        normal: { x: 0, y: 1, z: 0 },
+      },
+      edge: {
+        point: { x: 0, y: 0.6, z: 0.05 },
+        normal: { x: 0, y: 0, z: 1 },
+      },
+    },
     held: {
       subject: "brigand-mace",
       side: "right",
@@ -283,7 +341,7 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-falchion-weapon",
     falchionArch,
     {
-      at: { x: -0.68, y: 1.0, z: -3.2 },
+      at: { x: -0.62, y: 1.0, z: -2.65 },
       yaw: 0,
       fixed: false,
     },
@@ -304,13 +362,25 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-axe-weapon",
     axeArch,
     {
-      at: { x: 0.72, y: 1.0, z: -4.8 },
+      at: { x: 0.84, y: 1.0, z: -3.7 },
       yaw: 0,
       fixed: false,
     },
   );
+  const axeFace = axeBase.points.face ?? {
+    point: { x: 0, y: 0.52, z: 0.06 },
+    normal: { x: 0, y: 0, z: 1 },
+  };
   const axeProp: IAutoMovieMotionHumanProp = {
     ...axeBase,
+    points: {
+      ...axeBase.points,
+      point: {
+        point: { x: 0, y: axeFace.point.y + 0.04, z: axeFace.point.z },
+        normal: { x: 0, y: 1, z: 0 },
+      },
+      edge: axeFace,
+    },
     held: {
       subject: "brigand-axe",
       side: "right",
@@ -324,7 +394,7 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-buckler",
     bucklerArch,
     {
-      at: { x: 0.56, y: 1.0, z: -4.8 },
+      at: { x: 0.68, y: 1.0, z: -3.7 },
       yaw: 0,
       fixed: false,
     },
@@ -345,7 +415,7 @@ export function createBridgeWeaponProps(): readonly IAutoMovieMotionHumanProp[] 
     "brigand-dagger-weapon",
     daggerArch,
     {
-      at: { x: 0.0, y: 0.95, z: -5.65 },
+      at: { x: 0.08, y: 0.95, z: -4.25 },
       yaw: 0,
       fixed: false,
     },

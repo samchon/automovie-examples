@@ -31,9 +31,11 @@ catalogs:
     pngjs: ^7.0.0
     "@types/pngjs": ^6.0.5
   samchon:
+    typia: &typia ^15.6.0
     "@nestia/e2e": ^14.3.1
-    "@ttsc/lint": ^0.39.5
-    ttsc: ^0.39.5
+    "@ttsc/evidence": &ttsc ^0.40.1
+    "@ttsc/lint": *ttsc
+    ttsc: *ttsc
     "@wrtnlabs/evidence": ^0.11.1
   utils:
     "@types/node": ^22.19.17
@@ -41,7 +43,7 @@ catalogs:
     typescript: ^7.0.2
   vite:
     esbuild: ^0.21.5
-    vite: ^5.4.10
+    vite: ^7.3.8
   gltf:
     "@gltf-transform/core": ^4.5.0
   default:
@@ -49,17 +51,21 @@ catalogs:
     react: ^19.2.0
     react-dom: ^19.2.0
     playwright-core: ^1.60.0
+    typia: *typia
     "@nestia/e2e": ^14.3.1
-    "@ttsc/lint": ^0.39.5
+    "@ttsc/evidence": *ttsc
+    "@ttsc/lint": *ttsc
     "@types/node": ^22.19.17
-    ttsc: ^0.39.5
+    ttsc: *ttsc
     typescript: ^7.0.2
     "@wrtnlabs/evidence": ^0.11.1
     "@types/three": ^0.187.0
     "@types/react": ^19.2.0
     esbuild: ^0.21.5
-    vite: ^5.4.10
+    vite: ^7.3.8
     ffmpeg-static: ^5.2.0
+overrides:
+  "@wrtnlabs/evidence>typia": *typia
 allowBuilds:
   esbuild: true
   ffmpeg-static: true
@@ -67,13 +73,4 @@ allowBuilds:
   onnxruntime-node: false
   protobufjs: false
   sharp: false
-minimumReleaseAgeExclude:
-  - "@ttsc/darwin-arm64@0.39.5"
-  - "@ttsc/darwin-x64@0.39.5"
-  - "@ttsc/lint@0.39.5"
-  - "@ttsc/linux-arm64@0.39.5"
-  - "@ttsc/linux-arm@0.39.5"
-  - "@ttsc/linux-x64@0.39.5"
-  - "@ttsc/win32-arm64@0.39.5"
-  - "@ttsc/win32-x64@0.39.5"
-  - ttsc@0.39.5
+minimumReleaseAge: 0

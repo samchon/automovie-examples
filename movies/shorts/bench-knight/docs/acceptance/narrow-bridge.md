@@ -46,3 +46,22 @@
     1. `@automovie/render` 자체의 `AutoMovieRenderHumanPolygon.createFigure` + `AutoMovieRenderHumanCartoon`이 생성하는 `human.cartoon.brow.left`, `human.cartoon.brow.right`, `human.cartoon.mouth.open` 메쉬가 open-surface로 구성되어 있어, 표정을 노출하면 `inspectionLayers` 필수 커버리지가 `unsupported/open-surface`로 차단되는 SDK 결함.
     2. `t = 16.17 s` (1프레임) 기사 폼멜 타격 손목 반전 시 `grip-range-error` 각도 `2.43 rad` (거리 `0.081 m` 정상).
 - **디코딩 프레임 육안 검수 완료**: `media/capture/narrow-bridge-decoded/decoded-sheet.png` (10개 핵심 프레임: `3, 12.5, 16, 22.5, 26.5, 31, 36.5, 41, 46, 52 s`)에서 체형 밀착 Met 23084 흉갑, 산적 5명 표정, 근접 `Ringen`/하프소딩/다대일 압박, 로우 앵글 구도, 최종 패주 및 `Alber` 마무리 구도 확인 완료.
+
+## 5. Phase 1 상류 대본 고도화 (`54초 → 49초`, 동시 군중 인과 및 3D 가독성 강화)
+
+- **적용 범위 (상류 문서 전용)**: `src/**`, `test/**`, `evidence.config.ts` 미변경. `evidence.config.ts`의 `research`, `narrative.construction.brief`, `narrative.construction.screenplay` 모두 `"complete"` 유지. 5개 섹션 앵커(`#s010-standoff`~`#s010-rout`) 및 19개 비트 앵커(`#s010-b010`~`#s010-b190`) 전수 보존.
+- **시간 예산 압축 (`54초 → 49초`)**: `0~7 / 7~15 / 15~28 / 28~38 / 38~49초` (`7 / 8 / 13 / 10 / 11 s`), 대기 공백과 순차 교대 제거.
+- **핵심 인과·가독성 수리**:
+  1. `#s010-b010`~`b030`: 인 메디아스 레스 밀집 진입, 도끼잡이 버클러 우측 난간 충돌·창잡이 등 충돌·철퇴잡이 좌측 난간 충돌의 물리적 병목 압축, `Pflug` 잠금과 도검잡이 예비 동작·철퇴잡이 틈 채우기 동시 전개.
+  2. `#s010-b040`~`b060`: 도검잡이 오른쪽 어깨가 창잡이 좌측 사선을 가로막는 동시 간섭, 기사의 베기 궤적 안쪽 진입과 돔형 강철 편향, 손목 과반전 없는 정방향 파지 앞·위 폼멜/크로스가드 턱 강타, 첫 쓰러짐 직후 창잡이·철퇴잡이·단검잡이 3인 동시 반응.
+  3. `#s010-b070`~`b110`: 창·철퇴 동시 협공, 쳐낸 창대가 우측 돌 난간에 부딪히고 도끼잡이 버클러에 얽혀 창잡이의 2차 공격 지연을 물리적으로 설명하는 인과 고리, 철퇴잡이 오른팔의 왼쪽 허리 아래 팔로우스루 및 도검잡이 북쪽 좌측 절반 봉쇄.
+  4. `#s010-b120`~`b150`: 창·도끼·단검 능동 3대1 압박, 도끼잡이 급정지, 창잡이 몸이 도끼잡이 발앞에 덮치듯 쓰러져 도끼잡이를 반 보 휘청 물러서게 하는 공간 연쇄.
+  5. `#s010-b160`~`b190`: 도끼잡이 뒷장화 반 보 긁힘·손도끼 허리선 하강(거시 자세 붕괴), 단검잡이 론델 단검 보유 선도주, 도끼잡이 무기 보유 패주, `Alber` 하강 및 단일 강체 하니스 호흡 정적 마무리.
+- **독립 상영순 무대사 3D 가독성·인과 감사 완료**: 부정 해설·내면 의도 동사 7건 제거 후 순수 카메라 가시 단서로 통일.
+- **갱신 파일 SHA-256 해시**:
+  - `docs/body/screenplay/narrow-bridge/010-stone-bridge.md`: `DD8791E48AAA435D3868C4F8640B24E8ECF6735509E37F37DEA148451DC31D47`
+  - `docs/research/combat/harnischfechten-chokepoint.md`: `C8FE261C520D12F8C29FE6D472965E9AE397C99579E3A6E525007A6F0BB5A8A3`
+  - `docs/evidence/construction/units/screenplay/narrow-bridge/010-stone-bridge.md`: `5CB6C3561557D7EFBBD5A839A67A0745611A4DC548D62D1C543E740F4C74AC3F`
+  - `docs/evidence/construction/files/screenplay/narrow-bridge/010-stone-bridge.md`: `1F4DC35E0682E3E24E20DF98A29A003DBB009A32DC48070B5772CE41420F5380`
+  - `docs/evidence/construction/files/research/combat/harnischfechten-chokepoint.md`: `EB1144E46AAD5EA44917133744A3378F233A81237742E91F648E0B77FB10B462`
+  - `docs/evidence/construction/files/brief/sets/stone-bridge.md`: `9CB9CEA705E2376C93CE89A99548C4ADEBF9D05580B96410C33918B94A2A4FEF`

@@ -6,6 +6,7 @@ import {
   NIGHT_MARGIN_DURATION_SECONDS,
   NIGHT_MARGIN_SUBJECT,
   prepareNightMarginScene,
+  toPerformanceSeconds,
 } from "../composition/scenes/night-margin/nightMarginScene";
 import { LIBRARY_LAYOUT } from "../entities/hogwartsLibrary";
 
@@ -20,7 +21,8 @@ const SCENE_INPUTS: readonly string[] = [
 ];
 
 /**
- * Authored production checks for `night-margin` executed by `pnpm run check`.
+ * Authored production checks for `night-margin` (52.0 s, 1,560 frames @ 30 fps)
+ * executed by `pnpm run check`.
  */
 export const checks: readonly IAutoMovieProductionCheck[] = [
   {
@@ -37,7 +39,7 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
       {
         id: "six-beat-causal-order",
         title:
-          "All six silent dramatic beats prepare cleanly in strict causal order",
+          "All six silent dramatic beats prepare cleanly in strict causal order within 52.0 s",
         scope: "performance",
         kind: "measure",
         inputs: SCENE_INPUTS,
@@ -54,12 +56,14 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
             timings.handoffPlacedAt < timings.rowanGripEndAt &&
             timings.rowanGripEndAt < timings.dracoGripStartAt &&
             timings.dracoGripStartAt < timings.dracoLiftedAt &&
-            timings.dracoLiftedAt < timings.doorwayHaltAt &&
+            timings.dracoLiftedAt < timings.partingGlanceAt &&
+            timings.partingGlanceAt < timings.doorwayHaltAt &&
             timings.doorwayHaltAt < timings.doorwayPivotAt &&
             timings.doorwayPivotAt < timings.sideTablePlacedAt &&
             timings.sideTablePlacedAt < timings.dracoGripEndAt &&
             timings.dracoGripEndAt < timings.dracoSeatedAt &&
-            timings.dracoSeatedAt < timings.seatPatAt &&
+            timings.dracoSeatedAt < timings.boxGlanceAt &&
+            timings.boxGlanceAt < timings.seatPatAt &&
             timings.seatPatAt < timings.rowanNodAt &&
             timings.rowanNodAt < timings.rowanSeatedAt;
           return ordered ? 1 : 0;
@@ -68,18 +72,21 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
       {
         id: "bench-seating-separation",
         title:
-          "Draco and Rowan sit side by side on the window bench a respectful hand's-breadth apart",
+          "Draco and Rowan sit side by side on the bench at 0.48-0.56 m hip centers (~15-18 cm shoulder gap)",
         scope: "staging",
         kind: "measure",
         inputs: SCENE_INPUTS,
         unit: "m",
-        minimum: 0.55,
-        maximum: 0.8,
+        minimum: 0.48,
+        maximum: 0.56,
         measure: () => {
           const { performance, timings } = prepareNightMarginScene();
-          const t: number = timings.rowanSeatedAt + 1.0;
-          const dracoRoot = performance.pose("draco")(t).root;
-          const rowanRoot = performance.pose("rowan")(t).root;
+          const perfT: number = toPerformanceSeconds(
+            timings.rowanSeatedAt + 1.0,
+            timings,
+          );
+          const dracoRoot = performance.pose("draco")(perfT).root;
+          const rowanRoot = performance.pose("rowan")(perfT).root;
           if (dracoRoot === null || rowanRoot === null) return 0;
           return Math.hypot(
             dracoRoot.translation.x - rowanRoot.translation.x,
@@ -99,9 +106,11 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
         maximum: 0.03,
         measure: () => {
           const { performance, timings } = prepareNightMarginScene();
-          const pos = performance.prop(MANUSCRIPT_PROP_ID)(
+          const perfT: number = toPerformanceSeconds(
             timings.dracoGripEndAt + 0.5,
-          ).position;
+            timings,
+          );
+          const pos = performance.prop(MANUSCRIPT_PROP_ID)(perfT).position;
           return Math.hypot(
             pos.x - LIBRARY_LAYOUT.boxSideTableMark.x,
             pos.y - LIBRARY_LAYOUT.boxSideTableMark.y,
@@ -111,7 +120,7 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
       },
       {
         id: "editorial-runtime",
-        title: "Multi-shot editorial cut spans exactly 60.0 seconds",
+        title: "Multi-shot editorial cut spans exactly 52.0 seconds",
         scope: "editorial",
         kind: "measure",
         inputs: SCENE_INPUTS,
@@ -126,7 +135,7 @@ export const checks: readonly IAutoMovieProductionCheck[] = [
       },
       {
         id: "delivery-film",
-        title: "Published non-blocked night-margin film passes render audit",
+        title: "Published night-margin film render report audit",
         scope: "delivery",
         kind: "delivery",
         subject: NIGHT_MARGIN_SUBJECT,

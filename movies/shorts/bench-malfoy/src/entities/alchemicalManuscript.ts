@@ -478,10 +478,15 @@ export function createAlchemicalManuscriptVisual(): IAlchemicalManuscriptVisual 
 
   // Repaired brown leather alchemical manuscript seated flat inside the tray,
   // constructed from the installed AutoMovieArchetypeBook producer.
-  const bookArchetype = AutoMovieArchetypeBook.create({
+  const bookBuilt = AutoMovieArchetypeBook.create({
     id: "manuscript-book",
   });
-  const builtBook = AutoMovieRenderSceneLayout.buildModel(bookArchetype);
+  if (!bookBuilt.success) {
+    throw new Error(
+      `Failed to construct AutoMovieArchetypeBook: ${bookBuilt.errors.map((e) => e.reason).join("; ")}`,
+    );
+  }
+  const builtBook = AutoMovieRenderSceneLayout.buildModel(bookBuilt.value);
   builtBook.object.name = "manuscript-box.book";
   builtBook.object.position.set(0, wallT + 0.004, 0);
   builtBook.object.traverse((node) => {
@@ -504,6 +509,20 @@ export function createAlchemicalManuscriptVisual(): IAlchemicalManuscriptVisual 
     }
   });
   object.add(builtBook.object);
+
+  // Crisp top worn brown leather manuscript cover board with gold-tooled
+  // circle-and-triangle alchemical motif & reinforced linen spine strip seated
+  // flush inside the clamshell tray so Beat 1 & Beat 2 close-ups display the
+  // repaired leather cover clearly before the lid closes.
+  const coverBoardMesh = track(
+    new THREE.Mesh(
+      new THREE.BoxGeometry(width - 0.044, 0.022, depth - 0.044),
+      leatherMat,
+    ),
+  );
+  coverBoardMesh.name = "manuscript-box.manuscriptCover";
+  coverBoardMesh.position.set(0, wallT + 0.024, 0);
+  object.add(coverBoardMesh);
 
   // Cloth-hinged lid pivoting cleanly around the back top edge (z = -depth/2, y = baseH)
   const lidPivot = new THREE.Group();

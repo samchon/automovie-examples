@@ -4,7 +4,7 @@
 
 같은 브리프를 공유하는 독립 한국어 단편 두 편을 무성 직접 3D 영상(`film.mp4`)으로 납품한다.
 
-- **《한 발》 (`one-step`)**: `15.0s` (30 fps, 450 프레임). 결정적 마지막 공격(`6.2` -> `0.3` 핑거롤 투구 -> `0.0` 백보드 붉은 LED 종료 버저 -> `60–59` 득점)과 림 밑 상호 인정(하이파이브/손 맞댐)을 그린다. [원고](docs/body/screenplay/one-step/010-gym.md), [인수 기록](docs/acceptance/one-step.md)
+- **《한 발》 (`one-step`)**: `15.0s` (30 fps, 450 프레임). 제작자 선택안 ②(Full-Tension `0.0–11.5s` 논스톱 마지막 공격 + `11.5–15.0s` 림 밑 폭발 엔딩)를 적용해 정적 도입 없는 실시간 `10.0 -> 0.3` 핑거롤 투구 -> `0.0` 백보드 붉은 LED 종료 버저 -> `60–59` 득점과 림 밑 근접 하이파이브(`13.3–13.6s`)를 그린다. [원고](docs/body/screenplay/one-step/010-gym.md), [인수 기록](docs/acceptance/one-step.md)
 - **《여기 있어》 (`right-here`)**: `66.0s` (30 fps, 1980 프레임). 군더더기 없는 5막 구성으로 앞선 턴오버·속공 실점(`0:52 -> 0:38`, `56–57 -> 56–59`), 12초 사이드라인 벤치 호흡·공간 합의(`0:38` 정지), 공격 리바운드 풋백(`58–59`, `0:30`) 및 정석 박스아웃 수비(`0:28 -> 0:21`), 이타적 추가 패스(`0:21 -> 0:16`)와 미야기의 클러치 스틸(`11.2 -> 8.5 -> 6.2`)을 거쳐 결정적 마지막 공격(`6.2 -> 0.3 -> 0.0 -> 60–59`)과 림 밑 하이파이브에 이른다. [원고](docs/body/screenplay/right-here/010-gym.md), [인수 기록](docs/acceptance/right-here.md)
 
 이 설정은 제작자(Commissioning User)의 사전 승인에 따라 기존의 각본 단독·`ttsc` 금지·편당 3라운드 보정 상한·각본 고정 제약을 모두 해제하고, 무성 3D 가독성과 농구 액션 밀도를 극대화하는 상류 각본·`PROJECT.md` 개정을 반영한다. 이미 닫힌 서사 Evidence 단계(`research`, `brief`, `screenplay`)는 `"complete"` 상태로 유지하며, 개발 Evidence 단계(`entities`, `behaviors`, `composition`)와 `lint`, `evidence`, `test`, `capture`, `render` 검증을 수행한다.

@@ -2,7 +2,7 @@
 
 ## @evidence obligations/common.md#scope-and-ownership
 
-브리프 8개 파일이 단편 《좁은 돌다리》의 모든 고유 대상을 단일 소유자로 분담한다. 장소는 `sets/stone-bridge.md`가 교량 치수·난간·노면·시선선·조명을 소유하고, 장비·물성은 `props/weapons-and-harness.md`가 판금 갑옷(`#plate-harness`), 장검(`#knight-longsword`), 산적 5인의 병기·방패 5종을 소유하며, 인물은 `cast/` 아래 6개 파일(`knight.md`, `brigand-spear.md`, `brigand-mace.md`, `brigand-falchion.md`, `brigand-axe.md`, `brigand-dagger.md`)이 각 1인씩 체격·복장·전투 기량과 패배·후퇴 조건을 소유한다. 역사 실측·기술 근거는 `docs/research/combat/harnischfechten-chokepoint.md`, 의뢰 고정 조건과 위임 범위는 `docs/instructions/commission.md`, 무대사 한국어 동작 문체와 호칭·단위 규칙은 `docs/contracts/language/principles/screenplay.md`, 사건 전개·비트별 시각 행동·잠정 시간 배분(`54초`)은 `docs/body/screenplay/narrow-bridge/010-stone-bridge.md`가 소유한다. 치수(`14.0 m`, `2.6 m`, `0.88 m`, `y = 0.0 m`, `210 cm` 창, `118 cm` 장검, `~23 kg` 갑옷)와 복식 색채(단조 강철·올리브·적갈·황토·슬레이트·암갈)가 중복 충돌 없이 소유자 링크로 참조된다.
+브리프 8개 파일이 단편 《좁은 돌다리》의 모든 고유 대상을 단일 소유자로 분담한다. 장소는 `sets/stone-bridge.md`가 교량 치수·난간·노면·시선선·조명을 소유하고, 장비·물성은 `props/weapons-and-harness.md`가 판금 갑옷(`#plate-harness`), 장검(`#knight-longsword`), 산적 5인의 병기·방패 5종을 소유하며, 인물은 `cast/` 아래 6개 파일(`knight.md`, `brigand-spear.md`, `brigand-mace.md`, `brigand-falchion.md`, `brigand-axe.md`, `brigand-dagger.md`)이 각 1인씩 체격·복장·전투 기량과 패배·후퇴 조건을 소유한다. 역사 실측·기술 근거는 `docs/research/combat/harnischfechten-chokepoint.md`, 의뢰 고정 조건과 위임 범위는 `docs/instructions/commission.md`, 무대사 한국어 동작 문체와 호칭·단위 규칙은 `docs/contracts/language/principles/screenplay.md`, 사건 전개·비트별 시각 행동·잠정 시간 배분(`49초`)은 `docs/body/screenplay/narrow-bridge/010-stone-bridge.md`가 소유한다. 치수(`14.0 m`, `2.6 m`, `0.88 m`, `y = 0.0 m`, `210 cm` 창, `118 cm` 장검, `~23 kg` 갑옷)와 복식 색채(단조 강철·올리브·적갈·황토·슬레이트·암갈)가 중복 충돌 없이 소유자 링크로 참조된다.
 
 ## @evidence obligations/brief.md#coherent-brief
 
